@@ -401,12 +401,26 @@ let LRIN=null;
   if(m){ let raw=""; try{ raw=decodeURIComponent(m[1]); }catch(e){} LRIN=parseLr(raw); try{ if(LRIN) sessionStorage.setItem("konk_lr",raw); }catch(e){}
     try{ history.replaceState(null,"",location.pathname+location.search); }catch(e){} }
   else { try{ const raw=sessionStorage.getItem("konk_lr"); if(raw) LRIN=parseLr(raw); }catch(e){} } })();
-function applyLr(){ if(!LRIN){ $("lrBox").innerHTML=""; return; }
+function applyLr(){ if(!LRIN){
+    $("lrBox").innerHTML=`<div class="panel" style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><div style="flex:1;font-weight:800">📚 Hent lagene fra en klasse i Lærerrommet, i stedet for å skrive dem inn selv.</div><button class="ghost" id="lrPick">Velg klasse …</button></div>`;
+    $("lrPick").onclick=pickKlasse;
+    return; }
   if(LRIN.lag.length){ SET.n=Math.max(2,LRIN.lag.length); LRIN.lag.forEach((l,i)=>{ draft.names[i]=l.navn; draft.members[i]=l.elever.map(e=>e.navn).join(", "); }); }
   else { SET.n=Math.min(8,Math.max(2,Math.round(LRIN.alle.length/4))); mixTeams(LRIN.alle.map(e=>e.navn)); }
   $("nSeg").querySelectorAll("button").forEach(b=>b.classList.toggle("sel",+b.dataset.v===SET.n));
   $("lrBox").innerHTML=`<div class="panel" style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-color:var(--gold)"><div style="flex:1;font-weight:800">🔗 Lagene er hentet fra Lærerrommet${LRIN.klasse?" ("+esc(LRIN.klasse)+")":""}. ${LRIN.lag.length?"":" Klassen har ingen grupper ennå, så lagene er blandet tilfeldig."} Etter spillet kan du sende poengene tilbake fra 🔒 Lærer.</div><button class="ghost" id="lrOff">Ikke bruk disse lagene</button></div>`;
   $("lrOff").onclick=()=>{ LRIN=null; try{ sessionStorage.removeItem("konk_lr"); }catch(e){} draft.names=GSYM.map((_,i)=>"Lag "+(i+1)); draft.members=GSYM.map(()=>""); applyLr(); drawGin(); }; }
+/* Åpner klassevelgeren i Lærerrommet i en ny fane (samme fane kan brukes
+   igjen - "lr_velg_klasse" som navn). Den fanen sender lagene tilbake hit
+   med postMessage når læreren har valgt klasse - ingenting går om noen
+   server, og github-siden ser aldri elevdata. */
+function pickKlasse(){ const q=new URLSearchParams(); q.set("fag",FAM); q.set("sett",SETT);
+  window.open(LR_URL+"/poeng/velg-klasse?"+q.toString(),"lr_velg_klasse"); }
+window.addEventListener("message",function(ev){ if(ev.origin!==LR_URL) return;
+  const d=ev.data; if(!d||d.source!=="laererrommet"||d.type!=="lr") return;
+  let parsed=null; try{ parsed=parseLr(JSON.stringify(d.payload)); }catch(e){}
+  if(!parsed) return; LRIN=parsed; try{ sessionStorage.setItem("konk_lr",JSON.stringify(d.payload)); }catch(e){}
+  applyLr(); drawGin(); });
 /* Bland lagene: alle navn (hele klassen fra Lærerrommet, ellers navnene som
    står i feltene) fordeles tilfeldig og jevnt på antall lag som er valgt. */
 const splitNames=t=>String(t||"").split(/[,\n;]+/).map(x=>x.trim()).filter(Boolean);
