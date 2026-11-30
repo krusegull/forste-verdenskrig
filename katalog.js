@@ -74,6 +74,12 @@ const KATALOG = [
         ikon: "✍️",
         beskrivelse: "Øving til tentamen: motiv og tema, oppbygging og virkemidler i diktet av Inger Hagerup",
         lenke: "norsk/aust-vagoy/index.html"
+      },
+      {
+        navn: "Språklige virkemidler",
+        ikon: "✨",
+        beskrivelse: "Øv på motiv, tema, budskap og virkemidler som kontrast, besjeling, personifikasjon, skildring, sammenligning og metafor",
+        lenke: "norsk/virkemidler/index.html"
       }
     ]
   }

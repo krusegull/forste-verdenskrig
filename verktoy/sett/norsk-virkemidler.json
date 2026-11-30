@@ -1,0 +1,479 @@
+{
+ "v": 1,
+ "tittel": "TOLKNINGSKAMPEN",
+ "under": "Øv på motiv, tema, budskap og språklige virkemidler - bruk gjerne en tekst dere har lest i timen som eksempel når dere diskuterer svarene",
+ "slutt": "Nå kan dere virkemidlene! Husk oppskriften når dere analyserer en tekst: navngi virkemiddelet, finn et eksempel fra teksten, og forklar hvilken virkning det skaper.",
+ "kat": [
+  {
+   "n": "Motiv og tema",
+   "e": "🎯",
+   "c": "#7a2e2e",
+   "q": [
+    {
+     "q": "Hva er motivet i en tekst?",
+     "o": [
+      "Det konkrete teksten handler om - hva som skjer",
+      "Det overordnede, allmenne emnet teksten handler om",
+      "Det forfatteren vil si til leseren",
+      "Hvilken sjanger teksten tilhører"
+     ],
+     "a": 0, "w": "Motivet er det konkrete: hva skjer i teksten? Temaet er det mer generelle emnet bak hendelsene, og budskapet er det forfatteren vil si til leseren.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hva er temaet i en tekst?",
+     "o": [
+      "Det overordnede, allmenne emnet teksten handler om, ofte ett eller to ord",
+      "Rekkefølgen hendelsene skjer i",
+      "Hovedpersonens navn",
+      "Stedet handlingen foregår"
+     ],
+     "a": 0, "w": "Et tema er gjerne et begrep som ensomhet, mot, vennskap eller sorg - noe generelt og allmennmenneskelig som går igjen gjennom hele teksten.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hvilket av disse er mest sannsynlig et TEMA, ikke et motiv?",
+     "o": [
+      "Ensomhet",
+      "En gutt flytter til en ny by og starter på ny skole",
+      "Et brev som blir sendt til bestefar",
+      "En hund som løper bort hjemmefra"
+     ],
+     "a": 0, "w": "Ensomhet er abstrakt og generelt - et tema. De tre andre er konkrete hendelser som kan være motiv i en tekst om nettopp ensomhet.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "En novelle handler konkret om to søsken som krangler om farens testamente etter at han dør. Hva er motivet her?",
+     "o": [
+      "To søsken som krangler om arven etter farens død",
+      "Grådighet",
+      "Familie",
+      "Sorg"
+     ],
+     "a": 0, "w": "Motivet er selve den konkrete hendelsen som skjer. Grådighet, familie og sorg er eksempler på temaer novellen kan handle om på et dypere plan.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hvorfor er det nyttig å skille mellom motiv og tema når du analyserer en tekst?",
+     "o": [
+      "Motivet hjelper deg å gjenfortelle HVA som skjer, temaet hjelper deg å forstå hva teksten egentlig handler om på et dypere plan",
+      "Det er faktisk ingen forskjell - ordene betyr det samme",
+      "Motivet bestemmer sjangeren til teksten",
+      "Temaet står alltid skrevet i tittelen"
+     ],
+     "a": 0, "w": "En god tekstanalyse bruker motivet (handlingen) som bevis for å underbygge hva temaet (det dypere emnet) i teksten faktisk er.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    }
+   ]
+  },
+  {
+   "n": "Budskap",
+   "e": "💡",
+   "c": "#6b4423",
+   "q": [
+    {
+     "q": "Hva er budskapet i en tekst?",
+     "o": [
+      "Det forfatteren vil fortelle eller lære leseren - en slags innsikt eller påstand om livet",
+      "Det samme som motivet",
+      "Antall sider teksten har",
+      "Hvilket årstall teksten ble skrevet"
+     ],
+     "a": 0, "w": "Budskapet er gjerne knyttet til temaet, men sier noe MER - hva forfatteren mener OM dette temaet.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hvordan finner du budskapet i en tekst?",
+     "o": [
+      "Se på hva som skjer med hovedpersonen, og hvilken innsikt eller forandring det fører til",
+      "Tell hvor mange ganger hovedpersonens navn nevnes",
+      "Se på hvor lang teksten er",
+      "Les bare den aller siste setningen"
+     ],
+     "a": 0, "w": "Budskapet vokser ofte fram av det hovedpersonen lærer eller opplever gjennom handlingen - se etter en forandring eller en innsikt mot slutten.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "I en fabel kappes haren og skilpadden om hvem som er raskest. Skilpadden går sakte, men jevnt, og vinner til slutt fordi haren sovner underveis. Hva er budskapet?",
+     "o": [
+      "Den som er utholdende og jevn, kan vinne over den som er raskest, men ukonsentrert",
+      "Harer er raskere enn skilpadder",
+      "Man bør aldri konkurrere mot noen",
+      "Skilpadder er smartere enn harer"
+     ],
+     "a": 0, "w": "Fabler har nesten alltid en tydelig morale/budskap. Her handler det om utholdenhet og fokus, ikke om dyrs fart.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hva er forskjellen på tema og budskap?",
+     "o": [
+      "Temaet er emnet teksten handler om (f.eks. mot), budskapet er det forfatteren vil si OM emnet (f.eks. at ekte mot handler om å beskytte andre)",
+      "Tema og budskap er alltid nøyaktig det samme",
+      "Budskapet står alltid i overskriften",
+      "Temaet finnes bare i dikt, budskapet bare i noveller"
+     ],
+     "a": 0, "w": "Tenk deg temaet som overskriften på en diskusjon, og budskapet som forfatterens egen konklusjon i den diskusjonen.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "En tekst kan tolkes litt ulikt av forskjellige lesere. Hvorfor er det likevel viktig å begrunne tolkningen av budskapet med eksempler fra teksten?",
+     "o": [
+      "Fordi en god tolkning må kunne forsvares med konkrete bevis fra teksten, selv om ulike lesere kan legge vekt på litt forskjellige ting",
+      "Fordi det bare finnes ett riktig svar på hva budskapet er, og det står i fasiten",
+      "Fordi budskapet ikke er viktig å begrunne, bare å nevne",
+      "Fordi læreren alltid er uenig med elevene"
+     ],
+     "a": 0, "w": "Tolkning er ikke det samme som synsing - den må forankres i konkrete detaljer, hendelser eller sitater fra teksten.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    }
+   ]
+  },
+  {
+   "n": "Kontraster",
+   "e": "🌗",
+   "c": "#8c2f39",
+   "q": [
+    {
+     "q": "Hva er en kontrast?",
+     "o": [
+      "To motsetninger som stilles opp mot hverandre, slik at forskjellen blir tydelig",
+      "To ting som er nesten helt like",
+      "Et ord som gjentas mange ganger",
+      "To ord som rimer på hverandre"
+     ],
+     "a": 0, "w": "En kontrast er en tydelig motsetning, for eksempel lys og mørke, stort og lite, eller trygt og farlig.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hvilket par av ord er en kontrast?",
+     "o": [
+      "Lys og mørke",
+      "Hus og hjem",
+      "Glad og fornøyd",
+      "Stor og enorm"
+     ],
+     "a": 0, "w": "De tre andre parene er synonymer (ord med nesten samme betydning) - en kontrast krever motsetninger, ikke likheter.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hva kan en forfatter oppnå ved å bruke kontraster?",
+     "o": [
+      "Fremheve forskjeller og skape spenning eller tydeligere følelser, f.eks. ved å sette det trygge opp mot det farlige",
+      "Gjøre teksten kortere",
+      "Unngå å bruke beskrivelser",
+      "Vise at alt i teksten egentlig er likt"
+     ],
+     "a": 0, "w": "Kontraster gjør det lettere for leseren å legge merke til og kjenne på forskjeller - de skaper tydelighet og ofte spenning.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "«Han smilte bredt, men øynene hans var kalde som is.» Hvilken kontrast finner vi her?",
+     "o": [
+      "Mellom det ytre uttrykket (smilet) og det han egentlig føler innvendig (kulde)",
+      "Mellom sommer og vinter",
+      "Mellom to forskjellige personer",
+      "Det er ingen kontrast i denne setningen"
+     ],
+     "a": 0, "w": "Dette er en vanlig kontrast-teknikk: det ytre uttrykket stemmer ikke med det indre, og det skaper mistanke hos leseren.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hvorfor setter forfattere ofte opp en tydelig kontrast tidlig i en tekst, for eksempel mellom to personer eller to steder?",
+     "o": [
+      "For raskt å vise leseren hva slags konflikt eller spenning teksten kommer til å handle om",
+      "Fordi det er påbudt i alle tekster",
+      "For å gjøre teksten vanskeligere å forstå",
+      "For å fylle flere sider"
+     ],
+     "a": 0, "w": "En tydelig kontrast tidlig i teksten fungerer som et varsel til leseren om hvilke krefter eller verdier som kommer til å stå mot hverandre.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    }
+   ]
+  },
+  {
+   "n": "Besjeling og personifikasjon",
+   "e": "👤",
+   "c": "#4a3a6b",
+   "q": [
+    {
+     "q": "Hva er besjeling (også kalt personifikasjon)?",
+     "o": [
+      "Å gi noe som ikke er levende, eller noe abstrakt, menneskelige eller levende egenskaper",
+      "Å sammenligne to ting med ordet 'som'",
+      "Å gjenta samme ord flere ganger",
+      "Å si det motsatte av det man mener"
+     ],
+     "a": 0, "w": "Besjeling/personifikasjon brukes ofte om det samme virkemiddelet: naturen, tingene eller følelsene får menneskelige trekk, som at 'vinden hvisker' eller 'sola smiler'.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hvilken setning er et eksempel på besjeling?",
+     "o": [
+      "Trærne vinket til oss i vinden",
+      "Trærne hadde grønne blader",
+      "Vi gikk forbi noen høye trær",
+      "Treet var tjue meter høyt"
+     ],
+     "a": 0, "w": "Å vinke er noe mennesker gjør - her får trærne denne menneskelige handlingen, selv om det egentlig bare er vinden som beveger grenene.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "«Klokka løp fra meg hele dagen, og jeg rakk aldri igjen.» Hva er det som blir besjelt her?",
+     "o": [
+      "Tiden/klokka, som får en menneskelig egenskap (å løpe)",
+      "Personen som forteller",
+      "Dagen som et sted",
+      "Ingenting - dette er bokstavelig talt"
+     ],
+     "a": 0, "w": "Klokker og tid kan ikke bokstavelig talt 'løpe' - det er en besjeling som skal vise hvor fort tiden føltes å gå.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hvorfor bruker forfattere besjeling og personifikasjon?",
+     "o": [
+      "For å gjøre naturen, tingene eller følelsene mer levende, og skape stemning eller nærhet for leseren",
+      "For å gjøre teksten vanskeligere å forstå",
+      "For å unngå å beskrive personer",
+      "Fordi det er et krav i rettskrivingen"
+     ],
+     "a": 0, "w": "Når noe livløst oppfører seg som et menneske, blir det lettere for leseren å kjenne på en stemning eller følelse knyttet til det.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "«Ensomheten fulgte henne som en skygge, dag etter dag.» Hvilket abstrakt begrep blir personifisert her, og hvilken effekt gir det?",
+     "o": [
+      "Ensomheten fremstilles som en følgesvenn med egen vilje, noe som gjør følelsen mer konkret og trykkende for leseren",
+      "Skyggen blir personifisert, ikke ensomheten",
+      "Det er ingen personifikasjon i denne setningen, bare en sammenligning",
+      "Dagen blir personifisert"
+     ],
+     "a": 0, "w": "Et abstrakt følelsesbegrep (ensomhet) blir gitt menneskelige egenskaper (å følge noen) - det gjør følelsen håndfast og nesten skremmende nær.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    }
+   ]
+  },
+  {
+   "n": "Skildring",
+   "e": "👁️",
+   "c": "#2e6a4a",
+   "q": [
+    {
+     "q": "Hva er en skildring?",
+     "o": [
+      "En detaljert beskrivelse som skal gi leseren et levende inntrykk, ofte ved å appellere til sansene",
+      "En kort oppsummering av handlingen",
+      "En liste over alle personene i teksten",
+      "Et annet ord for dialog"
+     ],
+     "a": 0, "w": "En skildring maler et bilde med ord - av et sted, en person, en stemning eller en følelse - slik at leseren kan se det for seg.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hva er en sanseskildring?",
+     "o": [
+      "En beskrivelse som bruker syn, hørsel, lukt, smak eller følelse for å gjøre noe levende for leseren",
+      "En beskrivelse av hva en person tenker",
+      "En beskrivelse av værmeldingen",
+      "En beskrivelse skrevet med rim"
+     ],
+     "a": 0, "w": "Sanseskildringer bruker de fem sansene for å gjøre en opplevelse konkret - ikke bare 'det var kaldt', men 'kulden bet i fingrene'.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hva er forskjellen på en ytre og en indre skildring?",
+     "o": [
+      "Ytre skildring beskriver det vi kan se eller høre utenfra (utseende, vær, omgivelser), indre skildring beskriver tanker og følelser inni en person",
+      "Ytre skildring brukes bare i dikt, indre skildring bare i noveller",
+      "Det er ingen forskjell - begge ordene betyr det samme",
+      "Ytre skildring er alltid kortere enn indre skildring"
+     ],
+     "a": 0, "w": "En ytre skildring viser hva som kan observeres utenfra, mens en indre skildring tar oss inn i tankene og følelsene til en person.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "«Regnet trommet mot vindusruta, og kulden bet i fingrene hennes.» Hva slags skildring er dette mest et eksempel på?",
+     "o": [
+      "En ytre sanseskildring - vi hører regnet og kjenner kulden gjennom hennes kropp",
+      "En indre skildring av tanker",
+      "En dialog mellom to personer",
+      "En oppsummering av handlingen"
+     ],
+     "a": 0, "w": "Setningen bruker hørsel (trommet) og følelse (kulden bet) for å gi et konkret, levende inntrykk av omgivelsene - en ytre sanseskildring.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hvorfor er en god skildring mer enn bare å liste opp mange detaljer?",
+     "o": [
+      "Fordi detaljene må velges med omhu for å skape en bestemt stemning eller si noe om situasjonen, ikke bare beskrive tilfeldig",
+      "Fordi flere detaljer alltid er bedre enn få",
+      "Fordi en skildring skal være så kort som mulig",
+      "Fordi detaljer ikke har noen betydning for stemningen"
+     ],
+     "a": 0, "w": "En dyktig forfatter velger ut de detaljene som forsterker akkurat den stemningen eller det inntrykket teksten trenger - ikke alt som kan sees eller høres.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    }
+   ]
+  },
+  {
+   "n": "Sammenligning og metafor",
+   "e": "🔀",
+   "c": "#2e4a5c",
+   "q": [
+    {
+     "q": "Hva er en sammenligning?",
+     "o": [
+      "Når man sammenligner to ting ved hjelp av et sammenligningsord, f.eks. 'rask som vinden'",
+      "Når man sier at en ting ER en annen ting",
+      "Når man gjentar samme ord flere ganger",
+      "Når man gir en ting menneskelige egenskaper"
+     ],
+     "a": 0, "w": "En sammenligning bruker ord som 'som' eller 'lik' for å knytte to ting sammen og vise en likhet.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hva er en metafor?",
+     "o": [
+      "Når man sier at noe ER noe annet, uten å bruke sammenligningsord som 'som', f.eks. 'livet er en reise'",
+      "Når man beskriver noe med alle fem sanser",
+      "Når man setter to motsetninger opp mot hverandre",
+      "Når man gjentar en lyd i starten av flere ord"
+     ],
+     "a": 0, "w": "I en metafor blir likheten påstått direkte, uten sammenligningsord - det ene kalles rett og slett det andre.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hva er hovedforskjellen mellom en sammenligning og en metafor?",
+     "o": [
+      "Sammenligningen bruker et sammenligningsord (som, lik), mens metaforen sier direkte at det ene ER det andre",
+      "Sammenligningen er alltid lengre enn metaforen",
+      "Metaforen brukes bare om personer, sammenligningen bare om ting",
+      "Det er ingen forskjell mellom dem"
+     ],
+     "a": 0, "w": "'Sterk som en okse' er en sammenligning. 'Han var en okse på fotballbanen' er en metafor - samme idé, men uten sammenligningsordet.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "«Hjertet hennes var en stein.» Er dette en sammenligning eller en metafor?",
+     "o": [
+      "Metafor, fordi hjertet sies å VÆRE en stein, uten noe sammenligningsord",
+      "Sammenligning, fordi det handler om et hjerte",
+      "Verken eller - dette er bokstavelig talt",
+      "Besjeling, fordi steinen får følelser"
+     ],
+     "a": 0, "w": "Hadde det stått 'hjertet hennes var kaldt som en stein', ville det vært en sammenligning. Uten sammenligningsordet blir det en metafor.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hvorfor kan en metafor ofte virke sterkere enn en sammenligning?",
+     "o": [
+      "Fordi metaforen påstår at noe faktisk ER noe annet, i stedet for bare å ligne på det, og det kan skape et sterkere bilde i leserens hode",
+      "Fordi metaforer alltid er kortere",
+      "Fordi metaforer bare kan brukes i dikt",
+      "Det er ikke noen forskjell i styrke mellom dem"
+     ],
+     "a": 0, "w": "Sammenligningen holder en viss avstand (ligner på), mens metaforen sletter avstanden helt (ER) - det kan oppleves mer direkte og kraftfullt.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    }
+   ]
+  },
+  {
+   "n": "Flere virkemidler",
+   "e": "✨",
+   "c": "#8a4a1f",
+   "q": [
+    {
+     "q": "Hva er gjentakelse som virkemiddel?",
+     "o": [
+      "Å gjenta et ord, en setning eller en lyd for å understreke noe eller skape rytme",
+      "Å bruke et sammenligningsord",
+      "Å si det motsatte av det man mener",
+      "Å beskrive noe med alle fem sanser"
+     ],
+     "a": 0, "w": "Gjentakelse brukes ofte for å forsterke en følelse eller skape en rytme leseren legger merke til, f.eks. i dikt eller taler.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hva er et symbol i en tekst?",
+     "o": [
+      "En konkret ting som står for noe mer enn seg selv, f.eks. en hvit due som symbol på fred",
+      "Et ord som rimer med et annet ord",
+      "En gjentakelse av samme bokstav",
+      "En beskrivelse av vær og årstid"
+     ],
+     "a": 0, "w": "Et symbol er en konkret gjenstand, et dyr eller et sted som representerer en større idé eller følelse i teksten.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hva er allitersjon?",
+     "o": [
+      "Når flere ord etter hverandre starter med samme forbokstav eller lyd, f.eks. 'vind og vær'",
+      "Når man gir noe menneskelige egenskaper",
+      "Når to ting sammenlignes med ordet 'som'",
+      "Når man overdriver noe voldsomt"
+     ],
+     "a": 0, "w": "Allitersjon skaper en egen klang og rytme i språket, og brukes ofte i dikt, reklame og faste uttrykk.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "Hva er ironi?",
+     "o": [
+      "Når man sier det motsatte av det man egentlig mener, ofte for å skape en humoristisk eller kritisk effekt",
+      "Når man beskriver noe veldig detaljert",
+      "Når man gjentar et ord mange ganger",
+      "Når man sammenligner to svært like ting"
+     ],
+     "a": 0, "w": "Ironi krever at leseren forstår at det som sies, ikke er ment bokstavelig - f.eks. å si 'for en fantastisk dag' midt i et skybrudd.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    },
+    {
+     "q": "«Jeg har sagt det tusen ganger!» Hvilket virkemiddel er dette et eksempel på?",
+     "o": [
+      "Overdrivelse (hyperbol)",
+      "Allitersjon",
+      "Symbol",
+      "Sammenligning"
+     ],
+     "a": 0, "w": "Overdrivelse (hyperbol) brukes for å forsterke et poeng - det er usannsynlig at noen bokstavelig talt har sagt noe tusen ganger.",
+     "imgs": [], "vis": "med", "sek": 5, "off": false
+    }
+   ]
+  }
+ ],
+ "lyn": {
+  "1": [
+   {"q": "Hva kalles det konkrete en tekst handler om - hva som skjer?", "o": ["Motiv", "Tema", "Budskap", "Skildring"], "a": 0, "w": "Motivet er den konkrete handlingen i teksten.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hva kalles det forfatteren vil fortelle eller lære leseren?", "o": ["Budskap", "Motiv", "Kontrast", "Allitersjon"], "a": 0, "w": "Budskapet er forfatterens innsikt eller påstand om livet.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hva kalles det når to motsetninger settes opp mot hverandre?", "o": ["Kontrast", "Metafor", "Gjentakelse", "Symbol"], "a": 0, "w": "En kontrast fremhever forskjeller, f.eks. lys mot mørke.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hva kalles det å gi en ikke-levende ting menneskelige egenskaper?", "o": ["Besjeling", "Sammenligning", "Ironi", "Skildring"], "a": 0, "w": "Besjeling (personifikasjon) gjør naturen eller tingene levende, f.eks. at 'vinden hvisker'.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hva kalles en detaljert beskrivelse som appellerer til sansene?", "o": ["Skildring", "Budskap", "Metafor", "Tema"], "a": 0, "w": "En skildring maler et bilde med ord, ofte ved hjelp av synet, hørselen og de andre sansene.", "imgs": [], "vis": "med", "sek": 5, "off": false}
+  ],
+  "2": [
+   {"q": "Hva kalles det overordnede, allmenne emnet i en tekst, ofte ett eller to ord?", "o": ["Tema", "Motiv", "Allitersjon", "Ironi"], "a": 0, "w": "Temaet er det generelle emnet bak hendelsene, f.eks. ensomhet eller mot.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hvilket ord brukes typisk i en sammenligning?", "o": ["Som", "Er", "Men", "Og"], "a": 0, "w": "'Som' (eller 'lik') kobler sammen det man sammenligner, f.eks. 'sterk som en okse'.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "«Sola lo mot oss hele morgenen.» Hvilket virkemiddel er dette?", "o": ["Besjeling", "Ironi", "Allitersjon", "Overdrivelse"], "a": 0, "w": "Sola får en menneskelig handling (å le) - det er besjeling.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hva kalles det når flere ord etter hverandre starter med samme lyd, f.eks. 'vind og vær'?", "o": ["Allitersjon", "Metafor", "Kontrast", "Symbol"], "a": 0, "w": "Allitersjon skaper klang og rytme i språket.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hva kalles en konkret ting som står for noe mer, f.eks. en due som står for fred?", "o": ["Symbol", "Metafor", "Motiv", "Skildring"], "a": 0, "w": "Et symbol representerer en større idé enn det konkret er.", "imgs": [], "vis": "med", "sek": 5, "off": false}
+  ],
+  "3": [
+   {"q": "«Livet er en berg-og-dalbane.» Hvilket virkemiddel er dette?", "o": ["Metafor", "Sammenligning", "Besjeling", "Allitersjon"], "a": 0, "w": "Livet sies rett og slett å VÆRE en berg-og-dalbane - uten sammenligningsord er dette en metafor.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hva kalles det når man sier det motsatte av det man egentlig mener?", "o": ["Ironi", "Overdrivelse", "Gjentakelse", "Sammenligning"], "a": 0, "w": "Ironi krever at leseren skjønner at ordene ikke skal tas bokstavelig.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hva kalles en beskrivelse av tankene og følelsene inni en person?", "o": ["Indre skildring", "Ytre skildring", "Sammenligning", "Symbol"], "a": 0, "w": "Indre skildring tar leseren inn i en persons tanke- og følelsesliv.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "«Jeg har ventet en evighet på bussen.» Hvilket virkemiddel er dette et eksempel på?", "o": ["Overdrivelse", "Allitersjon", "Symbol", "Besjeling"], "a": 0, "w": "Ingen venter bokstavelig talt en evighet - dette forsterker følelsen av at ventetiden føltes veldig lang.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hva er hovedforskjellen på motiv og tema?", "o": ["Motivet er den konkrete handlingen, temaet er det generelle emnet bak", "Motivet er alltid lengre enn temaet", "Tema finnes bare i dikt", "Det er ingen forskjell"], "a": 0, "w": "Motiv = hva som konkret skjer. Tema = det allmenne emnet handlingen handler om på et dypere plan.", "imgs": [], "vis": "med", "sek": 5, "off": false}
+  ],
+  "4": [
+   {"q": "«Angsten klamret seg fast til ham som en iskald hånd.» Hvilket virkemiddel er dette?", "o": ["Sammenligning", "Metafor", "Allitersjon", "Symbol"], "a": 0, "w": "Sammenligningsordet 'som' gjør dette til en sammenligning, ikke en metafor.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hvorfor bruker forfattere ofte kontraster?", "o": ["For å gjøre forskjeller og følelser tydeligere for leseren", "For å gjøre teksten lengre", "For å unngå å beskrive personer", "For å skjule budskapet"], "a": 0, "w": "Kontraster hjelper leseren å legge merke til og kjenne på en forskjell, f.eks. mellom trygghet og fare.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hva kalles det når et abstrakt begrep som døden eller håpet fremstilles som en person?", "o": ["Personifikasjon", "Allitersjon", "Ironi", "Sammenligning"], "a": 0, "w": "Personifikasjon gir et abstrakt begrep en fullstendig menneskelig rolle, f.eks. at 'håpet banket på døren'.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hva er en sanseskildring?", "o": ["En beskrivelse som bruker syn, hørsel, lukt, smak eller følelse", "En beskrivelse av en persons tanker", "En liste over hendelser i rekkefølge", "Et annet ord for dialog"], "a": 0, "w": "Sanseskildringer gjør en opplevelse konkret og levende for leseren.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hva er budskapet i en tekst som regel et uttrykk for?", "o": ["Forfatterens mening eller innsikt om livet, knyttet til temaet", "Hvor mange sider teksten har", "Hovedpersonens fulle navn", "Hvilket år teksten ble utgitt"], "a": 0, "w": "Budskapet er forfatterens 'konklusjon' på det temaet teksten handler om.", "imgs": [], "vis": "med", "sek": 5, "off": false}
+  ],
+  "5": [
+   {"q": "«Byen var et åpent sår i landskapet.» Hvilket virkemiddel er dette, og hvilken effekt skaper det?", "o": ["Metafor - skaper et sterkt, negativt inntrykk av byen som noe smertefullt og stygt", "Sammenligning - viser at byen ligner et sår", "Besjeling - byen får følelser", "Symbol - byen symboliserer krig"], "a": 0, "w": "Byen sies rett og slett å VÆRE et sår - en kraftfull metafor som skaper en sterk, negativ stemning.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hva bør en god analyse av et virkemiddel alltid inneholde, i tillegg til å navngi virkemiddelet?", "o": ["Et eksempel fra teksten og en forklaring av hvilken virkning eller effekt det skaper", "En oversettelse til engelsk", "En tegning av det virkemiddelet beskriver", "Forfatterens fødselsår"], "a": 0, "w": "Å bare navngi virkemiddelet er ikke nok - en god analyse viser HVOR det brukes og HVORFOR det virker som det gjør.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "«Tiden sto stille, men hjertet hennes raste.» Hvilke to virkemidler finner du i denne setningen?", "o": ["Besjeling (tiden sto stille) og kontrast (stillhet mot et rasende hjerte)", "Bare en sammenligning", "Bare allitersjon", "Bare et symbol"], "a": 0, "w": "Tiden får en menneskelig/levende egenskap (besjeling), og det settes opp mot hjertets rasende tempo - en tydelig kontrast.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "Hvorfor er det ikke nok å bare si at en tekst 'handler om vennskap' når du skal finne budskapet?", "o": ["Fordi vennskap da bare er temaet - budskapet må si noe MER om hva teksten mener om vennskap", "Fordi vennskap aldri kan være et tema", "Fordi budskap og tema alltid må være forskjellige ord", "Fordi lærere ikke liker ordet vennskap"], "a": 0, "w": "Vennskap er temaet (det generelle emnet). Budskapet må formuleres som en påstand teksten gir OM vennskap, f.eks. at sann vennskap tåler uenighet.", "imgs": [], "vis": "med", "sek": 5, "off": false},
+   {"q": "«Håpet hennes var en glo som nektet å slukne, selv i den kaldeste vinteren.» Hvilke virkemidler er flettet sammen her?", "o": ["Personifikasjon/metafor (håpet som en glo som nekter) og en kontrast (gloen mot kulden/vinteren)", "Bare allitersjon", "Bare en sammenligning", "Bare et symbol uten andre virkemidler"], "a": 0, "w": "Håpet blir en glo med egen vilje (metafor/personifikasjon), og dette stilles opp mot den kalde vinteren - en kontrast som forsterker bildet av et håp som kjemper for å overleve.", "imgs": [], "vis": "med", "sek": 5, "off": false}
+  ]
+ }
+}
