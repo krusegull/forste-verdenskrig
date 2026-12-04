@@ -93,7 +93,7 @@ const KATALOG = [
       {
         navn: "Er du smartere enn en 8.-klassing?",
         ikon: "🎓",
-        beskrivelse: "Konkurransen ER DU SMARTERE ENN EN 8.-KLASSING? – matte (mest statistikk/sannsynlighet), naturfag, samfunnsfag, norsk, engelsk, musikk og allmennkunnskap",
+        beskrivelse: "Konkurransen «Er du smartere enn en 8.-klassing?» – matte (mest statistikk/sannsynlighet), naturfag, samfunnsfag, norsk, engelsk, musikk, allmennkunnskap og leseforståelse",
         lenke: "tverrfaglig/8-klassing/index.html"
       }
     ]

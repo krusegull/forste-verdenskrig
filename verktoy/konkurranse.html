@@ -209,6 +209,13 @@ table.st td.n{text-align:right;font-weight:900}
 .memwrap img{max-height:58vh;max-width:32%;border-radius:10px;box-shadow:0 8px 26px rgba(0,0,0,.3)}
 .membar{height:10px;background:#e9e1c8;border-radius:999px;margin-top:14px;overflow:hidden}
 .membar i{display:block;height:100%;width:100%;background:var(--cc);transform-origin:left}
+.lesewrap{max-height:46vh;overflow:auto;background:#fff;border-radius:12px;padding:16px 20px;font-size:19px;line-height:1.55;box-shadow:inset 0 0 0 2px #e9e1c8}
+.lesewrap p{margin:0 0 12px}.lesewrap p:last-child{margin-bottom:0}
+.lesetxt{background:#e9e1c8;border-radius:12px;margin-bottom:14px}
+.lesetxt summary{cursor:pointer;font-weight:900;padding:10px 14px;list-style:none}
+.lesetxt summary::-webkit-details-marker{display:none}
+.lesetxt p{margin:0 14px 12px;font-size:16px;line-height:1.5}
+.lesetxt p:last-child{margin-bottom:14px}
 #lb{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;cursor:zoom-out;padding:2vh}
 #lb.on{display:flex}#lb img{max-width:96vw;max-height:96vh;border-radius:8px}
 .edimgs{display:flex;gap:6px;align-items:center;margin:4px 0 2px;flex-wrap:wrap}.edimgs img{height:60px;border-radius:6px}
@@ -305,17 +312,18 @@ const PARAMS=new URLSearchParams(location.search);
 const SETT=((PARAMS.get("sett")||"standard").toLowerCase().replace(/[^a-z0-9-]/g,""))||"standard";
 const SKEY="konk_sett_"+SETT, KEY="konk_spill_"+SETT, TILBAKE=PARAMS.get("tilbake")||"";
 const FAM=((PARAMS.get("fag")||SETT.split("-")[0]).toLowerCase().replace(/[^a-z0-9]/g,""))||"standard";
-const KC=["#8c2f39","#4a3a6b","#2e4a6b","#a8622e","#3a5a3e","#6b4423","#2e6a8a"];
-const KE=["📘","🧩","💡","🔍","🎨","⭐","👁️"];
-const MAXCAT=7, MAXOPT=6, LETTERS="ABCDEF";
-function emptyQ(){ return {q:"",o:["","","",""],a:0,w:"",imgs:[],vis:"med",sek:5,off:false}; }
+const KC=["#8c2f39","#4a3a6b","#2e4a6b","#a8622e","#3a5a3e","#6b4423","#2e6a8a","#6b5b3e"];
+const KE=["📘","🧩","💡","🔍","🎨","⭐","👁️","📖"];
+const MAXCAT=8, MAXOPT=6, LETTERS="ABCDEF";
+function emptyQ(){ return {q:"",o:["","","",""],a:0,w:"",imgs:[],vis:"med",sek:5,off:false,tekst:"",lesesek:30}; }
 function emptyCat(i){ return {n:"Kategori "+(i+1),e:KE[i%KE.length],c:KC[i%KC.length],besk:"",q:[0,1,2,3,4].map(emptyQ)}; }
 function emptySet(){ return {v:1,tittel:"Konkurranse",under:"",slutt:"",kat:[0,1,2,3,4,5].map(emptyCat),lyn:{1:[],2:[],3:[],4:[],5:[]}}; }
 const strip=s=>String(s==null?"":s).replace(/[<>]/g,"");
 const okImg=s=>typeof s==="string"&&/^data:image\/(png|jpeg|jpg|webp|gif);base64,[A-Za-z0-9+/=]+$/.test(s);
 function normQ(r){ r=r||{}; const o=Array.isArray(r.o)?r.o.slice(0,MAXOPT).map(strip):["",""]; while(o.length<2) o.push("");
   return {q:strip(r.q),o,a:Math.min(Math.max(0,+r.a||0),o.length-1),w:strip(r.w),imgs:(Array.isArray(r.imgs)?r.imgs:[]).filter(okImg).slice(0,6),
-    vis:["med","for","etter"].includes(r.vis)?r.vis:"med",sek:Math.min(30,Math.max(2,+r.sek||5)),off:!!r.off}; }
+    vis:["med","for","etter"].includes(r.vis)?r.vis:"med",sek:Math.min(30,Math.max(2,+r.sek||5)),off:!!r.off,
+    tekst:strip(r.tekst).slice(0,2200),lesesek:Math.min(90,Math.max(10,+r.lesesek||30))}; }
 function normSet(s){ if(!s||typeof s!=="object"||!Array.isArray(s.kat)||!s.kat.length) throw new Error("ugyldig");
   const out={v:1,tittel:strip(s.tittel||"Konkurranse").slice(0,60),under:strip(s.under).slice(0,140),slutt:strip(s.slutt).slice(0,400),kat:[],lyn:{}};
   s.kat.slice(0,MAXCAT).forEach((c,i)=>{ const q=Array.isArray(c.q)?c.q:[]; out.kat.push({n:strip(c.n||"Kategori "+(i+1)).slice(0,40),e:strip(c.e||KE[i%KE.length]).slice(0,4),
@@ -335,6 +343,7 @@ function clean(r){ const keep=r.o.map((t,i)=>[String(t).trim(),i]).filter(x=>x[0
   const bad=!r.q.trim()||keep.length<2||a<0;
   const q={q:r.q,o:keep.map(x=>x[0]),a:Math.max(0,a),w:r.w||"",off:r.off||bad,bad};
   if(r.imgs.length){ if(r.vis==="for") q.mem={imgs:r.imgs,sec:r.sek}; else if(r.vis==="etter") q.after=r.imgs; else q.img=r.imgs; }
+  if(r.tekst&&r.tekst.trim()) q.lese={tekst:r.tekst,sek:r.lesesek};
   return q; }
 const CATS=[], LYN={1:[],2:[],3:[],4:[],5:[]};
 function rebuild(){ CATS.length=0; QSET.kat.forEach(c=>CATS.push({n:c.n,e:c.e,c:c.c,besk:c.besk||"",q:c.q.map(clean)})); for(let t=1;t<=5;t++) LYN[t]=QSET.lyn[t].map(clean); }
@@ -624,12 +633,15 @@ function optsHTML(q){ return `<div class="opts">${q.o.map((o,i)=>`<button class=
 function shufQ(q){ const idx=shuffle(q.o.map((_,i)=>i)); return {...q,o:idx.map(i=>q.o[i]),a:idx.indexOf(q.a)}; }
 function ask(S){
   if(S.q.mem && !S.memDone) return showMem(S);
+  if(S.q.lese && !S.leseDone) return showLese(S);
   S.q=shufQ(S.q);
   const g=G.groups[S.gi], val=S.mode==="help"?250:S.tier*100*S.mult;
   const label = S.mode==="help" ? `🙋 Samarbeid med ${esc(G.groups[S.helper].name)}`+(S.cat?` · ${S.cat.e} ${S.cat.n}`:"") : S.mode==="own" ? (S.cat?`${S.cat.e} ${S.cat.n}`:"🎯 Ekstraspørsmål") : S.mode==="random" ? "🎲 Tilfeldig lag" : "⚡ Lynrunde";
   const st={stud:-1,usedG:false,felt:false,tries:0,done:false};
   openOv(S.cat?S.cat.c:"#55452a", g.sym, esc(g.name), label+(S.tier===5&&S.mode==="own"?" · ⚔️ ANGREPSSPØRSMÅL":""),
-   `${teamHTML(S.gi)}${S.mode==="help"?teamHTML(S.helper,"🙋 Hjelper"):""}${whoHTML(S.gi)}${imgsHTML(S.q.img)}<div class="qt">${esc(S.q.q)}</div>${optsHTML(S.q)}
+   `${teamHTML(S.gi)}${S.mode==="help"?teamHTML(S.helper,"🙋 Hjelper"):""}${whoHTML(S.gi)}${imgsHTML(S.q.img)}
+    ${S.q.lese?`<details class="lesetxt" open><summary>📖 Teksten (klikk for å skjule/vise)</summary><p>${esc(S.q.lese.tekst).replace(/\n+/g,"</p><p>")}</p></details>`:""}
+    <div class="qt">${esc(S.q.q)}</div>${optsHTML(S.q)}
     ${S.mode==="own"&&g.cards.length?`<div class="pw" id="pw">${[...new Set(g.cards)].filter(c=>c!=="skjold").map(c=>`<button data-c="${c}">${CARDS[c].e} Bruk ${CARDS[c].n} – ${CARDS[c].d.toLowerCase()}</button>`).join("")}</div>`:""}
     ${hasJoker(g)?`<div class="pw" id="jokerRow"><button id="jokerBtn">${JOKER.e} Bruk ${esc(g.name)} sin Joker – ${JOKER.d.toLowerCase()} (kan brukes én gang i hele spillet)</button></div>`:""}
     <div class="res" id="res"></div><div class="ex" id="ex"></div><div class="act" id="act"></div>`, val+" p");
@@ -853,6 +865,7 @@ function rules(){
  <li><b>Faser (vanskelighet):</b> ${faser}</li>
  <li><b>Maktkort</b> (tilfeldig ved 300+ riktig): ${kort}</li>
  <li>${JOKER.e} <b>Nytt - ${JOKER.n}:</b> hvert lag har i tillegg ÉN garantert joker for hele spillet - ${JOKER.d.toLowerCase()}. Knappen vises på spørsmålet til laget har brukt den.</li>
+ <li>📖 <b>Nytt - Leseoppgaver:</b> noen spørsmål starter med en tekst laget må lese i 30 sekunder før svaralternativene vises. Teksten blir liggende synlig (kan slås av/på) mens de svarer.</li>
  <li>🏆 <b>Nytt - Toppliste:</b> trykk når som helst for å se hvem som leder, med 1., 2., 3. plass.</li>
  ${katListe}</ul></div>
  <div class="act"><button class="big" id="rc">Skjønner!</button></div>`); $("rc").onclick=closeOv; }
@@ -870,6 +883,16 @@ function showMem(S){ const g=G.groups[S.gi], m=S.q.mem, sec=m.sec||5, val=S.mode
   $("memGo").onclick=()=>{ SND.gong(); $("qb").innerHTML=`<div class="memwrap">${m.imgs.map(s=>`<img src="${esc(s)}" alt="">`).join("")}</div><div class="membar"><i id="memI"></i></div>`;
     const t0=Date.now(), iv=setInterval(()=>{ const f=Math.max(0,1-(Date.now()-t0)/(sec*1000)); const e=$("memI"); if(e) e.style.transform=`scaleX(${f})`; if(f<=0){ clearInterval(iv); S.memDone=true; ask(S); } },50); };
   $("memGo").focus(); }
+/* Leseoppgave: laget MÅ lese teksten i et fast antall sekunder før
+   svaralternativene vises (ikke mulig å hoppe over) - teksten blir
+   værende synlig (i en slå-sammen-boks) når spørsmålet dukker opp, siden
+   dette tester LESEFORSTÅELSE, ikke hukommelse (i motsetning til "Se
+   nøye!" over, som bevisst skjuler bildene igjen). */
+function showLese(S){ const g=G.groups[S.gi], L=S.q.lese, val=S.mode==="help"?250:S.tier*100*S.mult, col=S.cat?S.cat.c:"#2e6a8a";
+  openOv(col,g.sym,esc(g.name),"📖 Lesetid",`${teamHTML(S.gi)}<div class="qt">Les teksten nøye! Dere har ${L.sek} sekunder. Spørsmålet kommer etterpå.</div>
+   <div class="lesewrap"><p>${esc(L.tekst).replace(/\n+/g,"</p><p>")}</p></div><div class="membar"><i id="leseI"></i></div>`,val+" p");
+  const t0=Date.now(), iv=setInterval(()=>{ const f=Math.max(0,1-(Date.now()-t0)/(L.sek*1000)); const e=$("leseI"); if(e) e.style.transform=`scaleX(${f})`;
+    if(f<=0){ clearInterval(iv); SND.gong(); S.leseDone=true; ask(S); } },50); }
 function chooseHelper(gi){ const g=G.groups[gi], others=G.groups.map((x,k)=>k).filter(k=>k!==gi);
   openOv("#4a3a6b","🙋",esc(g.name),"Samarbeid",`${teamHTML(gi)}<div class="qt">Hvilket lag vil dere spørre om hjelp?</div><p style="font-size:18px">Etterpå velger dere et spørsmål på tavla. Svarer dere riktig, får dere 250 poeng. Hvis hjelperlaget bidro til det riktige svaret, får de også 250 poeng. Feil svar koster ingenting.</p><div class="gbtns">${others.map(k=>`<button style="background:${G.groups[k].col};color:#fff" data-k="${k}">${G.groups[k].sym} ${esc(G.groups[k].name)}</button>`).join("")}</div>`);
   $("qb").querySelectorAll(".gbtns button").forEach(b=>b.onclick=()=>{ SND.click(); closeOv(); showBoard(gi,1,+b.dataset.k); }); }
@@ -893,6 +916,9 @@ function qCard(pid,r,label,isLyn){ const cl=clean(r), empty=!r.q.trim()&&r.o.eve
   const tag=r.off?'<span class="tag off">Hoppes over</span>':empty?'<span class="tag warn">Tomt – brukes ikke</span>':cl.bad?'<span class="tag warn">Mangler spørsmål, riktig svar eller to alternativer – brukes ikke</span>':'<span class="tag ok">Klar</span>';
   return `<div class="eq ${r.off?'isoff':''}" data-p="${pid}">
    <div class="eqh"><b>${label}</b>${tag}<span class="sp"></span>${isLyn?`<button class="mini danger" data-act="delq">🗑 Slett</button>`:`<button class="mini" data-act="clear">Tøm</button><button class="mini ${r.off?'on':'danger'}" data-act="off">${r.off?'↩ Ta med igjen':'⏸ Hopp over'}</button>`}</div>
+   <label class="lb">Lesetekst <span class="note">(valgfritt - en kort tekst laget må lese FØR de får se svaralternativene, f.eks. en nyhetssak eller forskningsartikkel)</span></label>
+   <textarea class="inp" rows="4" data-f="tekst" placeholder="Lim inn teksten elevene skal lese her - la stå tomt for et vanlig spørsmål uten lesetekst">${esc(r.tekst||"")}</textarea>
+   <div class="orow" style="margin:4px 0 10px"><label class="note">Lesetid:</label><input class="inp" type="number" min="10" max="90" data-f="lesesek" value="${r.lesesek||30}" style="width:80px"><span class="note">sekunder før svaralternativene vises (brukes bare når det er en lesetekst over)</span></div>
    <label class="lb">Spørsmål</label><textarea class="inp" rows="2" data-f="q" placeholder="Skriv spørsmålet her">${esc(r.q)}</textarea>
    <label class="lb">Svaralternativer <span class="note">– kryss av for riktig svar. Tomme alternativer blir ikke vist.</span></label>
    ${r.o.map((o,i)=>`<div class="orow"><label class="rad" title="Riktig svar"><input type="radio" name="a_${pid}" value="${i}" ${i===r.a?'checked':''}><span>${LETTERS[i]}</span></label><input class="inp" data-o="${i}" value="${esc(o)}" placeholder="Alternativ ${LETTERS[i]}"><button class="mini danger" data-act="delo" data-i="${i}" ${r.o.length<=2?'disabled':''} title="Slett alternativet">✕</button></div>`).join("")}
@@ -937,7 +963,8 @@ function renderEditor(){
   }
   $("edBody").querySelectorAll("[data-ladd]").forEach(x=>x.onclick=()=>{ QSET.lyn[+x.dataset.ladd].push(emptyQ()); rer(); });
   $("edBody").querySelectorAll(".eq[data-p]").forEach(box=>{ const pid=box.dataset.p, r=getRef(pid);
-    box.querySelectorAll("textarea[data-f],input[data-f]").forEach(x=>x.oninput=()=>{ const f=x.dataset.f; r[f]=f==="sek"?Math.min(30,Math.max(2,+x.value||5)):strip(x.value); saveSet(); });
+    box.querySelectorAll("textarea[data-f],input[data-f]").forEach(x=>x.oninput=()=>{ const f=x.dataset.f;
+      r[f]=f==="sek"?Math.min(30,Math.max(2,+x.value||5)):f==="lesesek"?Math.min(90,Math.max(10,+x.value||30)):strip(x.value); saveSet(); });
     box.querySelectorAll("select[data-f]").forEach(x=>x.onchange=()=>{ r.vis=x.value; rer(); });
     box.querySelectorAll("[data-o]").forEach(x=>x.oninput=()=>{ r.o[+x.dataset.o]=strip(x.value); saveSet(); });
     box.querySelectorAll('input[type=radio]').forEach(x=>x.onchange=()=>{ r.a=+x.value; rer(); });

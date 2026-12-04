@@ -1,7 +1,7 @@
 {
  "v": 1,
- "tittel": "ER DU SMARTERE ENN EN 8.-KLASSING?",
- "under": "Matte, naturfag, samfunnsfag, norsk, engelsk, musikk og allmennkunnskap - pensum fra 8.-10. trinn",
+ "tittel": "Er du smartere enn en 8.-klassing?",
+ "under": "Matte, naturfag, samfunnsfag, norsk, engelsk, musikk, allmennkunnskap og leseforståelse - pensum fra 8.-10. trinn",
  "slutt": "Still de vanskeligste spørsmålene til en ekte 8.-klassing etterpå, og se om de gjør det bedre enn dere! 😄",
  "kat": [
   {
@@ -45,7 +45,7 @@
   },
   {
    "n": "Norsk",
-   "e": "📖",
+   "e": "✍️",
    "c": "#b45309",
    "besk": "Retorikk, kilder og saklig argumentasjon - kompetansemål NOR01-08.",
    "q": [
@@ -93,6 +93,24 @@
     { "q": "Hvor mange strenger har en vanlig (akustisk) gitar?", "o": ["4", "5", "6", "7"], "a": 2, "w": "En vanlig gitar har 6 strenger.", "imgs": [], "vis": "med", "sek": 5, "off": false },
     { "q": "Hvilket tall er pi (π) avrundet til to desimaler?", "o": ["3,41", "3,14", "3,12", "2,14"], "a": 1, "w": "Pi er ca. 3,14159... og avrundes vanligvis til 3,14.", "imgs": [], "vis": "med", "sek": 5, "off": false },
     { "q": "Hvilket grunnstoff er det eneste metallet som er flytende ved vanlig romtemperatur?", "o": ["Jern", "Kvikksølv", "Gull", "Aluminium"], "a": 1, "w": "Kvikksølv er det eneste metallet som er flytende ved romtemperatur (ca. 20 °C).", "imgs": [], "vis": "med", "sek": 5, "off": false }
+   ]
+  },
+  {
+   "n": "Leseforståelse",
+   "e": "📖",
+   "c": "#6b5b3e",
+   "besk": "Les en kort tekst i 30 sekunder, og svar på et spørsmål om innholdet. Enkle faktaspørsmål (f.eks. et årstall) gir 100-200 poeng - å finne formålet eller budskapet i teksten er vanskeligere og gir derfor mer (400-500 poeng).",
+   "q": [
+    { "q": "Hvilket år landet Apollo 11 på månen, ifølge teksten?", "o": ["1965", "1969", "1972", "1959"], "a": 1, "w": "Teksten sier at Apollo 11 landet på månen 20. juli 1969.", "imgs": [], "vis": "med", "sek": 5, "off": false,
+      "tekst": "Den 20. juli 1969 landet romfartøyet Apollo 11 på månen. Astronauten Neil Armstrong ble det første mennesket som satte sin fot på månens overflate, og uttalte de berømte ordene: «Dette er ett lite skritt for et menneske, ett stort sprang for menneskeheten.» Oppdraget var et resultat av den amerikanske romfartsorganisasjonen NASAs mangeårige arbeid under det som ble kalt romkappløpet mot Sovjetunionen.", "lesesek": 30 },
+    { "q": "Ifølge teksten, hvor stor andel av maten vi spiser er avhengig av pollinerende insekter?", "o": ["En tidel", "En fjerdedel", "En tredjedel", "Halvparten"], "a": 2, "w": "Teksten sier at forskere anslår at rundt en tredjedel av maten vi spiser er avhengig av pollinerende insekter.", "imgs": [], "vis": "med", "sek": 5, "off": false,
+      "tekst": "Bier er avgjørende for mye av maten vi spiser. Når en bie flyr fra blomst til blomst for å samle nektar, fester pollenkorn seg til kroppen og føres videre til neste blomst. Denne pollineringen gjør at mange planter kan danne frø og frukt. Forskere anslår at rundt en tredjedel av all maten vi spiser, er avhengig av pollinerende insekter som bier.", "lesesek": 30 },
+    { "q": "Hva handler denne forskningsteksten hovedsakelig om?", "o": ["Hvordan sosiale medier fungerer teknisk", "Sammenhengen mellom skjermtid om kvelden og søvn hos ungdom", "Hvor mange elever som finnes i Norge", "Hvorfor voksne bør sove mer enn ungdom"], "a": 1, "w": "Teksten handler om en studie som undersøkte sammenhengen mellom kveldsbruk av sosiale medier og søvnkvalitet hos ungdom.", "imgs": [], "vis": "med", "sek": 5, "off": false,
+      "tekst": "En ny studie fra et forskningsinstitutt har sett på sammenhengen mellom skjermtid og søvnkvalitet hos ungdom. Forskerne fulgte 500 elever mellom 13 og 16 år over seks måneder. Resultatene viste at elever som brukte mer enn tre timer på sosiale medier om kvelden, i snitt sovnet 40 minutter senere enn de som brukte mindre tid. Forskerne understreker at studien ikke beviser at skjermtid alene forårsaker dårligere søvn, men at sammenhengen er tydelig nok til at de anbefaler mindre skjermbruk rett før leggetid.", "lesesek": 30 },
+    { "q": "Hva er hovedformålet med kampanjen som beskrives i teksten?", "o": ["Å selge mer brus til ungdom", "Å redusere sukkerinntaket blant ungdom", "Å informere om idrettslag i Norge", "Å dokumentere hvor mye sukker voksne drikker"], "a": 1, "w": "Formålet med kampanjen er å redusere sukkerinntaket blant ungdom - det er dette hele teksten bygger opp mot, ikke bare de enkelte detaljene (plakater, samarbeid med idrettslag).", "imgs": [], "vis": "med", "sek": 5, "off": false,
+      "tekst": "Helsemyndighetene har lansert en kampanje som oppfordrer ungdom til å drikke mer vann og mindre brus. I en pressemelding vises det til at norsk ungdom i snitt drikker svært mye sukker i året gjennom søte drikker. Kampanjen inkluderer plakater på skoler, innlegg i sosiale medier og et samarbeid med idrettslag over hele landet. Målet er å redusere sukkerinntaket blant unge i årene som kommer.", "lesesek": 30 },
+    { "q": "Hva er det egentlige budskapet i denne teksten, utover at isbreene smelter?", "o": ["At isbreer bare er fine turmål", "At smeltende isbreer kan få praktiske konsekvenser for vann- og strømforsyning", "At Norge bør slutte å produsere strøm", "At forskere liker å reise til isbreer"], "a": 1, "w": "Teksten peker på en konkret konsekvens utover selve smeltingen: isbreene fungerer som vannreservoarer, og når de forsvinner kan det påvirke både strømproduksjon og drikkevann. Det er det egentlige budskapet, ikke bare observasjonen at isen smelter.", "imgs": [], "vis": "med", "sek": 5, "off": false,
+      "tekst": "En rapport fra et klimaforskningssenter viser at isbreene i Norge har smeltet raskere de siste ti årene enn i hele forrige århundre til sammen. Forskerne bak rapporten peker på at breene ikke bare er vakre turmål, men også fungerer som enorme vannreservoarer som forsyner elver og kraftverk med vann gjennom sommeren. «Når breene forsvinner, forsvinner også denne bufferen», sier en av forskerne bak rapporten. Rapporten konkluderer med at endringene vil kunne påvirke både strømproduksjon og drikkevannsforsyning i deler av landet i tiårene som kommer.", "lesesek": 30 }
    ]
   }
  ],
