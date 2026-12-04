@@ -1,0 +1,887 @@
+{
+ "v": 1,
+ "tittel": "YUGA – side 8–12",
+ "under": "Kunnskapskamp om hinduismen – KRLE (Horisonter 9, side 8–12)",
+ "slutt": "Godt jobbet! Husk: dharma, samsara, karma, atman, moksha og Brahman – og at hinduer har respekt for alt levende.",
+ "kat": [
+  {
+   "n": "Hinduismen",
+   "e": "🕉️",
+   "c": "#0f766e",
+   "q": [
+    {
+     "q": "Hvor har hinduismen sine røtter?",
+     "o": [
+      "India",
+      "Persia",
+      "Kina",
+      "Egypt"
+     ],
+     "a": 0,
+     "w": "Hinduismen har sine røtter i India (s. 8–9).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvem grunnla hinduismen?",
+     "o": [
+      "Krishna",
+      "Gandhi",
+      "Ingen – den har ingen grunnlegger",
+      "Brahma"
+     ],
+     "a": 2,
+     "w": "Hinduismen har ingen grunnlegger.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva heter hinduismens hellige språk?",
+     "o": [
+      "Hindi",
+      "Sanskrit",
+      "Tamil",
+      "Bengali"
+     ],
+     "a": 1,
+     "w": "Sanskrit brukes ikke i hverdagen i dag, men fortsatt i religiøs sammenheng.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Boka sier at hinduismen har hatt mange begynnelser. Hva sammenligner den det med?",
+     "o": [
+      "Mange små elver som renner sammen i en stor elv",
+      "Et tre med mange greiner",
+      "En stjernehimmel",
+      "Et fjell med mange stier"
+     ],
+     "a": 0,
+     "w": "Mange små elver har rent sammen i en stor elv (s. 9).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvorfor har hinduer stort sett et vennlig forhold til andre religioner, ifølge boka?",
+     "o": [
+      "Mange mener at alle religioner egentlig handler om det samme og fører til samme mål",
+      "De tror ikke på guder",
+      "Gandhi bestemte det",
+      "Alle hinduer bor i India"
+     ],
+     "a": 0,
+     "w": "Det er en vanlig oppfatning i hinduismen (s. 9).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
+  },
+  {
+   "n": "Dharma og karma",
+   "e": "⚖️",
+   "c": "#15803d",
+   "q": [
+    {
+     "q": "Hva betyr karma?",
+     "o": [
+      "Handlingene og følgene av dem",
+      "Gjenfødsel",
+      "Frelse",
+      "Tempel"
+     ],
+     "a": 0,
+     "w": "Karma betyr handlingene og følgene av dem.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva betyr dharma?",
+     "o": [
+      "Den evige verdensordenen",
+      "Gjenfødsel",
+      "Sjelen",
+      "Frelse"
+     ],
+     "a": 0,
+     "w": "Dharma er den evige verdensordenen, der alt henger sammen.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "«Du blir hva du gjør», heter det i hinduismen. Hva kalles dette?",
+     "o": [
+      "Karmaloven",
+      "Dharmaloven",
+      "Samsara",
+      "Moksha"
+     ],
+     "a": 0,
+     "w": "Det er karmaloven (s. 9).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvorfor har alle mennesker plikter, ifølge tanken om dharma?",
+     "o": [
+      "For at verdensordenen ikke skal bli ødelagt",
+      "For å bli rike",
+      "For å slippe å gå i templet",
+      "For å bli prester"
+     ],
+     "a": 0,
+     "w": "Menneskene må hjelpe til med å opprettholde dharma (s. 9).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Kan en hindu som har levd et dårlig liv, unngå en dårlig gjenfødsel?",
+     "o": [
+      "Nei – ingen kan slippe unna karmaloven",
+      "Ja, ved å be mye",
+      "Ja, hvis presten tilgir",
+      "Ja, ved å gi penger til templet"
+     ],
+     "a": 0,
+     "w": "For ingen kan slippe unna karmaloven (s. 10).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
+  },
+  {
+   "n": "Samsara og døden",
+   "e": "🔄",
+   "c": "#1d4ed8",
+   "q": [
+    {
+     "q": "Hva kalles den uendelige rekken av gjenfødsler?",
+     "o": [
+      "Samsara",
+      "Moksha",
+      "Dharma",
+      "Atman"
+     ],
+     "a": 0,
+     "w": "Samsara – rekken av gjenfødsler.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva gjør hinduer med de døde?",
+     "o": [
+      "De brennes på et bål",
+      "De begraves på kirkegården",
+      "De senkes i havet",
+      "De legges i templet"
+     ],
+     "a": 0,
+     "w": "De døde blir brent på et bål (s. 9).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvor spres asken gjerne etter de døde?",
+     "o": [
+      "I den hellige elva Ganges",
+      "I havet ved Mumbai",
+      "På et fjell",
+      "I templet"
+     ],
+     "a": 0,
+     "w": "Asken spres i Ganges, dersom man har mulighet til det.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvorfor finnes det ikke kirkegårder for hinduer, ifølge boka?",
+     "o": [
+      "Fordi døden fører til en ny gjenfødsel",
+      "Fordi det er forbudt ved lov",
+      "Fordi det er for lite plass i India",
+      "Fordi de døde legges i templet"
+     ],
+     "a": 0,
+     "w": "Siden døden fører til en ny gjenfødsel, finnes det ikke kirkegårder (s. 9).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvordan er det vanlig å tenke om tiden i hinduismen, ifølge boka?",
+     "o": [
+      "Som en sirkel uten absolutt begynnelse eller slutt",
+      "Som en linje med én retning",
+      "At tiden står stille",
+      "At tiden går baklengs"
+     ],
+     "a": 0,
+     "w": "I Vesten tenkes tiden ofte som en linje – i Østen mer som en sirkel (s. 10).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
+  },
+  {
+   "n": "Atman og moksha",
+   "e": "🪷",
+   "c": "#be185d",
+   "q": [
+    {
+     "q": "Hva heter den evige sjelen i alle levende vesener?",
+     "o": [
+      "Atman",
+      "Brahman",
+      "Karma",
+      "Dharma"
+     ],
+     "a": 0,
+     "w": "Atman er den evige sjelen.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva kalles det å bryte ut av rekken av gjenfødsler?",
+     "o": [
+      "Moksha",
+      "Samsara",
+      "Karma",
+      "Sanskrit"
+     ],
+     "a": 0,
+     "w": "Moksha – frigjøring fra gjenfødslene.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva er et annet ord for Brahman, ifølge boka?",
+     "o": [
+      "Verdenssjelen",
+      "Atman",
+      "Karmaloven",
+      "Verdensordenen"
+     ],
+     "a": 0,
+     "w": "Brahman kalles også verdenssjelen. Det betyr at Gud finnes i alt.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvilket bilde bruker boka for moksha?",
+     "o": [
+      "En regndråpe som faller i sjøen og blir ett med verdenshavet",
+      "En fugl som flyr ut av et bur",
+      "Et lys som slukkes",
+      "Et frø som blir til et tre"
+     ],
+     "a": 0,
+     "w": "Atman blir ett med Brahman, slik regndråpen blir ett med havet (s. 10).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva er den vanligste måten å nå moksha på, ifølge boka?",
+     "o": [
+      "Å tilbe en gud eller gudinne",
+      "Å dø i Varanasi",
+      "Å bade i Ganges hver dag",
+      "Å bli prest"
+     ],
+     "a": 0,
+     "w": "Det finnes flere måter, men den vanligste er å tilbe en gud eller gudinne (s. 10).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
+  },
+  {
+   "n": "Dagliglivet",
+   "e": "🏠",
+   "c": "#c2410c",
+   "q": [
+    {
+     "q": "Hvem lærer barna om hinduismen helt fra de er små?",
+     "o": [
+      "Foreldrene",
+      "Bare prestene",
+      "Bare skolen",
+      "TV-en"
+     ],
+     "a": 0,
+     "w": "Foreldrene forteller historier om gudene og tar barna med på ritualer (s. 11).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva er en storfamilie?",
+     "o": [
+      "Foreldre, besteforeldre, barn, tanter og onkler bor i samme hus",
+      "En familie med mange barn",
+      "En familie som bor i en storby",
+      "En familie med mange kyr"
+     ],
+     "a": 0,
+     "w": "I India er storfamilier fortsatt vanlig (s. 12).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvordan hilser barna ofte besteforeldre, tanter og onkler?",
+     "o": [
+      "De bøyer seg og berører føttene deres",
+      "De håndhilser",
+      "De klemmer",
+      "De vinker"
+     ],
+     "a": 0,
+     "w": "Barna blir velsignet tilbake (s. 12).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva er en annen vanlig hilsen blant hinduer?",
+     "o": [
+      "Å holde håndflatene mot hverandre",
+      "Å bukke tre ganger",
+      "Å klappe i hendene",
+      "Å ta av seg skoene"
+     ],
+     "a": 0,
+     "w": "Å holde håndflatene mot hverandre er en vanlig hilsen (s. 12).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva drikker de fleste hinduer IKKE, ifølge boka?",
+     "o": [
+      "Alkohol",
+      "Melk",
+      "Te",
+      "Vann"
+     ],
+     "a": 0,
+     "w": "De fleste hinduer drikker heller ikke alkohol (s. 12).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
+  },
+  {
+   "n": "Respekt for alt levende",
+   "e": "🐄",
+   "c": "#7e22ce",
+   "q": [
+    {
+     "q": "Hvilket dyr er hellig i hinduismen?",
+     "o": [
+      "Kua",
+      "Grisen",
+      "Hunden",
+      "Hesten"
+     ],
+     "a": 0,
+     "w": "Kua er hellig, og ingen hinduer vil skade eller drepe en ku.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Omtrent hvor mange prosent av hinduene er vegetarer, ifølge boka?",
+     "o": [
+      "Rundt 30 prosent",
+      "Rundt 90 prosent",
+      "Rundt 60 prosent",
+      "Rundt 5 prosent"
+     ],
+     "a": 0,
+     "w": "Bare rundt 30 prosent. De fleste spiser noe kjøtt og fisk (s. 12).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva er en vegetar?",
+     "o": [
+      "En som unngår å spise kjøtt",
+      "En som bare spiser kjøtt",
+      "En prest i templet",
+      "En som faster hver dag"
+     ],
+     "a": 0,
+     "w": "Vegetar – en som unngår å spise kjøtt.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Et ordtak sier: «Den ene nyter et øyeblikks glede, den andre …» – hva?",
+     "o": [
+      "… mister livet sitt",
+      "… blir født på nytt som ku",
+      "… får god karma",
+      "… blir mett"
+     ],
+     "a": 0,
+     "w": "Ordtaket handler om å spise kjøttet til et annet levende vesen (s. 12).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvorfor spiser hinduer ikke kjøtt av ku eller okse?",
+     "o": [
+      "Fordi kua er hellig, og ingen vil skade eller drepe den",
+      "Fordi det er for dyrt",
+      "Fordi kjøttet smaker vondt",
+      "Fordi kyrne eies av templet"
+     ],
+     "a": 0,
+     "w": "I India går kyrne fritt rundt, og folk gir dem mat og drikke (s. 12).",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
+  }
+ ],
+ "lyn": {
+  "1": [
+   {
+    "q": "Er hinduismen den eldste eller yngste av verdensreligionene?",
+    "o": [
+     "Den eldste",
+     "Den yngste",
+     "Like gammel som kristendommen",
+     "Like gammel som islam"
+    ],
+    "a": 0,
+    "w": "Hinduismen er den eldste av verdensreligionene.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvilken elv er hellig for hinduer?",
+    "o": [
+     "Ganges",
+     "Nilen",
+     "Donau",
+     "Glomma"
+    ],
+    "a": 0,
+    "w": "Asken etter de døde spres gjerne i Ganges.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva tror hinduer skjer etter døden?",
+    "o": [
+     "Man blir født på nytt",
+     "Ingenting",
+     "Man kommer til himmelen for alltid",
+     "Man blir en stjerne"
+    ],
+    "a": 0,
+    "w": "Døden fører til en ny gjenfødsel.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvem har en atman?",
+    "o": [
+     "Alle levende vesener",
+     "Bare mennesker",
+     "Bare prester",
+     "Bare gudene"
+    ],
+    "a": 0,
+    "w": "Alle levende vesener har en evig sjel, atman.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva heter Shivas kone, som du ser på bildet på side 11?",
+    "o": [
+     "Parvati",
+     "Lakshmi",
+     "Durga",
+     "Sita"
+    ],
+    "a": 0,
+    "w": "Shiva og hans kone Parvati.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   }
+  ],
+  "2": [
+   {
+    "q": "Hva betyr frelse i hinduismen?",
+    "o": [
+     "Frigjøring fra gjenfødsel",
+     "Tilgivelse for synd",
+     "Å bli rik",
+     "Å bli prest"
+    ],
+    "a": 0,
+    "w": "Frelse betyr å bryte ut av rekken av gjenfødsler.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva betyr verdensorden?",
+    "o": [
+     "At alt i verden har sin plass, og at det finnes en evig orden",
+     "At alle må bo i samme land",
+     "At gudene bestemmer alt",
+     "At verden snart går under"
+    ],
+    "a": 0,
+    "w": "En viktig tanke i hinduismen.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Boka sammenligner atman som vandrer videre med …",
+    "o": [
+     "… å kle av seg gamle klær og ta på seg nye",
+     "… å flytte til et nytt hus",
+     "… et tog som bytter spor",
+     "… en sommerfugl"
+    ],
+    "a": 0,
+    "w": "Atman vandrer videre til en ny eksistens (s. 9–10).",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvilke kjennetegn har Shiva på bildet på side 11?",
+    "o": [
+     "Halvmåne, slange og trefork",
+     "Lotus, konkylie og klubbe",
+     "Elefanthode og mus",
+     "Fløyte og påfuglfjær"
+    ],
+    "a": 0,
+    "w": "Shivas kjennetegn er blant annet halvmånen, slangen og treforken.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvilke andre tror også på gjenfødsel, ifølge boka?",
+    "o": [
+     "Buddhister",
+     "Kristne",
+     "Muslimer",
+     "Jøder"
+    ],
+    "a": 0,
+    "w": "Både hinduer og buddhister tror på gjenfødsel.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   }
+  ],
+  "3": [
+   {
+    "q": "Hva betyr frelse i kristendommen, ifølge boka?",
+    "o": [
+     "Tilgivelse for synd",
+     "Frigjøring fra gjenfødsel",
+     "Å bli født på nytt som menneske",
+     "Å bade i en hellig elv"
+    ],
+    "a": 0,
+    "w": "I kristendommen handler frelse om tilgivelse for synd.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva kan føre til en dårlig gjenfødsel?",
+    "o": [
+     "Å ha vært egoistisk, grådig eller tatt livet av levende vesener",
+     "Å ha vært fattig",
+     "Å bo langt fra Ganges",
+     "Å være vegetar"
+    ],
+    "a": 0,
+    "w": "Den som har levd et dårlig liv, kan ikke unngå en dårlig gjenfødsel.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva kan en god gjenfødsel bety?",
+    "o": [
+     "Å bli født i en av de øverste klassene, eller til og med i gudeverdenen",
+     "Å bli født rik i Vesten",
+     "Å bli født som ku",
+     "Å slippe å dø"
+    ],
+    "a": 0,
+    "w": "Se side 10.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvorfor ønsker noen hinduer å leve enda flere liv?",
+    "o": [
+     "De har mer å lære eller flere ting å gjøre i denne verden",
+     "De er redde for Brahman",
+     "De vil bli rikere",
+     "De har glemt dharma"
+    ],
+    "a": 0,
+    "w": "«Visste du at» på side 11.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva er målet for de fleste hinduer?",
+    "o": [
+     "Å bryte ut av gjenfødslene – moksha",
+     "Å bli født på nytt så mange ganger som mulig",
+     "Å bli prest",
+     "Å reise til Varanasi én gang"
+    ],
+    "a": 0,
+    "w": "Målet er moksha.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   }
+  ],
+  "4": [
+   {
+    "q": "Hvordan er det vanlig å tenke om tiden i Vesten, ifølge boka?",
+    "o": [
+     "Som en linje som går framover",
+     "Som en sirkel",
+     "Som en spiral",
+     "At tiden står stille"
+    ],
+    "a": 0,
+    "w": "Fortid, nåtid og framtid – men én retning.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvem mener ofte at andre religioner også kan gi frelse, ifølge boka?",
+    "o": [
+     "Lærde hinduer",
+     "Ingen hinduer",
+     "Bare barna",
+     "Bare prestene i templet"
+    ],
+    "a": 0,
+    "w": "Blant lærde hinduer er det en utbredt oppfatning (s. 10).",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvordan kan hinduer bryte ut av gjenfødslene, i tillegg til å tilbe en gud?",
+    "o": [
+     "Ved å dø i den hellige byen Varanasi",
+     "Ved å spise kjøtt",
+     "Ved å reise til Norge",
+     "Ved å lese sanskrit høyt"
+    ],
+    "a": 0,
+    "w": "Se side 10.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva handler ordtaket «Den ene nyter et øyeblikks glede, den andre mister livet sitt» om?",
+    "o": [
+     "Å spise kjøttet til et annet levende vesen",
+     "Å vinne en konkurranse",
+     "Å feire en høytid",
+     "Å bade i Ganges"
+    ],
+    "a": 0,
+    "w": "Hinduer har respekt for alt levende.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvorfor bør en hindu alltid strebe etter å gjøre det gode?",
+    "o": [
+     "Det er riktig, og det kan gi et bedre liv neste gang",
+     "For å bli rik i dette livet",
+     "For å slippe å gå i templet",
+     "For å bli kjent"
+    ],
+    "a": 0,
+    "w": "Både fordi det er riktig, og fordi det kan gi en bedre gjenfødsel.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   }
+  ],
+  "5": [
+   {
+    "q": "Hvor viser dharma seg, ifølge boka?",
+    "o": [
+     "I naturlovene, i universet, blant menneskene og i alt levende",
+     "Bare i templet",
+     "Bare i de hellige skriftene",
+     "Bare i India"
+    ],
+    "a": 0,
+    "w": "En hellig orden der alt henger sammen (s. 9).",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvordan henger karma og samsara sammen?",
+    "o": [
+     "Karma avgjør hvordan man blir født på nytt i samsara",
+     "Samsara avgjør hvor mye karma man får",
+     "De har ingenting med hverandre å gjøre",
+     "Karma gjør at samsara stopper"
+    ],
+    "a": 0,
+    "w": "Alt man gjør, påvirker neste liv.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva er forskjellen på atman og Brahman?",
+    "o": [
+     "Atman er sjelen i hvert levende vesen, Brahman er verdenssjelen",
+     "Atman er en gud, Brahman er en prest",
+     "De er to navn på samme tempel",
+     "Atman er dyrenes sjel, Brahman er menneskenes"
+    ],
+    "a": 0,
+    "w": "Ved moksha blir atman ett med Brahman.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva har frelse i hinduismen og kristendommen felles, ifølge boka?",
+    "o": [
+     "Begge handler også om å bli forent med Gud",
+     "Begge handler om gjenfødsel",
+     "Begge handler om å bli rik",
+     "Ingenting"
+    ],
+    "a": 0,
+    "w": "Margteksten om frelse på side 10.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvorfor kalles hinduismen én religion, selv om det finnes mange måter å være hindu på?",
+    "o": [
+     "Det finnes noe felles som binder hinduenes tro sammen",
+     "Fordi én person grunnla den",
+     "Fordi alle hinduer bor i samme by",
+     "Fordi alle hinduer tilber den samme guden"
+    ],
+    "a": 0,
+    "w": "Felles ideer som dharma, samsara, karma og moksha (s. 9).",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   }
+  ]
+ }
+}
