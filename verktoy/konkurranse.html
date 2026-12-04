@@ -47,44 +47,45 @@ body.f0 #bg{background:radial-gradient(ellipse at 50% 30%,#22304a 0,#10141f 60%)
 .note{color:var(--muted);font-size:14px;font-weight:600}
 
 /* ---------- GAME ----------
-   Klassisk quiz-layout: en alltid synlig, horisontal poengstripe (#side)
-   øverst - ikke en smal sidekolonne - så poengstilling/rangering/hvem-sin-tur
-   er synlig uansett hva som vises i #main. Samme fargekoding for et lag
-   går igjen i stripa, tavla og spørsmålskortet (CSS-variabelen --gc). */
+   Klassisk quiz-layout: poengstripe/toppliste og knapper ligger i en
+   smal kolonne til HØYRE for hjul/tavle/spørsmål (#side), ikke over -
+   det gir mest mulig vertikal plass til det store hjulet. Samme
+   fargekoding for et lag går igjen i sidekolonnen, tavla og
+   spørsmålskortet (CSS-variabelen --gc). */
 #game{flex-direction:column}
-#stage{flex:1;min-width:0;display:flex;flex-direction:column;position:relative;min-height:0}
-#hud{display:flex;align-items:center;gap:14px;padding:12px 18px}
-#hud .logo{font-size:28px}
+#hud{display:flex;align-items:center;gap:14px;padding:10px 18px;flex:none}
 #faseLbl{font-family:Fraunces,serif;font-size:20px;font-weight:900}
 #faseLbl small{display:block;font-family:Nunito;font-size:13px;color:var(--muted);font-weight:800}
 #hud .sp{flex:1}
+#gamebody{flex:1;display:flex;flex-direction:row;min-height:0}
+#stage{flex:1;min-width:0;display:flex;flex-direction:column;position:relative;min-height:0}
 #main{flex:1;display:flex;align-items:center;justify-content:center;padding:10px 20px 20px;min-height:0;position:relative}
-#side{width:100%;flex:none;padding:10px 18px 8px;display:flex;flex-direction:column;gap:8px;border-bottom:1px solid var(--line);background:rgba(0,0,0,.14)}
-#groups{display:flex;flex-wrap:wrap;gap:8px}
-.gc{display:flex;align-items:center;gap:8px;border-radius:12px;padding:7px 10px;background:var(--panel);border:2px solid transparent;transition:all .35s;position:relative;cursor:pointer;flex:0 1 auto}
+#side{width:300px;flex:none;padding:12px 14px;display:flex;flex-direction:column;gap:8px;overflow-y:auto;border-left:1px solid var(--line);background:rgba(0,0,0,.14)}
+#groups{display:flex;flex-direction:column;gap:6px}
+.gc{display:flex;align-items:center;gap:9px;border-radius:12px;padding:8px 10px;background:var(--panel);border:2px solid transparent;transition:all .35s;position:relative;cursor:pointer}
 .gc.cur{border-color:var(--gc);background:rgba(255,255,255,.18);box-shadow:0 0 22px -4px var(--gc)}
-.gc.cur::after{content:"▶ SPILLER NÅ";position:absolute;left:10px;bottom:-9px;background:var(--gc);color:#fff;font-size:10px;font-weight:900;letter-spacing:.4px;border-radius:999px;padding:1px 7px;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.gc.cur::after{content:"▶ SPILLER NÅ";position:absolute;right:10px;bottom:-9px;background:var(--gc);color:#fff;font-size:10px;font-weight:900;letter-spacing:.4px;border-radius:999px;padding:1px 7px;box-shadow:0 2px 6px rgba(0,0,0,.4)}
 .gc.flash{animation:flash .18s}
 @keyframes flash{50%{background:var(--gc)}}
 .gc.pick{background:var(--gc);color:#1b0f2a}
 .gc .rk{font-family:Fraunces,serif;font-weight:900;font-size:15px;width:20px;text-align:center;color:var(--muted)}
 .gc.r1 .rk{color:#ffd966}.gc.r2 .rk{color:#d7d7d7}.gc.r3 .rk{color:#d8985a}
-.gc .s{font-size:22px;width:28px;text-align:center}
-.gc .n{font-weight:900;font-size:14px;line-height:1.1}
+.gc .s{font-size:24px;width:28px;text-align:center}
+.gc .n{font-weight:900;font-size:15px;line-height:1.1}
 .gc .cards{font-size:13px;letter-spacing:1px;min-height:16px}
-.gc .p{margin-left:10px;font-family:Fraunces,serif;font-weight:900;font-size:21px;min-width:52px;text-align:right}
+.gc .p{margin-left:auto;font-family:Fraunces,serif;font-weight:900;font-size:22px;min-width:52px;text-align:right}
 .fl{position:absolute;right:12px;top:-8px;font-weight:900;font-size:22px;animation:fl 1.6s forwards;pointer-events:none}
 @keyframes fl{0%{opacity:0;transform:translateY(10px)}20%{opacity:1}100%{opacity:0;transform:translateY(-34px)}}
-#ctrl{display:flex;gap:6px;flex-wrap:wrap;padding-top:2px}
-#ctrl button{font-size:12.5px;padding:7px 10px}
+#ctrl{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding-top:6px;margin-top:4px;border-top:1px solid var(--line)}
+#ctrl button{font-size:12px;padding:8px 4px}
 
 /* wheel */
 #wheelBox{display:flex;flex-direction:column;align-items:center;gap:16px}
 #turnBig{font-family:Fraunces,serif;font-weight:900;font-size:clamp(26px,3.4vw,44px);text-align:center}
-#wheelWrap{position:relative;width:min(74vh,680px);height:min(74vh,680px)}
+#wheelWrap{position:relative;width:min(58vh,46vw,600px);height:min(58vh,46vw,600px)}
 #wheel{width:100%;height:100%;transition:transform 4.2s cubic-bezier(.12,.75,.12,1)}
-#pointer{position:absolute;left:50%;top:-18px;transform:translateX(-50%);width:0;height:0;border-left:28px solid transparent;border-right:28px solid transparent;border-top:54px solid #fff;filter:drop-shadow(0 4px 6px rgba(0,0,0,.5));z-index:2}
-#hubBtn{position:absolute;left:50%;top:50%;width:150px;height:150px;margin:-75px 0 0 -75px;border-radius:50%;border:7px solid #fff;background:radial-gradient(circle,#fff0c7,#d4a73d);color:#241a00;font-weight:900;font-size:21px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+#pointer{position:absolute;left:50%;top:-16px;transform:translateX(-50%);width:0;height:0;border-left:25px solid transparent;border-right:25px solid transparent;border-top:48px solid #fff;filter:drop-shadow(0 4px 6px rgba(0,0,0,.5));z-index:2}
+#hubBtn{position:absolute;left:50%;top:50%;width:135px;height:135px;margin:-67.5px 0 0 -67.5px;border-radius:50%;border:7px solid #fff;background:radial-gradient(circle,#fff0c7,#d4a73d);color:#241a00;font-weight:900;font-size:20px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
 #hubBtn:disabled{cursor:default}
 
 /* board */
@@ -168,7 +169,7 @@ table.st td.n{text-align:right;font-weight:900}
 .rules{font-size:16px;line-height:1.55}
 .rules b{color:#6b4423}
 .rules li{margin-bottom:5px}
-@media (max-width:1000px){ html,body{overflow:auto} .screen{position:absolute;min-height:100%} #side{padding:8px 12px 6px} .bgrid{gap:5px} .opts{grid-template-columns:1fr} }
+@media (max-width:1000px){ html,body{overflow:auto} .screen{position:absolute;min-height:100%} #gamebody{flex-direction:column} #side{width:auto;padding:8px 12px 6px;border-left:0;border-top:1px solid var(--line)} #groups{flex-direction:row;flex-wrap:wrap} #ctrl{grid-template-columns:1fr 1fr 1fr} .bgrid{gap:5px} .opts{grid-template-columns:1fr} }
 
 /* ---------- REDIGERING ---------- */
 #editor{position:fixed;inset:0;z-index:35;display:none;flex-direction:column;background:#120f14}
@@ -266,21 +267,23 @@ select.inp{font-weight:800}
 
 <!-- ================= GAME ================= -->
 <section id="game" class="screen">
- <aside id="side">
-  <div id="groups"></div>
-  <div id="ctrl">
-   <button class="ghost" id="lbBtn">🏆 Toppliste</button>
-   <button class="ghost" id="undoBtn">↶ Angre siste</button>
-   <button class="ghost" id="rules2">📜 Regler</button>
-   <button class="ghost" id="sndBtn">🔔 Lyd på</button>
-   <button class="ghost" id="fsBtn">⛶ Fullskjerm</button>
-   <button class="ghost" id="teachBtn">🔒 Lærer</button>
-   <button class="ghost" id="endBtn">🏁 Avslutt</button>
+ <div id="hud"><div id="faseLbl"></div><span class="sp"></span><div id="turnCount" style="font-weight:900;color:var(--muted)"></div></div>
+ <div id="gamebody">
+  <div id="stage">
+   <div id="main"></div>
   </div>
- </aside>
- <div id="stage">
-  <div id="hud"><span class="logo" id="hudLogo" style="font-size:22px;max-width:30vw;overflow:hidden;white-space:nowrap;text-overflow:ellipsis">Konkurranse</span><div id="faseLbl"></div><span class="sp"></span><div id="turnCount" style="font-weight:900;color:var(--muted)"></div></div>
-  <div id="main"></div>
+  <aside id="side">
+   <div id="groups"></div>
+   <div id="ctrl">
+    <button class="ghost" id="lbBtn">🏆 Toppliste</button>
+    <button class="ghost" id="undoBtn">↶ Angre siste</button>
+    <button class="ghost" id="rules2">📜 Regler</button>
+    <button class="ghost" id="sndBtn">🔔 Lyd på</button>
+    <button class="ghost" id="fsBtn">⛶ Fullskjerm</button>
+    <button class="ghost" id="teachBtn">🔒 Lærer</button>
+    <button class="ghost" id="endBtn">🏁 Avslutt</button>
+   </div>
+  </aside>
  </div>
 </section>
 
@@ -521,13 +524,36 @@ function startTurn(resumed){
    <div style="color:var(--muted);font-weight:800">Snurr skjebnehjulet!</div></div>`;
   $("hubBtn").onclick=spin;
 }
-function wheelSVG(){ const n=WHEEL.length; let s=`<svg id="wheel" viewBox="-110 -110 220 220">`;
-  WHEEL.forEach((w,i)=>{ const a0=(i/n)*2*Math.PI-Math.PI/2, a1=((i+1)/n)*2*Math.PI-Math.PI/2, r=104;
-    s+=`<path d="M0 0 L${r*Math.cos(a0)} ${r*Math.sin(a0)} A${r} ${r} 0 0 1 ${r*Math.cos(a1)} ${r*Math.sin(a1)} Z" fill="${w.c}" stroke="#fff" stroke-width="1.5"/>`;
-    const am=(a0+a1)/2, deg=am*180/Math.PI, short={choose:"VELG SELV",random:"TILFELDIG",lyn:"LYNRUNDE",double:"DOBBEL",gift:"BONUS",help:"SAMARBEID"}[w.k];
-    const fl=Math.cos(am)<0?` transform="rotate(180 56 0)"`:"";
-    s+=`<g transform="rotate(${deg})"><text${fl} x="56" y="3.5" text-anchor="middle" font-size="9.5" font-weight="900" fill="${w.cc}" font-family="Nunito" letter-spacing=".3">${short}</text>
-      <text x="90" y="5" text-anchor="middle" font-size="14" transform="rotate(90 90 0)">${w.e==="✖️2"?"✖️":w.e}</text></g>`; });
+/* Teksten MÅ være lesbar på alle 8 feltene. Ordet er skrevet RADIALT (fra
+   hubben og utover), så det som faktisk avgjør om det klipper, er om teksten
+   krasjer med hubben (innerst) eller ikonet (ytterst) - IKKE bredden på selve
+   kaka, som det så ut til først. Vi måler derfor den EKTE bredden hvert ord
+   faktisk blir i SVG-en (et usynlig prøve-element, samme skrift som vises),
+   og regner ut nøyaktig skriftstørrelse ut fra det, i stedet for å gjette. */
+function measureWheelLabels(labels){
+  const ns="http://www.w3.org/2000/svg", REF=100;
+  const probe=document.createElementNS(ns,"svg");
+  probe.setAttribute("width","0"); probe.setAttribute("height","0");
+  probe.style.cssText="position:absolute;left:-9999px;top:-9999px";
+  document.body.appendChild(probe);
+  const widths=labels.map(label=>{ const t=document.createElementNS(ns,"text");
+    t.setAttribute("font-size",REF); t.setAttribute("font-weight","900"); t.setAttribute("font-family","Nunito, sans-serif"); t.textContent=label;
+    probe.appendChild(t); let w=REF*label.length*0.6; try{ w=t.getBBox().width||w; }catch(e){} probe.removeChild(t); return w; });
+  document.body.removeChild(probe);
+  return widths.map(w=>w/REF); // bredde per enhet skriftstørrelse
+}
+function wheelSVG(){
+  const n=WHEEL.length, inner=30, outer=82, cx=(inner+outer)/2, maxW=(outer-inner)*0.94;
+  const SHORT={choose:"VELG SELV",random:"TILFELDIG",lyn:"LYNRUNDE",double:"DOBBEL",gift:"BONUS",help:"SAMARBEID"};
+  const labels=WHEEL.map(w=>SHORT[w.k]), ratios=measureWheelLabels(labels);
+  let s=`<svg id="wheel" viewBox="-110 -110 220 220">`;
+  WHEEL.forEach((w,i)=>{ const a0=(i/n)*2*Math.PI-Math.PI/2, a1=((i+1)/n)*2*Math.PI-Math.PI/2, rr=104;
+    s+=`<path d="M0 0 L${rr*Math.cos(a0)} ${rr*Math.sin(a0)} A${rr} ${rr} 0 0 1 ${rr*Math.cos(a1)} ${rr*Math.sin(a1)} Z" fill="${w.c}" stroke="#fff" stroke-width="1.5"/>`;
+    const am=(a0+a1)/2, deg=am*180/Math.PI, short=labels[i];
+    const fs=Math.min(9.5,Math.max(6,maxW/ratios[i]));
+    const fl=Math.cos(am)<0?` transform="rotate(180 ${cx} 0)"`:"";
+    s+=`<g transform="rotate(${deg})"><text${fl} x="${cx}" y="3.5" text-anchor="middle" font-size="${fs.toFixed(1)}" font-weight="900" fill="${w.cc}" font-family="Nunito" letter-spacing=".2">${short}</text>
+      <text x="92" y="5" text-anchor="middle" font-size="14" transform="rotate(90 92 0)">${w.e==="✖️2"?"✖️":w.e}</text></g>`; });
   s+=`<circle r="106" fill="none" stroke="#fff" stroke-width="3"/>`;
   for(let i=0;i<32;i++){ const a=i/32*2*Math.PI; s+=`<circle cx="${106*Math.cos(a)}" cy="${106*Math.sin(a)}" r="2.2" fill="#f0e2c0"/>`; }
   return s+`</svg>`; }
@@ -854,7 +880,7 @@ function chooseHelper(gi){ const g=G.groups[gi], others=G.groups.map((x,k)=>k).f
    settet mellom PC-er.
    ===================================================================== */
 let edTab="opp";
-function updSetup(){ if(typeof renderSett==="function"&&$("settSel")) try{ renderSett(); }catch(e){} const t=QSET.tittel||"Konkurranse"; $("sTitle").textContent=t; $("sUnder").textContent=QSET.under||""; $("hudLogo").textContent=t; document.title=t;
+function updSetup(){ if(typeof renderSett==="function"&&$("settSel")) try{ renderSett(); }catch(e){} const t=QSET.tittel||"Konkurranse"; $("sTitle").textContent=t; $("sUnder").textContent=QSET.under||""; document.title=t;
   const n=playable(); $("sCount").innerHTML=n?`✅ ${n} spørsmål er klare til bruk.`:`Det er ingen spørsmål her ennå. Trykk <b>✏️ Rediger spørsmål</b> for å lage dem, eller hent inn et ferdig sett.`; }
 function openEditor(){ $("editor").classList.add("on"); renderEditor(); }
 function closeEditor(){ saveSet(true); $("editor").classList.remove("on"); }
