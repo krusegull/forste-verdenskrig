@@ -36,7 +36,7 @@ const KATALOG = [
       {
         navn: "Nyheter i verden",
         ikon: "📰",
-        beskrivelse: "Konkurransen NYHETSKAMPEN – nyheter høsten 2026 + pensum i samfunnsfag, KRLE, matte, norsk og kroppsøving",
+        beskrivelse: "Konkurransen NYHETSKAMPEN – 100 spørsmål: nyheter høsten 2026 + pensum i samfunnsfag, KRLE, matte, norsk, kroppsøving og leseforståelse",
         lenke: "samfunnsfag/nyheter/index.html"
       }
     ]
