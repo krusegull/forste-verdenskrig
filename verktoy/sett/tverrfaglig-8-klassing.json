@@ -1,0 +1,131 @@
+{
+ "v": 1,
+ "tittel": "ER DU SMARTERE ENN EN 8.-KLASSING?",
+ "under": "Matte, naturfag, samfunnsfag, norsk, engelsk, musikk og allmennkunnskap - pensum fra 8.-10. trinn",
+ "slutt": "Still de vanskeligste spørsmålene til en ekte 8.-klassing etterpå, og se om de gjør det bedre enn dere! 😄",
+ "kat": [
+  {
+   "n": "Matte",
+   "e": "🔢",
+   "c": "#1d4ed8",
+   "besk": "Litt vanlig tallregning på de laveste nivåene, men mest statistikk og sannsynlighet (MAT01-06) - rett fra det dere jobber med nå.",
+   "q": [
+    { "q": "Hva kaller vi tallet som forekommer FLEST ganger i et datasett?", "o": ["Gjennomsnittet", "Medianen", "Typetallet", "Spredningen"], "a": 2, "w": "Typetallet (også kalt modus) er den verdien som opptrer oftest i datamaterialet.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Du låner 2000 kroner med 5 % rente i ett år. Hvor mye blir rentene?", "o": ["50 kr", "100 kr", "500 kr", "1000 kr"], "a": 1, "w": "5 % av 2000 kr er 2000 · 0,05 = 100 kr.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hva er medianen i datasettet 2, 3, 3, 5, 7?", "o": ["2", "3", "5", "7"], "a": 1, "w": "Tallene er allerede sortert: 2, 3, 3, 5, 7. Medianen er det midterste tallet, altså 3.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Du trekker tilfeldig ett tall blant tallene 1-10. Hva er sannsynligheten for å trekke et tall som er større enn 7?", "o": ["1/10", "3/10", "7/10", "3/7"], "a": 1, "w": "Tallene 8, 9 og 10 er større enn 7 - det er 3 gunstige utfall av 10 mulige, altså P = 3/10.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Et søylediagram over prisene i fem butikker har en y-akse som begynner på 1000 kr i stedet for 0 kr. Hva er problemet med dette?", "o": ["Diagrammet blir vanskeligere å lese", "Forskjellene mellom butikkene ser større ut enn de egentlig er", "Diagrammet kan ikke vise desimaltall", "Det er ikke lov å bruke søylediagram til priser"], "a": 1, "w": "Når y-aksen ikke starter på 0, blir selv små, reelle forskjeller visuelt overdrevet - diagrammet kan gi et misvisende inntrykk, selv om tallene er riktige.", "imgs": [], "vis": "med", "sek": 5, "off": false }
+   ]
+  },
+  {
+   "n": "Naturfag",
+   "e": "🧪",
+   "c": "#15803d",
+   "besk": "Kjemi, biologi, fysikk og jordas historie - kompetansemål NAT01-05.",
+   "q": [
+    { "q": "Hva kaller vi prosessen der planter bruker sollys til å lage energi?", "o": ["Celleånding", "Fotosyntese", "Forbrenning", "Destillasjon"], "a": 1, "w": "Fotosyntese er prosessen der planter omdanner lys, vann og CO2 til druesukker og oksygen.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hvilken gass utgjør mesteparten (ca. 78 %) av lufta vi puster inn?", "o": ["Oksygen", "Karbondioksid", "Nitrogen", "Hydrogen"], "a": 2, "w": "Lufta består av ca. 78 % nitrogen og ca. 21 % oksygen.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hva kaller vi teorien om at jordas plater beveger seg over tid?", "o": ["Evolusjonsteorien", "Platetektonikk", "Relativitetsteorien", "Kretsløpsteorien"], "a": 1, "w": "Platetektonikkteorien forklarer hvordan jordskorpens plater beveger seg og former kontinenter, fjellkjeder og jordskjelv over tid.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hvilket organsystem sender ut hormoner som blant annet styrer vekst og stress i kroppen?", "o": ["Fordøyelsessystemet", "Nervesystemet", "Hormonsystemet", "Skjelettsystemet"], "a": 2, "w": "Hormonsystemet (det endokrine systemet) skiller ut hormoner som sammen med nervesystemet styrer signaler i kroppen.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hva kaller vi effekten der klimagasser i atmosfæren fanger varme fra sola, slik at jorda blir varmere enn den ellers ville vært?", "o": ["Fotosynteseeffekten", "Drivhuseffekten", "Kretsløpseffekten", "Platetektonikk"], "a": 1, "w": "Drivhuseffekten gjør jorda levelig varm naturlig, men økt mengde klimagasser forsterker effekten og bidrar til globale klimaendringer.", "imgs": [], "vis": "med", "sek": 5, "off": false }
+   ]
+  },
+  {
+   "n": "Samfunnsfag",
+   "e": "🌍",
+   "c": "#7c3aed",
+   "besk": "Demokrati, rettigheter, kilder og konflikter - kompetansemål SAF01-05.",
+   "q": [
+    { "q": "Hvilken internasjonal organisasjon ble opprettet i 1945 for å fremme fred og samarbeid mellom land?", "o": ["EU", "NATO", "FN", "Røde Kors"], "a": 2, "w": "FN (De forente nasjoner) ble opprettet i 1945, etter andre verdenskrig, for å fremme fred, sikkerhet og samarbeid mellom land.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hva kaller vi det når en algoritme viser deg mest av det du allerede liker eller mener, slik at du får et snevrere bilde av verden?", "o": ["Kildekritikk", "Filterboble", "Demokrati", "Ytringsfrihet"], "a": 1, "w": "En filterboble oppstår når algoritmer tilpasser innholdet du ser etter det du har klikket på før, slik at du i mindre grad møter andre synspunkter.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hva kalles internasjonale avtaler og prinsipper som skal sikre alle mennesker grunnleggende friheter og verdighet, uansett land?", "o": ["Grunnloven", "Menneskerettighetene", "Straffeloven", "Arbeidsmiljøloven"], "a": 1, "w": "Menneskerettighetene er internasjonale avtaler og prinsipper som skal sikre alle mennesker grunnleggende friheter og verdighet, uansett hvilket land de bor i.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hva bør du gjøre før du stoler på og deler informasjon du finner på nettet?", "o": ["Dele den med en gang hvis den virker interessant", "Sjekke hvem som står bak og om andre kilder sier det samme", "Anta at alt med mange visninger er sant", "Stole mest på det første treffet i søket"], "a": 1, "w": "God kildekritikk innebærer å vurdere hvem som står bak informasjonen, hvorfor den er laget, og om den stemmer med andre, uavhengige kilder.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hva er et vanlig trekk ved årsakene til at historiske og nåtidige konflikter oppstår?", "o": ["De har alltid bare én enkelt årsak", "De skjer alltid helt uten forvarsel", "De har ofte flere sammensatte årsaker, som makt, ressurser og ideologi", "De handler aldri om økonomi"], "a": 2, "w": "De fleste konflikter - historiske og nåtidige - har sammensatte årsaker: kamp om makt og ressurser, ideologi, nasjonalisme og andre faktorer virker ofte sammen.", "imgs": [], "vis": "med", "sek": 5, "off": false }
+   ]
+  },
+  {
+   "n": "Norsk",
+   "e": "📖",
+   "c": "#b45309",
+   "besk": "Retorikk, kilder og saklig argumentasjon - kompetansemål NOR01-08.",
+   "q": [
+    { "q": "Hvilken retorisk appellform bygger på at avsenderen virker troverdig og pålitelig?", "o": ["Logos", "Patos", "Etos", "Kairos"], "a": 2, "w": "Etos handler om avsenderens troverdighet - at mottakeren stoler på den som snakker eller skriver.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hvilken retorisk appellform appellerer til mottakerens følelser?", "o": ["Etos", "Patos", "Logos", "Stilos"], "a": 1, "w": "Patos er appellformen som vekker følelser hos mottakeren, som medfølelse, sinne eller glede.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hvilken retorisk appellform appellerer til fornuft og logisk argumentasjon, f.eks. med fakta og statistikk?", "o": ["Patos", "Etos", "Logos", "Metafor"], "a": 2, "w": "Logos er appellformen som bygger på logikk, fakta og argumenter som skal overbevise gjennom fornuft.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hva må du gjøre når du bruker andres tekst eller ord direkte i din egen tekst?", "o": ["Skrive det med egne ord uten å nevne det", "Markere det som sitat og vise til kilden", "Late som det er din egen idé", "Bruke det bare muntlig, aldri skriftlig"], "a": 1, "w": "Når du siterer andre direkte, skal sitatet markeres tydelig og kilden oppgis - det er kravet til etterrettelig kildebruk.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hva kjennetegner en SAKLIG argumentasjon i en diskusjon, sammenlignet med en usaklig?", "o": ["Den angriper personen i stedet for saken", "Den bygger på relevante argumenter og holder seg til temaet", "Den bruker mest mulig sterke skjellsord", "Den unngår alltid motargumenter helt"], "a": 1, "w": "Saklig argumentasjon holder seg til selve saken og bygger på relevante, etterprøvbare argumenter - i stedet for f.eks. personangrep, som er et kjent usaklig retorisk knep.", "imgs": [], "vis": "med", "sek": 5, "off": false }
+   ]
+  },
+  {
+   "n": "Engelsk",
+   "e": "🇬🇧",
+   "c": "#be123c",
+   "besk": "Ord, uttrykk og den engelskspråklige verden - kompetansemål ENG01-06.",
+   "q": [
+    { "q": "What does the English idiom 'it's raining cats and dogs' mean?", "o": ["Animals are falling from the sky", "It is raining very heavily", "It is a sunny day", "Pets are playing outside"], "a": 1, "w": "'It's raining cats and dogs' is an idiom that simply means it is raining very heavily.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Which word class is 'quickly' in the sentence 'She runs quickly'?", "o": ["Noun", "Verb", "Adjective", "Adverb"], "a": 3, "w": "'Quickly' describes HOW she runs - it modifies the verb, which makes it an adverb.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "What is the capital city of Australia?", "o": ["Sydney", "Melbourne", "Canberra", "Perth"], "a": 2, "w": "Many people guess Sydney, but Canberra has been the capital of Australia since 1927.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Which of these uses correct punctuation for direct speech?", "o": ["She said, I will come tomorrow.", "She said \"I will come tomorrow\".", "She said, \"I will come tomorrow.\"", "she said i will come tomorrow"], "a": 2, "w": "Direct speech starts with a capital letter, is enclosed in quotation marks, and the closing punctuation goes inside the quotation marks: She said, \"I will come tomorrow.\"", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "The Sami people are an indigenous people living across parts of which countries?", "o": ["Norway, Sweden, Finland and Russia", "Only Norway", "Only in the United Kingdom", "Canada and the United States"], "a": 0, "w": "The Sami are an indigenous people of northern Europe, living across parts of Norway, Sweden, Finland and the Kola Peninsula in Russia.", "imgs": [], "vis": "med", "sek": 5, "off": false }
+   ]
+  },
+  {
+   "n": "Musikk",
+   "e": "🎵",
+   "c": "#0e7490",
+   "besk": "Michael Jackson, populærmusikk og norsk hiphop fra Groruddalen.",
+   "q": [
+    { "q": "Hvilket album av Michael Jackson kom i 1982 og er et av de mest solgte albumene i verden?", "o": ["Bad", "Off the Wall", "Thriller", "Dangerous"], "a": 2, "w": "Thriller (1982) vant syv Grammy-priser og er fortsatt et av de bestselgende albumene gjennom tidene.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hvilken dansebevegelse ble verdenskjent etter at Michael Jackson fremførte den på TV-spesialen «Motown 25» i 1983?", "o": ["Moonwalken", "Breakdansen", "Vals", "Tango"], "a": 0, "w": "Moonwalken ble verdenskjent gjennom Michael Jacksons opptreden i 1983 - selv om dansetrinnet opprinnelig ble skapt av danseren Jeffrey Daniel.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Rapperen Hkeem, kjent for låter som «Fy faen» og «Oslo S», vokste opp på hvilken bydel i Groruddalen?", "o": ["Stovner", "Frogner", "Nordstrand", "Bygdøy"], "a": 0, "w": "Hkeem (Abdulhakim Hassane) flyttet til Stovner i Groruddalen som 6-åring og vokste opp der.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Don Martin, tidligere medlem av gruppa Gatas Parlament, kommer fra Romsås. Hvilket område i Oslo ligger Romsås i?", "o": ["Groruddalen", "Oslo sentrum", "Bygdøy", "Ekeberg"], "a": 0, "w": "Romsås er en del av Groruddalen i Oslo, på samme måte som Stovner, Grorud og Alna.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hvor mange Grammy Awards vant Michael Jackson totalt i løpet av karrieren sin?", "o": ["5", "8", "13", "20"], "a": 2, "w": "Michael Jackson vant 13 Grammy Awards i løpet av karrieren - et av de høyeste antallene noensinne for en soloartist.", "imgs": [], "vis": "med", "sek": 5, "off": false }
+   ]
+  },
+  {
+   "n": "Allmennkunnskap",
+   "e": "🧠",
+   "c": "#a16207",
+   "besk": "Ting en 8.-klassing bør vite om verden, naturen og hverdagen.",
+   "q": [
+    { "q": "Hvor mange dager er det i et skuddår?", "o": ["364", "365", "366", "367"], "a": 2, "w": "Et skuddår har 366 dager - det ekstra døgnet (29. februar) legges til omtrent hvert fjerde år for å justere kalenderen etter jordas bane rundt sola.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hvilket hav ligger mellom Norge og Grønland?", "o": ["Norskehavet", "Svartehavet", "Middelhavet", "Rødehavet"], "a": 0, "w": "Norskehavet ligger mellom Norge, Island og Grønland, nord for Nordsjøen.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hvor mange strenger har en vanlig (akustisk) gitar?", "o": ["4", "5", "6", "7"], "a": 2, "w": "En vanlig gitar har 6 strenger.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hvilket tall er pi (π) avrundet til to desimaler?", "o": ["3,41", "3,14", "3,12", "2,14"], "a": 1, "w": "Pi er ca. 3,14159... og avrundes vanligvis til 3,14.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+    { "q": "Hvilket grunnstoff er det eneste metallet som er flytende ved vanlig romtemperatur?", "o": ["Jern", "Kvikksølv", "Gull", "Aluminium"], "a": 1, "w": "Kvikksølv er det eneste metallet som er flytende ved romtemperatur (ca. 20 °C).", "imgs": [], "vis": "med", "sek": 5, "off": false }
+   ]
+  }
+ ],
+ "lyn": {
+  "1": [
+   { "q": "Hvor mange sider har en trekant?", "o": ["3", "4", "5", "6"], "a": 0, "w": "En trekant har tre sider og tre hjørner.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hva er hovedstaden i Norge?", "o": ["Bergen", "Oslo", "Trondheim", "Stavanger"], "a": 1, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hvilken årstid kommer etter vinteren?", "o": ["Sommer", "Høst", "Vår", "Vinter igjen"], "a": 2, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hvor mange måneder har et år?", "o": ["10", "11", "12", "13"], "a": 2, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false }
+  ],
+  "2": [
+   { "q": "Hva kaller vi et ord som beskriver et substantiv, f.eks. «rød» i «en rød bil»?", "o": ["Verb", "Adjektiv", "Adverb", "Pronomen"], "a": 1, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hvor mange planeter regner vi med i vårt solsystem i dag, etter at Pluto ble omklassifisert?", "o": ["7", "8", "9", "10"], "a": 1, "w": "Siden Pluto ble omklassifisert som dvergplanet i 2006, regner vi med 8 planeter.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hva er hovedstaden i Sverige?", "o": ["Gøteborg", "Malmø", "Stockholm", "Uppsala"], "a": 2, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hvilket tall får du hvis du ganger 7 med 8?", "o": ["54", "56", "58", "64"], "a": 1, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false }
+  ],
+  "3": [
+   { "q": "Hva kalles vitenskapen om vær og klima?", "o": ["Geologi", "Meteorologi", "Astronomi", "Biologi"], "a": 1, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hvem skrev de norske folkeeventyrene sammen med Jørgen Moe?", "o": ["Henrik Ibsen", "Peter Christen Asbjørnsen", "Bjørnstjerne Bjørnson", "Knut Hamsun"], "a": 1, "w": "Peter Christen Asbjørnsen og Jørgen Moe samlet og ga ut norske folkeeventyr på 1800-tallet.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hvor mange bein har et insekt?", "o": ["4", "6", "8", "10"], "a": 1, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hva kalles den kjemiske prosessen der et stoff reagerer med oksygen og frigjør energi, f.eks. når noe brenner?", "o": ["Fotosyntese", "Forbrenning", "Fordampning", "Kondensasjon"], "a": 1, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false }
+  ],
+  "4": [
+   { "q": "Hva kalles et tall som bare kan deles på 1 og seg selv?", "o": ["Partall", "Primtall", "Kvadrattall", "Desimaltall"], "a": 1, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hvilken retorisk appellform handler om fornuft og logiske argumenter?", "o": ["Patos", "Etos", "Logos", "Metafor"], "a": 2, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hva kalles statsformen der folket velger sine ledere gjennom frie valg?", "o": ["Diktatur", "Monarki", "Demokrati", "Teokrati"], "a": 2, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hvilket organ produserer insulin, som regulerer blodsukkeret?", "o": ["Leveren", "Bukspyttkjertelen", "Nyrene", "Milten"], "a": 1, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false }
+  ],
+  "5": [
+   { "q": "Hva kalles læren om hvordan arter utvikler seg over tid gjennom naturlig utvalg?", "o": ["Genetikk", "Evolusjonsteorien", "Økologi", "Taksonomi"], "a": 1, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "I statistikk: hva kaller vi forskjellen mellom den høyeste og den laveste verdien i et datasett?", "o": ["Medianen", "Typetallet", "Variasjonsbredden", "Gjennomsnittet"], "a": 2, "w": "Variasjonsbredden (spredningsvidden) er et spredningsmål som viser forskjellen mellom høyeste og laveste verdi i datasettet.", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hvilket år brøt den franske revolusjonen ut?", "o": ["1689", "1789", "1889", "1945"], "a": 1, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false },
+   { "q": "Hva kalles det når noen sier det stikk motsatte av det de egentlig mener, som retorisk/litterært grep?", "o": ["Metafor", "Ironi", "Besjeling", "Allitterasjon"], "a": 1, "w": "", "imgs": [], "vis": "med", "sek": 5, "off": false }
+  ]
+ }
+}

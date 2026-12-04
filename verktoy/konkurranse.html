@@ -951,7 +951,7 @@ $("edReset").onclick=()=>{ const b=$("edReset"), lbl=STDRAW?"↺ Tilbake til sta
   else { b.dataset.sure=1; b.textContent=STDRAW?"Klikk igjen – endringene dine forsvinner":"Klikk igjen for å tømme alt"; setTimeout(()=>{ delete b.dataset.sure; b.textContent=lbl; },3500); } };
 if(TILBAKE && /^[a-z0-9\-\/\.]+\.html(\?fag=[a-z0-9\-]+)?$/i.test(TILBAKE) && !/^\/\/|:/.test(TILBAKE)){ $("backLink").href=TILBAKE; $("backLink").hidden=false; }
 /* ---------- flere spørsmålssett per fag ---------- */
-const FAGNAVN={samfunnsfag:"Samfunnsfag",krle:"KRLE",norsk:"Norsk"};
+const FAGNAVN={samfunnsfag:"Samfunnsfag",krle:"KRLE",norsk:"Norsk",tverrfaglig:"Tverrfaglig"};
 function settUrl(id){ const q=new URLSearchParams(); q.set("sett",id); const fam=(id===FAM||id.startsWith(FAM+"-"))?FAM:id.split("-")[0]; q.set("fag",fam); if(TILBAKE) q.set("tilbake",TILBAKE); return "konkurranse.html?"+q.toString(); }
 function listSett(){ const out=[]; try{ for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(!k||!k.startsWith("konk_sett_")) continue; const id=k.slice(10);
     if(id===FAM||id.startsWith(FAM+"-")){ let t=id; try{ t=JSON.parse(localStorage.getItem(k)).tittel||id; }catch(e){} out.push({id,t}); } } }catch(e){}

@@ -82,5 +82,20 @@ const KATALOG = [
         lenke: "norsk/virkemidler/index.html"
       }
     ]
+  },
+  {
+    id: "tverrfaglig",
+    navn: "Tverrfaglig",
+    ikon: "🎓",
+    farge: "#a16207",
+    beskrivelse: "Konkurranser på tvers av fag",
+    temaer: [
+      {
+        navn: "Er du smartere enn en 8.-klassing?",
+        ikon: "🎓",
+        beskrivelse: "Konkurransen ER DU SMARTERE ENN EN 8.-KLASSING? – matte (mest statistikk/sannsynlighet), naturfag, samfunnsfag, norsk, engelsk, musikk og allmennkunnskap",
+        lenke: "tverrfaglig/8-klassing/index.html"
+      }
+    ]
   }
 ];
