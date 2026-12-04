@@ -82,7 +82,12 @@ body.f0 #bg{background:radial-gradient(ellipse at 50% 30%,#22304a 0,#10141f 60%)
 /* wheel */
 #wheelBox{display:flex;flex-direction:column;align-items:center;gap:16px}
 #turnBig{font-family:Fraunces,serif;font-weight:900;font-size:clamp(26px,3.4vw,44px);text-align:center}
-#wheelWrap{position:relative;width:min(58vh,46vw,600px);height:min(58vh,46vw,600px)}
+/* Trekker fra et fast "sjakk"-budsjett (hud + tekst over/under hjulet) i
+   stedet for en fast prosent av høyden - en ren prosent var trygg på korte
+   skjermer, men gjorde hjulet unødvendig lite på en ekte storskjerm med mye
+   høyde å gå på. calc(100vh - 280px) vokser riktig med skjermen; 46vw og
+   820px er bare et tak så det ikke blir absurd stort på svært brede/høye skjermer. */
+#wheelWrap{position:relative;width:min(calc(100vh - 280px),46vw,820px);height:min(calc(100vh - 280px),46vw,820px)}
 #wheel{width:100%;height:100%;transition:transform 4.2s cubic-bezier(.12,.75,.12,1)}
 #pointer{position:absolute;left:50%;top:-16px;transform:translateX(-50%);width:0;height:0;border-left:25px solid transparent;border-right:25px solid transparent;border-top:48px solid #fff;filter:drop-shadow(0 4px 6px rgba(0,0,0,.5));z-index:2}
 #hubBtn{position:absolute;left:50%;top:50%;width:135px;height:135px;margin:-67.5px 0 0 -67.5px;border-radius:50%;border:7px solid #fff;background:radial-gradient(circle,#fff0c7,#d4a73d);color:#241a00;font-weight:900;font-size:20px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
