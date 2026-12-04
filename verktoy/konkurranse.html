@@ -46,38 +46,45 @@ body.f0 #bg{background:radial-gradient(ellipse at 50% 30%,#22304a 0,#10141f 60%)
 .gi input:focus,.gi textarea:focus,.inp:focus{outline:2px solid var(--gold)}
 .note{color:var(--muted);font-size:14px;font-weight:600}
 
-/* ---------- GAME ---------- */
-#game{flex-direction:row}
-#stage{flex:1;min-width:0;display:flex;flex-direction:column;position:relative}
+/* ---------- GAME ----------
+   Klassisk quiz-layout: en alltid synlig, horisontal poengstripe (#side)
+   øverst - ikke en smal sidekolonne - så poengstilling/rangering/hvem-sin-tur
+   er synlig uansett hva som vises i #main. Samme fargekoding for et lag
+   går igjen i stripa, tavla og spørsmålskortet (CSS-variabelen --gc). */
+#game{flex-direction:column}
+#stage{flex:1;min-width:0;display:flex;flex-direction:column;position:relative;min-height:0}
 #hud{display:flex;align-items:center;gap:14px;padding:12px 18px}
 #hud .logo{font-size:28px}
 #faseLbl{font-family:Fraunces,serif;font-size:20px;font-weight:900}
 #faseLbl small{display:block;font-family:Nunito;font-size:13px;color:var(--muted);font-weight:800}
 #hud .sp{flex:1}
 #main{flex:1;display:flex;align-items:center;justify-content:center;padding:10px 20px 20px;min-height:0;position:relative}
-#side{width:330px;flex:none;padding:12px 12px 12px 0;display:flex;flex-direction:column;gap:7px;overflow:auto}
-.gc{display:flex;align-items:center;gap:10px;border-radius:12px;padding:9px 12px;background:var(--panel);border:2px solid transparent;transition:all .35s;position:relative;cursor:pointer}
-.gc.cur{border-color:var(--gc);background:rgba(255,255,255,.14);box-shadow:0 0 22px -4px var(--gc)}
+#side{width:100%;flex:none;padding:10px 18px 8px;display:flex;flex-direction:column;gap:8px;border-bottom:1px solid var(--line);background:rgba(0,0,0,.14)}
+#groups{display:flex;flex-wrap:wrap;gap:8px}
+.gc{display:flex;align-items:center;gap:8px;border-radius:12px;padding:7px 10px;background:var(--panel);border:2px solid transparent;transition:all .35s;position:relative;cursor:pointer;flex:0 1 auto}
+.gc.cur{border-color:var(--gc);background:rgba(255,255,255,.18);box-shadow:0 0 22px -4px var(--gc)}
+.gc.cur::after{content:"▶ SPILLER NÅ";position:absolute;left:10px;bottom:-9px;background:var(--gc);color:#fff;font-size:10px;font-weight:900;letter-spacing:.4px;border-radius:999px;padding:1px 7px;box-shadow:0 2px 6px rgba(0,0,0,.4)}
 .gc.flash{animation:flash .18s}
 @keyframes flash{50%{background:var(--gc)}}
 .gc.pick{background:var(--gc);color:#1b0f2a}
-.gc .s{font-size:26px;width:34px;text-align:center}
-.gc .n{font-weight:900;font-size:16px;line-height:1.1}
-.gc .cards{font-size:15px;letter-spacing:1px;min-height:18px}
-.gc .p{margin-left:auto;font-family:Fraunces,serif;font-weight:900;font-size:26px;min-width:70px;text-align:right}
-.gc .r{position:absolute;left:-6px;top:-6px;background:var(--gold);color:#241a00;border-radius:999px;font-size:11px;font-weight:900;padding:2px 6px}
+.gc .rk{font-family:Fraunces,serif;font-weight:900;font-size:15px;width:20px;text-align:center;color:var(--muted)}
+.gc.r1 .rk{color:#ffd966}.gc.r2 .rk{color:#d7d7d7}.gc.r3 .rk{color:#d8985a}
+.gc .s{font-size:22px;width:28px;text-align:center}
+.gc .n{font-weight:900;font-size:14px;line-height:1.1}
+.gc .cards{font-size:13px;letter-spacing:1px;min-height:16px}
+.gc .p{margin-left:10px;font-family:Fraunces,serif;font-weight:900;font-size:21px;min-width:52px;text-align:right}
 .fl{position:absolute;right:12px;top:-8px;font-weight:900;font-size:22px;animation:fl 1.6s forwards;pointer-events:none}
 @keyframes fl{0%{opacity:0;transform:translateY(10px)}20%{opacity:1}100%{opacity:0;transform:translateY(-34px)}}
-#ctrl{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
-#ctrl button{flex:1 1 45%;font-size:13px;padding:8px 6px}
+#ctrl{display:flex;gap:6px;flex-wrap:wrap;padding-top:2px}
+#ctrl button{font-size:12.5px;padding:7px 10px}
 
 /* wheel */
 #wheelBox{display:flex;flex-direction:column;align-items:center;gap:16px}
 #turnBig{font-family:Fraunces,serif;font-weight:900;font-size:clamp(26px,3.4vw,44px);text-align:center}
-#wheelWrap{position:relative;width:min(56vh,520px);height:min(56vh,520px)}
+#wheelWrap{position:relative;width:min(74vh,680px);height:min(74vh,680px)}
 #wheel{width:100%;height:100%;transition:transform 4.2s cubic-bezier(.12,.75,.12,1)}
-#pointer{position:absolute;left:50%;top:-14px;transform:translateX(-50%);width:0;height:0;border-left:22px solid transparent;border-right:22px solid transparent;border-top:44px solid #fff;filter:drop-shadow(0 4px 6px rgba(0,0,0,.5));z-index:2}
-#hubBtn{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;border:6px solid #fff;background:radial-gradient(circle,#fff0c7,#d4a73d);color:#241a00;font-weight:900;font-size:18px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+#pointer{position:absolute;left:50%;top:-18px;transform:translateX(-50%);width:0;height:0;border-left:28px solid transparent;border-right:28px solid transparent;border-top:54px solid #fff;filter:drop-shadow(0 4px 6px rgba(0,0,0,.5));z-index:2}
+#hubBtn{position:absolute;left:50%;top:50%;width:150px;height:150px;margin:-75px 0 0 -75px;border-radius:50%;border:7px solid #fff;background:radial-gradient(circle,#fff0c7,#d4a73d);color:#241a00;font-weight:900;font-size:21px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
 #hubBtn:disabled{cursor:default}
 
 /* board */
@@ -161,7 +168,7 @@ table.st td.n{text-align:right;font-weight:900}
 .rules{font-size:16px;line-height:1.55}
 .rules b{color:#6b4423}
 .rules li{margin-bottom:5px}
-@media (max-width:1000px){ html,body{overflow:auto} #game{flex-direction:column} .screen{position:absolute;min-height:100%} #side{width:auto;padding:0 12px 12px} .bgrid{gap:5px} .opts{grid-template-columns:1fr} }
+@media (max-width:1000px){ html,body{overflow:auto} .screen{position:absolute;min-height:100%} #side{padding:8px 12px 6px} .bgrid{gap:5px} .opts{grid-template-columns:1fr} }
 
 /* ---------- REDIGERING ---------- */
 #editor{position:fixed;inset:0;z-index:35;display:none;flex-direction:column;background:#120f14}
@@ -259,13 +266,10 @@ select.inp{font-weight:800}
 
 <!-- ================= GAME ================= -->
 <section id="game" class="screen">
- <div id="stage">
-  <div id="hud"><span class="logo" id="hudLogo" style="font-size:22px;max-width:30vw;overflow:hidden;white-space:nowrap;text-overflow:ellipsis">Konkurranse</span><div id="faseLbl"></div><span class="sp"></span><div id="turnCount" style="font-weight:900;color:var(--muted)"></div></div>
-  <div id="main"></div>
- </div>
  <aside id="side">
   <div id="groups"></div>
   <div id="ctrl">
+   <button class="ghost" id="lbBtn">🏆 Toppliste</button>
    <button class="ghost" id="undoBtn">↶ Angre siste</button>
    <button class="ghost" id="rules2">📜 Regler</button>
    <button class="ghost" id="sndBtn">🔔 Lyd på</button>
@@ -274,6 +278,10 @@ select.inp{font-weight:800}
    <button class="ghost" id="endBtn">🏁 Avslutt</button>
   </div>
  </aside>
+ <div id="stage">
+  <div id="hud"><span class="logo" id="hudLogo" style="font-size:22px;max-width:30vw;overflow:hidden;white-space:nowrap;text-overflow:ellipsis">Konkurranse</span><div id="faseLbl"></div><span class="sp"></span><div id="turnCount" style="font-weight:900;color:var(--muted)"></div></div>
+  <div id="main"></div>
+ </div>
 </section>
 
 <section id="editor"><div id="edTop"><h2>✏️ Rediger spørsmål</h2><button class="ghost" id="edExp">📤 Lagre som fil</button><button class="ghost" id="edImp">📥 Hent inn sett</button><button class="ghost" id="edReset">🗑 Tøm alt</button><button class="big" id="edClose" style="font-size:16px;padding:10px 22px">Ferdig</button></div>
@@ -298,7 +306,7 @@ const KC=["#8c2f39","#4a3a6b","#2e4a6b","#a8622e","#3a5a3e","#6b4423","#2e6a8a"]
 const KE=["📘","🧩","💡","🔍","🎨","⭐","👁️"];
 const MAXCAT=7, MAXOPT=6, LETTERS="ABCDEF";
 function emptyQ(){ return {q:"",o:["","","",""],a:0,w:"",imgs:[],vis:"med",sek:5,off:false}; }
-function emptyCat(i){ return {n:"Kategori "+(i+1),e:KE[i%KE.length],c:KC[i%KC.length],q:[0,1,2,3,4].map(emptyQ)}; }
+function emptyCat(i){ return {n:"Kategori "+(i+1),e:KE[i%KE.length],c:KC[i%KC.length],besk:"",q:[0,1,2,3,4].map(emptyQ)}; }
 function emptySet(){ return {v:1,tittel:"Konkurranse",under:"",slutt:"",kat:[0,1,2,3,4,5].map(emptyCat),lyn:{1:[],2:[],3:[],4:[],5:[]}}; }
 const strip=s=>String(s==null?"":s).replace(/[<>]/g,"");
 const okImg=s=>typeof s==="string"&&/^data:image\/(png|jpeg|jpg|webp|gif);base64,[A-Za-z0-9+/=]+$/.test(s);
@@ -308,7 +316,7 @@ function normQ(r){ r=r||{}; const o=Array.isArray(r.o)?r.o.slice(0,MAXOPT).map(s
 function normSet(s){ if(!s||typeof s!=="object"||!Array.isArray(s.kat)||!s.kat.length) throw new Error("ugyldig");
   const out={v:1,tittel:strip(s.tittel||"Konkurranse").slice(0,60),under:strip(s.under).slice(0,140),slutt:strip(s.slutt).slice(0,400),kat:[],lyn:{}};
   s.kat.slice(0,MAXCAT).forEach((c,i)=>{ const q=Array.isArray(c.q)?c.q:[]; out.kat.push({n:strip(c.n||"Kategori "+(i+1)).slice(0,40),e:strip(c.e||KE[i%KE.length]).slice(0,4),
-    c:/^#[0-9a-f]{6}$/i.test(c.c)?c.c:KC[i%KC.length],q:[0,1,2,3,4].map(t=>normQ(q[t]))}); });
+    c:/^#[0-9a-f]{6}$/i.test(c.c)?c.c:KC[i%KC.length],besk:strip(c.besk).slice(0,160),q:[0,1,2,3,4].map(t=>normQ(q[t]))}); });
   for(let t=1;t<=5;t++) out.lyn[t]=(s.lyn&&Array.isArray(s.lyn[t])?s.lyn[t]:[]).slice(0,40).map(normQ);
   return out; }
 let QSET=null; try{ QSET=normSet(JSON.parse(localStorage.getItem(SKEY))); }catch(e){ QSET=emptySet(); }
@@ -326,7 +334,7 @@ function clean(r){ const keep=r.o.map((t,i)=>[String(t).trim(),i]).filter(x=>x[0
   if(r.imgs.length){ if(r.vis==="for") q.mem={imgs:r.imgs,sec:r.sek}; else if(r.vis==="etter") q.after=r.imgs; else q.img=r.imgs; }
   return q; }
 const CATS=[], LYN={1:[],2:[],3:[],4:[],5:[]};
-function rebuild(){ CATS.length=0; QSET.kat.forEach(c=>CATS.push({n:c.n,e:c.e,c:c.c,q:c.q.map(clean)})); for(let t=1;t<=5;t++) LYN[t]=QSET.lyn[t].map(clean); }
+function rebuild(){ CATS.length=0; QSET.kat.forEach(c=>CATS.push({n:c.n,e:c.e,c:c.c,besk:c.besk||"",q:c.q.map(clean)})); for(let t=1;t<=5;t++) LYN[t]=QSET.lyn[t].map(clean); }
 rebuild();
 function playable(){ return CATS.reduce((n,c)=>n+c.q.filter(q=>!q.off).length,0)+Object.values(LYN).reduce((n,a)=>n+a.filter(q=>!q.off).length,0); }
 function anyLyn(){ return Object.values(LYN).some(a=>a.some(q=>!q.off)); }
@@ -341,6 +349,22 @@ const FASE=[null,
 const GSYM=["⭐","🚀","🌳","🎈","🏠","🌙","🔔","🌈"];
 const GCOL=["#d97a2b","#2e6a8a","#3a7a6a","#8c2f39","#a8862e","#4a3a6b","#5b6b7a","#6b4423"];
 const CARDS={speider:{e:"🤝",n:"Læringspartner",d:"Fjerner to gale svar"},felt:{e:"📝",n:"Førsteutkast",d:"Nytt forsøk ved feil svar"},skjold:{e:"🛡️",n:"Skjoldet",d:"Beskytter mot angrep"}};
+/* JOKEREN: hvert lag får dette ÉN gang i hele spillet (uavhengig av de
+   tilfeldig trekte maktkortene over), og kan bruke den på et hvilket som
+   helst spørsmål der laget selv svarer. Endrer du hva den gjør, er det kun
+   denne linja + bruken i ask() som må endres - rules() henter teksten herfra. */
+const JOKER={e:"🃏",n:"Joker",d:"Fjerner to gale svar på spørsmålet"};
+/* Hjulets utfall. «t»/«e» styrer selve hjulgrafikken (kort tekst),
+   WHEEL_DESC gir den fulle forklaringen - brukt BÅDE her og i rules(), så de
+   aldri kan komme i utakt med hverandre. Endrer du reglene for et utfall,
+   endre bare WHEEL_DESC (og koden i outcome()/showBoard()) - rules() følger med. */
+const WHEEL_DESC={
+ choose:{t:"Velg selv",d:"Laget velger selv kategori og vanskelighetsgrad på tavla. Høyere vanskelighet gir flere poeng, men feil svar koster halvparten av poengsummen."},
+ double:{t:"Dobbel",d:"Som «Velg selv» - men poengene (både ved riktig og feil svar) telles dobbelt."},
+ random:{t:"Tilfeldig lag",d:"Skjebnen velger et tilfeldig lag som må svare på et spørsmål. Feil svar koster ingenting."},
+ lyn:{t:"Lynrunde",d:"Alle lagene kan svare på det samme spørsmålet. Laget som først rekker opp hånda (læreren avgjør hvem), får prøve seg."},
+ help:{t:"Samarbeid",d:"Laget velger et annet lag å be om hjelp, og deretter et spørsmål på tavla. Riktig svar gir 250 poeng til laget. Hvis læreren vurderer at hjelperlaget bidro, får de også 250 poeng. Feil svar koster ingenting."},
+ gift:{t:"Bonus",d:"Laget får +100 poeng med en gang, og et tilfeldig maktkort."}};
 const WHEEL=[
  {k:"choose",t:"Velg selv",e:"🎯",c:"#d4a73d",cc:"#241a00"},
  {k:"random",t:"Tilfeldig lag",e:"🎲",c:"#2e4a5c",cc:"#fff"},
@@ -440,7 +464,7 @@ if(LRIN&&LRIN.alle.length) $("mixNote").textContent="Blander hele klassen fra L�
 $("startBtn").onclick=()=>{
   if(!playable()){ toast("Legg inn noen spørsmål først!"); return openEditor(); }
   ac();
-  const groups=Array.from({length:SET.n},(_,i)=>({name:(draft.names[i]||"").trim()||"Lag "+(i+1),sym:GSYM[i],col:GCOL[i],score:0,cards:[],
+  const groups=Array.from({length:SET.n},(_,i)=>({name:(draft.names[i]||"").trim()||"Lag "+(i+1),sym:GSYM[i],col:GCOL[i],score:0,cards:[],joker:true,
     members:(draft.members[i]||"").split(/[,\n;]+/).map(s=>s.trim()).filter(Boolean)}));
   const studs={}; groups.forEach((g,gi)=>g.members.forEach((m,mi)=>studs[gi+"-"+mi]={ans:0,ok:0,pts:0,star:0,atf:0}));
   let lr=null; if(LRIN){ const ids={}, byName={}; LRIN.alle.concat(...LRIN.lag.map(l=>l.elever)).forEach(e=>{ if(e.id) byName[e.navn.toLowerCase()]=e.id; });
@@ -464,12 +488,13 @@ function lynTier(){ return faseOf(roundIdx()); }
 /* =====================================================================
    SIDEPANEL
    ===================================================================== */
+const hasJoker=g=>g.joker===true;
 function renderGroups(){
   const order=G.groups.map((g,i)=>[g.score,i]).sort((a,b)=>b[0]-a[0]); const rank={}; order.forEach(([s,i],k)=>rank[i]=k+1);
   const cur=G.turn%N();
-  $("groups").innerHTML=G.groups.map((g,i)=>`<div class="gc ${i===cur&&G.phase==="play"?'cur':''}" id="g${i}" style="--gc:${g.col}" title="Klikk for å justere poeng">
-    ${rank[i]<=3&&g.score>0?`<span class="r">#${rank[i]}</span>`:""}<span class="s">${g.sym}</span>
-    <div><div class="n">${esc(g.name)}</div><div class="cards">${g.cards.map(c=>CARDS[c].e).join(" ")}</div></div><span class="p">${g.score}</span></div>`).join("");
+  $("groups").innerHTML=G.groups.map((g,i)=>`<div class="gc ${i===cur&&G.phase==="play"?'cur':''} r${rank[i]<=3?rank[i]:''}" id="g${i}" style="--gc:${g.col}" title="Klikk for å justere poeng">
+    <span class="rk">${rank[i]}.</span><span class="s">${g.sym}</span>
+    <div><div class="n">${esc(g.name)}</div><div class="cards">${g.cards.map(c=>CARDS[c].e).join(" ")}${hasJoker(g)?JOKER.e:""}</div></div><span class="p">${g.score}</span></div>`).join("");
   G.groups.forEach((g,i)=>$("g"+i).onclick=()=>adjustModal(i));
   const y=faseOf(roundIdx()); document.body.className="f"+(G.phase==="play"?y:0);
   if(G.phase!=="play"){ $("faseLbl").innerHTML="🏁 Spillet er ferdig"; $("turnCount").textContent=""; }
@@ -491,6 +516,7 @@ function startTurn(resumed){
   snap();
   const g=G.groups[G.turn%N()];
   $("main").innerHTML=`<div id="wheelBox"><div id="turnBig"><span style="color:${g.col}">${g.sym} ${esc(g.name)}</span> har tur</div>
+   ${teamHTML(G.turn%N())}
    <div id="wheelWrap"><div id="pointer"></div>${wheelSVG()}<button id="hubBtn">SNURR<br>🌀</button></div>
    <div style="color:var(--muted);font-weight:800">Snurr skjebnehjulet!</div></div>`;
   $("hubBtn").onclick=spin;
@@ -534,8 +560,9 @@ function nextTurn(){ G.turn++; save(); startTurn(); }
 function showBoard(gi,mult,helper){
   const al=allowedTiers(), g=G.groups[gi];
   let html=`<div id="board"><h2><span style="color:${g.col}">${g.sym} ${esc(g.name)}</span>: velg kategori og vanskelighet${mult===2?' <span style="color:#4ade80">– DOBBEL ✖️2</span>':""}${helper!=null?` <span style="color:#c4b5fd">– samarbeid med ${G.groups[helper].sym} ${esc(G.groups[helper].name)}</span>`:""}</h2>
+   ${teamHTML(gi)}${helper!=null?teamHTML(helper,"🙋 Hjelper"):""}
    <div class="sub">I fasen «${FASE[faseOf(roundIdx())].n}» kan dere velge ${al.map(t=>t*100).join("- eller ")}-spørsmål. ${helper!=null?"Riktig svar gir 250 poeng, og feil svar koster ingenting. ":"Feil svar koster halvparten. "}${al.includes(5)&&helper==null?"⚔️ 500 = riktig svar lar dere angripe og stjele "+STEAL+" poeng!":""}</div><div class="bgrid" style="--nc:${CATS.length}">`;
-  CATS.forEach(c=>html+=`<div class="bh" style="--cc:${c.c}"><span>${c.e}</span>${c.n}</div>`);
+  CATS.forEach(c=>html+=`<div class="bh" style="--cc:${c.c}" ${c.besk?`title="${esc(c.besk)}"`:""}><span>${c.e}</span>${c.n}</div>`);
   let any=false;
   for(let t=1;t<=5;t++) CATS.forEach((c,ci)=>{ const used=G.used[ci+"-"+t], rm=c.q[t-1].off, ok=al.includes(t)&&!used&&!rm; if(ok) any=true;
     if(rm&&!used){ html+=`<button class="cell rm" disabled title="Fjernet av læreren">–</button>`; return; }
@@ -578,6 +605,7 @@ function ask(S){
   openOv(S.cat?S.cat.c:"#55452a", g.sym, esc(g.name), label+(S.tier===5&&S.mode==="own"?" · ⚔️ ANGREPSSPØRSMÅL":""),
    `${teamHTML(S.gi)}${S.mode==="help"?teamHTML(S.helper,"🙋 Hjelper"):""}${whoHTML(S.gi)}${imgsHTML(S.q.img)}<div class="qt">${esc(S.q.q)}</div>${optsHTML(S.q)}
     ${S.mode==="own"&&g.cards.length?`<div class="pw" id="pw">${[...new Set(g.cards)].filter(c=>c!=="skjold").map(c=>`<button data-c="${c}">${CARDS[c].e} Bruk ${CARDS[c].n} – ${CARDS[c].d.toLowerCase()}</button>`).join("")}</div>`:""}
+    ${hasJoker(g)?`<div class="pw" id="jokerRow"><button id="jokerBtn">${JOKER.e} Bruk ${esc(g.name)} sin Joker – ${JOKER.d.toLowerCase()} (kan brukes én gang i hele spillet)</button></div>`:""}
     <div class="res" id="res"></div><div class="ex" id="ex"></div><div class="act" id="act"></div>`, val+" p");
   bindWho(S.gi,st);
   const btns=[...$("qb").querySelectorAll(".opt")];
@@ -585,6 +613,10 @@ function ask(S){
   if($("pw")) $("pw").querySelectorAll("button").forEach(b=>b.onclick=()=>{ const c=b.dataset.c, k=g.cards.indexOf(c); if(k<0) return; g.cards.splice(k,1); save(); renderGroups(); b.disabled=true; SND.bell();
      if(c==="speider"){ const k=Math.max(0,Math.min(2,S.q.o.length-2)); shuffle(S.q.o.map((_,i)=>i).filter(i=>i!==S.q.a)).slice(0,k).forEach(i=>{btns[i].classList.add("out");btns[i].disabled=true;}); toast(k===2?"🤝 Læringspartneren fjernet to gale svar!":k===1?"🤝 Læringspartneren fjernet ett galt svar!":"🤝 Her var det ingen gale svar å fjerne."); }
      if(c==="felt"){ st.felt=true; toast("📝 Førsteutkast – dere får et nytt forsøk hvis dere svarer feil!"); } });
+  // jokeren - ett bruk per lag i hele spillet, virker uansett hvilket hjul-utfall spørsmålet kom fra
+  if($("jokerBtn")) $("jokerBtn").onclick=()=>{ g.joker=false; save(); renderGroups(); $("jokerBtn").disabled=true; SND.bell();
+    const k=Math.max(0,Math.min(2,S.q.o.length-2)); shuffle(S.q.o.map((_,i)=>i).filter(i=>i!==S.q.a)).slice(0,k).forEach(i=>{btns[i].classList.add("out");btns[i].disabled=true;});
+    toast(k===2?`${JOKER.e} Jokeren fjernet to gale svar!`:k===1?`${JOKER.e} Jokeren fjernet ett galt svar!`:`${JOKER.e} Her var det ingen gale svar å fjerne.`); };
   const resolve=(i)=>{
     if(st.done) return; st.tries++;
     if(i===S.q.a && S.mode==="help"){ st.done=true; clearInterval(TIV); btns.forEach(b=>b.disabled=true); btns[i].classList.add("ok"); SND.bell(); creditStudent(S.gi,st.stud,true,val);
@@ -700,6 +732,17 @@ function adjustModal(i){ if(!G||G.phase==="setup") return; const g=G.groups[i];
   drawStars();
   $("qb").querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{ snap(); addPts(i,+b.dataset.d,"Manuell justering"); $("qb").querySelector(".qt").textContent=g.score+" poeng"; });
   $("cl").onclick=closeOv; }
+/* Toppliste - kan vises når som helst mens spillet pågår (ikke bare til
+   slutt), for en tydelig "hvem leder nå?"-oversikt. Samme rangering og
+   lagfarger som sidepanelet og sluttskjermen. */
+function showLeaderboard(){ if(!G) return;
+  const r=G.groups.map((g,i)=>({g,i})).sort((a,b)=>b.g.score-a.g.score);
+  openOv("#241a00","🏆","Toppliste","Stillingen akkurat nå",`<div class="rank" style="max-width:none">${r.map((x,k)=>`<div style="background:${k===0?'rgba(212,167,61,.22)':'var(--panel)'};border:2px solid ${k===0?'var(--gold)':'transparent'}">
+    <span style="font-family:Fraunces,serif;font-weight:900;font-size:22px;width:34px;text-align:center;color:${k===0?'var(--gold)':k===1?'#d7d7d7':k===2?'#d8985a':'var(--muted)'}">${k+1}.</span>
+    <span style="font-size:24px">${x.g.sym}</span><span style="color:${x.g.col}">${esc(x.g.name)}</span><b>${x.g.score} p</b></div>`).join("")}</div>
+   <div class="act"><button class="big" id="lbClose">Lukk</button></div>`);
+  $("lbClose").onclick=closeOv; }
+$("lbBtn").onclick=showLeaderboard;
 $("undoBtn").onclick=()=>{ if(!HIST.length){ toast("Ingenting å angre"); return; }
   confirmBox("Angre? Spillet går tilbake til starten av siste tur (eller før siste manuelle justering).",()=>{ G=JSON.parse(HIST.pop()); save(); toast("↶ Angret"); if(G.phase==="play") startTurn(true); else { renderGroups(); showEnd(); } }); };
 $("teachBtn").onclick=()=>{
@@ -766,20 +809,30 @@ drawArkiv();
 $("endBtn").onclick=()=>{ if(G.phase==="ended") return showEnd(); confirmBox("Avslutte spillet nå og vise vinnerne?",finishGame); };
 $("sndBtn").onclick=()=>{ soundOn=!soundOn; $("sndBtn").textContent=soundOn?"🔔 Lyd på":"🔕 Lyd av"; };
 $("fsBtn").onclick=()=>{ try{ document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>toast("Bruk F11 for fullskjerm")); }catch(e){ toast("Bruk F11 for fullskjerm"); } };
-function rules(){ openOv("#55452a","📜","Slik fungerer konkurransen","Regler",`<div class="rules"><ul>
- <li><b>Lagene får tur etter tur.</b> Laget som har tur, snurrer <b>skjebnehjulet</b>:
-  <ul><li>🎯 <b>Velg selv:</b> laget velger kategori og vanskelighet på tavla. Høyere vanskelighet gir flere poeng – men feil svar koster halvparten.</li>
-  <li>✖️2 <b>Dobbel:</b> som «velg selv», men poengene dobles.</li>
-  <li>🎲 <b>Tilfeldig lag:</b> skjebnen velger hvilket lag som må svare. Feil svar koster ingenting.</li>
-  <li>🙋 <b>Samarbeid:</b> laget velger et annet lag å spørre om hjelp og deretter et spørsmål på tavla. Riktig svar gir 250 poeng. Hvis hjelpen bidro til det riktige svaret, får også hjelperlaget 250 poeng. Feil svar koster ingenting.</li>
-  <li>👁️ <b>Se nøye!</b> Bildespørsmål. Noen bilder vises bare i noen få sekunder før spørsmålet kommer – følg godt med!</li>
-  <li>⚡ <b>Lynrunde:</b> alle lagene kan svare, og laget som først rekker opp hånda, får svare.</li>
-  <li>🎁 <b>Bonus:</b> +100 poeng og et maktkort.</li></ul></li>
- <li><b>Fire faser.</b> Hver runde er en ny fase, og spørsmålene blir vanskeligere: Oppvarming (100–200) → Fordypning (200–300) → Utfordringen (300–400) → Finalen (400–500).</li>
- <li>⚔️ <b>500-spørsmål</b> (svært vanskelig) i finalen: riktig svar lar laget <b>angripe og stjele ${STEAL} poeng</b> fra et annet lag.</li>
- <li>🃏 <b>Maktkort</b> får man ved riktig svar på 300 eller mer: 🤝 Læringspartner fjerner to gale svar · 📝 Førsteutkast gir et nytt forsøk · 🛡️ Skjoldet stopper ett angrep.</li>
- <li>🎯 Er det lagt inn navn, <b>trekker skjebnen hvilken elev som skal svare</b>. Laget kan ikke hjelpe!</li>
- <li><b>For læreren:</b> Klikk på et lag for å justere poeng. «Angre siste» går tilbake én tur. Alt lagres automatisk – også hvis siden lastes på nytt. «🔒 Lærer» viser elevpoengene.</li></ul></div>
+/* ---------------- REGLER ----------------
+   HOLD DENNE OPPDATERT: teksten her hentes mest mulig direkte fra de samme
+   konstantene som selve spillmotoren bruker (WHEEL_DESC, FASE, CARDS,
+   JOKER, STEAL, CATS). Endrer du hvordan noe virker, endre konstanten der
+   mekanikken faktisk ligger (lenger oppe i fila) - da følger forklaringen
+   her automatisk med. Trenger du å forklare noe HELT nytt (ikke bare en
+   endring av tall/tekst i en konstant), legg til et nytt <li> nedenfor. */
+function rules(){
+  const seen=new Set(), kinds=WHEEL.filter(w=>seen.has(w.k)?false:(seen.add(w.k),true));
+  const hjul=kinds.map(w=>`<li>${w.e} <b>${WHEEL_DESC[w.k].t}:</b> ${WHEEL_DESC[w.k].d}</li>`).join("");
+  const faser=FASE.slice(1).map((f,i)=>`${f.e} ${f.n} (${(i===3?[4,5]:[i+1,i+2]).map(t=>t*100).join("–")})`).join(" → ");
+  const kort=Object.values(CARDS).map(c=>`${c.e} ${c.n} (${c.d.toLowerCase()})`).join(" · ");
+  const katListe=CATS.length?`<li><b>Kategoriene i dette settet:</b><ul>${CATS.map(c=>`<li>${c.e} <b>${esc(c.n)}</b>${c.besk?` – ${esc(c.besk)}`:""}</li>`).join("")}</ul></li>`:"";
+  openOv("#55452a","📜","Slik fungerer spillet","Regler – oppdateres når spillet endres",`<div class="rules"><ul>
+ <li><b>Lagene får tur etter tur.</b> Laget som har tur, snurrer <b>skjebnehjulet</b> - det avgjør hva slags spørsmål laget får:<ul>${hjul}
+  <li>👁️ <b>Se nøye!</b> Noen spørsmål har bilder som bare vises i noen få sekunder FØR selve spørsmålet kommer - følg godt med! (Dette kan skje uansett hva hjulet lander på.)</li></ul></li>
+ <li><b>${FASE.length-1} faser.</b> Hver runde er en ny fase, og spørsmålene blir vanskeligere: ${faser}.</li>
+ <li>⚔️ <b>500-spørsmål</b> i siste fase (svært vanskelig): riktig svar lar laget <b>angripe og stjele ${STEAL} poeng</b> fra et annet lag - med mindre laget som angripes har Skjoldet.</li>
+ <li>🃏 <b>Maktkort</b> får man tilfeldig ved riktig svar på 300 poeng eller mer: ${kort}.</li>
+ <li>${JOKER.e} <b>${JOKER.n}:</b> hvert lag får i tillegg ÉN ${JOKER.n.toLowerCase()} som varer <b>hele spillet</b> (uavhengig av maktkortene over). Den kan brukes på hvilket som helst spørsmål der laget selv svarer: ${JOKER.d.toLowerCase()}. Knappen dukker opp på spørsmålskortet helt til laget har brukt den.</li>
+ <li>🏆 <b>Toppliste:</b> trykk «🏆 Toppliste» når som helst for å se hvem som leder akkurat nå, med tydelig 1., 2., 3. plass. Poengstripa øverst viser alltid plasseringen til alle lagene.</li>
+ <li>🎯 Er det lagt inn elevnavn, <b>trekker skjebnen hvilken elev i laget som skal svare</b> - resten av laget kan ikke hjelpe (men kan trekkes neste gang).</li>
+ ${katListe}
+ <li><b>For læreren:</b> Klikk på et lag i poengstripa for å justere poeng manuelt eller gi ⭐ ekstrapoeng. «↶ Angre siste» går tilbake én tur. Alt lagres automatisk i nettleseren, også hvis siden lastes på nytt. «🔒 Lærer» viser elevpoengene (bak PIN om du har satt en).</li></ul></div>
  <div class="act"><button class="big" id="rc">Skjønner!</button></div>`); $("rc").onclick=closeOv; }
 $("rulesBtn").onclick=rules; $("rules2").onclick=rules;
 document.addEventListener("keydown",e=>{ if(!$("ov").classList.contains("on")) return; if(/^[1-6]$/.test(e.key)&&document.activeElement.tagName!=="INPUT"){ const b=$("qb").querySelectorAll(".opt")[+e.key-1]; if(b&&!b.disabled) b.click(); } if(e.key==="Enter"&&$("nx")) $("nx").click(); });
@@ -838,7 +891,8 @@ function renderEditor(){
       <label class="lb">Undertittel <span class="note">(valgfritt, f.eks. tema og fag)</span></label><input class="inp" id="eU" maxlength="140" value="${esc(QSET.under)}">
       <label class="lb">Melding på sluttskjermen <span class="note">(valgfritt)</span></label><textarea class="inp" id="eS" rows="2">${esc(QSET.slutt)}</textarea></div>
      <div class="eq"><div class="eqh"><b>Kategorier</b><span class="note">Hver kategori har fem spørsmål (100–500 poeng). Du kan ha opptil ${MAXCAT} kategorier.</span></div>
-      ${QSET.kat.map((c,i)=>`<div class="orow crow"><input class="inp emo" data-ce="${i}" maxlength="4" value="${esc(c.e)}" title="Ikon (emoji)"><input class="inp" data-cn="${i}" maxlength="40" value="${esc(c.n)}"><input type="color" data-cc="${i}" value="${c.c}" title="Farge"><button class="mini" data-cgo="${i}">Rediger spørsmål →</button><button class="mini danger" data-cdel="${i}" ${QSET.kat.length<=1?'disabled':''} title="Slett kategorien">✕</button></div>`).join("")}
+      ${QSET.kat.map((c,i)=>`<div class="orow crow"><input class="inp emo" data-ce="${i}" maxlength="4" value="${esc(c.e)}" title="Ikon (emoji)"><input class="inp" data-cn="${i}" maxlength="40" value="${esc(c.n)}"><input type="color" data-cc="${i}" value="${c.c}" title="Farge"><button class="mini" data-cgo="${i}">Rediger spørsmål →</button><button class="mini danger" data-cdel="${i}" ${QSET.kat.length<=1?'disabled':''} title="Slett kategorien">✕</button></div>
+       <input class="inp" data-cb="${i}" maxlength="160" value="${esc(c.besk||"")}" placeholder="Hva handler denne kategorien om? (valgfritt - vises til elevene i «📜 Regler»)" style="margin:2px 0 10px">`).join("")}
       ${QSET.kat.length<MAXCAT?`<button class="mini" id="cAdd">＋ Legg til kategori</button>`:""}</div>
      <div class="eq note" style="font-size:15px">💾 Alt du skriver, lagres automatisk i denne nettleseren – ikke på nettet. Elevene ser aldri fasiten. Skal du bruke en annen PC, trykker du <b>📤 Lagre som fil</b> og henter fila inn med <b>📥 Hent inn sett</b> på den andre PC-en.<br>Settet heter <b>${esc(SETT)}</b> og hører til denne lenken.</div>`;
   } else if(edTab==="lyn"){
@@ -854,6 +908,7 @@ function renderEditor(){
     $("edBody").querySelectorAll("[data-ce]").forEach(x=>x.oninput=()=>{ QSET.kat[+x.dataset.ce].e=strip(x.value); saveSet(); });
     $("edBody").querySelectorAll("[data-cn]").forEach(x=>x.oninput=()=>{ QSET.kat[+x.dataset.cn].n=strip(x.value); saveSet(); });
     $("edBody").querySelectorAll("[data-cc]").forEach(x=>x.oninput=()=>{ QSET.kat[+x.dataset.cc].c=x.value; saveSet(); });
+    $("edBody").querySelectorAll("[data-cb]").forEach(x=>x.oninput=()=>{ QSET.kat[+x.dataset.cb].besk=strip(x.value); saveSet(); });
     $("edBody").querySelectorAll("[data-cgo]").forEach(x=>x.onclick=()=>{ edTab=+x.dataset.cgo; renderEditor(); $("edBody").scrollTop=0; });
     $("edBody").querySelectorAll("[data-cdel]").forEach(x=>x.onclick=()=>{ const i=+x.dataset.cdel; if(x.dataset.sure){ QSET.kat.splice(i,1); rer(); } else { x.dataset.sure=1; x.textContent="Slette? Klikk igjen"; } });
     if($("cAdd")) $("cAdd").onclick=()=>{ QSET.kat.push(emptyCat(QSET.kat.length)); rer(); };
