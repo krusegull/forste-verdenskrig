@@ -859,7 +859,8 @@ function rules(){
   const hjul=kinds.map(w=>`${w.e} ${WHEEL_DESC[w.k].t}`).join(" · ");
   const faser=FASE.slice(1).map((f,i)=>`${f.e} ${(i===3?[4,5]:[i+1,i+2]).map(t=>t*100).join("–")}`).join(" → ");
   const kort=Object.values(CARDS).map(c=>`${c.e} ${c.n}`).join(" · ");
-  const katListe=CATS.some(c=>c.besk)?`<li><b>Kategoriene:</b> ${CATS.map(c=>`${c.e} ${esc(c.n)}${c.besk?` (${esc(c.besk)})`:""}`).join(" · ")}</li>`:"";
+  const kort_=s=>s.length>46?s.slice(0,45).trim()+"…":s;
+  const katListe=`<li><b>Kategoriene:</b> ${CATS.map(c=>`${c.e} ${esc(c.n)}${c.besk?` (${esc(kort_(c.besk))})`:""}`).join(" · ")}</li>`;
   openOv("#55452a","📜","Slik fungerer spillet","Kort oppsummert",`<div class="rules"><ul>
  <li><b>Hjulet:</b> ${hjul}</li>
  <li><b>Faser (vanskelighet):</b> ${faser}</li>

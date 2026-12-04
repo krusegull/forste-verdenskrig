@@ -1136,7 +1136,7 @@
     "off": false
    },
    {
-    "q": "Hva kalles det når en tekst er skrevet fra «jeg»-synsvinkel, der forteller er med i handlingen?",
+    "q": "Hva kalles det når en tekst er skrevet fra «jeg»-synsvinkel, der fortelleren er med i handlingen?",
     "o": [
      "Allvitende forteller",
      "Jeg-person (1. persons forteller)",
@@ -1144,7 +1144,7 @@
      "Dramatisk forteller"
     ],
     "a": 1,
-    "w": "Da er forteller en del av historien og forteller det hen selv opplever.",
+    "w": "Da er fortelleren en del av historien, og forteller det hen selv opplever.",
     "imgs": [],
     "vis": "med",
     "sek": 5,
@@ -1430,7 +1430,7 @@
     "o": [
      "8. mai 1945",
      "9. april 1940",
-     "22. juli 2011",
+     "6. juni 1944",
      "17. mai 1814",
      "1. september 1939"
     ],
