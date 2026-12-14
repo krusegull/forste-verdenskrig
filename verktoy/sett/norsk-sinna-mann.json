@@ -577,6 +577,88 @@
      "off": false
     }
    ]
+  },
+  {
+   "n": "Forteller og synsvinkel",
+   "e": "👁️",
+   "c": "#7a3b5e",
+   "q": [
+    {
+     "q": "Hva er en synsvinkel i en fortelling?",
+     "o": [
+      "Hvem sin opplevelse og følelser vi får tilgang til som lesere",
+      "Hvor i landet handlingen foregår",
+      "Hvor mange sider boka har",
+      "Hvilken skrift forfatteren bruker"
+     ],
+     "a": 0,
+     "w": "Synsvinkelen avgjør hvem vi følger tankene og følelsene til. I noen bøker følger vi flere personer, i andre bare én.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvilken synsvinkel har «Sinna Mann»?",
+     "o": [
+      "Vi følger Boj tett, men boka er ikke skrevet i jeg-form",
+      "Boj forteller selv i jeg-form",
+      "Vi hører historien fra Pappas side",
+      "En allvitende forteller som viser alles tanker"
+     ],
+     "a": 0,
+     "w": "Fortelleren står tett på Boj og viser hans frykt og forvirring, men bruker ikke «jeg». Vi får aldri vite hva Pappa eller Mamma tenker direkte.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva er forskjellen på en allvitende forteller og en forteller med begrenset synsvinkel?",
+     "o": [
+      "En allvitende forteller vet alt om alle personene; en begrenset forteller viser bare det én person vet og føler",
+      "De er to navn på det samme",
+      "Begrenset synsvinkel betyr at boka er kort",
+      "Allvitende forteller finnes bare i sakprosa"
+     ],
+     "a": 0,
+     "w": "En allvitende forteller kan gå inn i hvem som helst sitt hode. En begrenset forteller holder seg til det én person kan vite, se eller føle.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "📖 Vi får aldri vite hva Pappa tenker idet han blir Sinna Mann – bare hvordan Boj opplever det. Hvorfor er det et virkningsfullt valg?",
+     "o": [
+      "Det gjør at leseren kjenner frykten slik et barn kjenner den, uten en forklaring som kan unnskylde volden",
+      "Det gjør boka kortere",
+      "Det viser at Pappa ikke har egne tanker",
+      "Det er bare en tilfeldighet"
+     ],
+     "a": 0,
+     "w": "Hadde vi fått Pappas forklaring, kunne volden virket mer forståelig eller unnskyldt. Ved å holde oss hos Boj, kjenner vi bare frykten og forvirringen – ikke en grunn til at det er greit.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "📖 Om boka hadde vært fortalt fra Pappas synsvinkel i stedet for Bojs, hva ville mest sannsynlig endret seg?",
+     "o": [
+      "Leseren ville trolig fått en forklaring eller unnskyldning for sinnet, og mistet nærheten til barnets frykt",
+      "Boka ville blitt nøyaktig lik, bare med et annet navn",
+      "Bildene ville forsvunnet",
+      "Kongen ville blitt hovedperson"
+     ],
+     "a": 0,
+     "w": "Et bytte av synsvinkel endrer hvem leseren identifiserer seg med. Fra Pappas side kunne historien lett blitt en historie om press og stress – ikke om et redd barn.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
   }
  ],
  "lyn": {
@@ -655,6 +737,36 @@
     "vis": "med",
     "sek": 5,
     "off": false
+   },
+   {
+    "q": "Hvem er egentlig «Sinna Mann»?",
+    "o": [
+     "Pappa, når sinnet tar over",
+     "En ukjent mann som kommer på besøk",
+     "Kongens vakt",
+     "Boj sin fantasivenn"
+    ],
+    "a": 0,
+    "w": "Sinna Mann er ikke en annen person – det er Pappa når sinnet tar over kroppen hans.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva er omslaget på en bok?",
+    "o": [
+     "Utsiden av boka – forsiden og baksiden, med tittel, forfatter og illustratør",
+     "Det siste kapittelet i boka",
+     "Et sammendrag bak i boka",
+     "Navnet på forlaget"
+    ],
+    "a": 0,
+    "w": "Omslaget er det du ser før du åpner boka. Forsiden skal ofte fange interessen og gi et hint om hva boka handler om.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
    }
   ],
   "2": [
@@ -728,6 +840,51 @@
     ],
     "a": 0,
     "w": "I boka er rødt et symbol på sinne og fare.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "«Sola smilte ned på byen.» Hvilket virkemiddel er det?",
+    "o": [
+     "Besjeling",
+     "Metafor",
+     "Sammenligning",
+     "Kontrast"
+    ],
+    "a": 0,
+    "w": "Sola kan ikke smile, men her får den en menneskelig handling. Det er besjeling. (Eksempelet er laget.)",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva er bokstavrim (allitterasjon)?",
+    "o": [
+     "Flere ord etter hverandre begynner på samme lyd, for eksempel «vinden hvisket vilt»",
+     "Ord som rimer på slutten av linjer",
+     "Et ord som gjentas mange ganger",
+     "En sammenligning med «som»"
+    ],
+    "a": 0,
+    "w": "Bokstavrim, også kalt allitterasjon, er når flere ord på rad begynner på samme forbokstav eller lyd. Det gir teksten en rytme. (Eksempelet er laget.)",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva er enderim?",
+    "o": [
+     "To eller flere linjer slutter med ord som rimer på hverandre, for eksempel «natt» og «katt»",
+     "Ord som begynner på samme bokstav",
+     "En gjentakelse av samme setning",
+     "Et bilde som gjentas"
+    ],
+    "a": 0,
+    "w": "Enderim er rim som kommer i slutten av linjer i et dikt eller en vise. «Sinna Mann» er skrevet i prosa og bruker ikke enderim, men mange andre bildebøker og barnevers gjør det. (Eksempelet er laget.)",
     "imgs": [],
     "vis": "med",
     "sek": 5,
@@ -824,6 +981,21 @@
     "vis": "med",
     "sek": 5,
     "off": false
+   },
+   {
+    "q": "«Sinna Mann» er skrevet i løpende tekst uten faste rim. Hva kaller vi denne skrivemåten, i motsetning til et rimet vers?",
+    "o": [
+     "Prosa",
+     "Lyrikk",
+     "Enderim",
+     "Bokstavrim"
+    ],
+    "a": 0,
+    "w": "Prosa er løpende tekst uten fast rytme eller rim, slik som i «Sinna Mann». Mange andre bildebøker, som mye av Thorbjørn Egners tekster, er skrevet i rim og vers.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
    }
   ],
   "4": [
@@ -897,6 +1069,36 @@
     ],
     "a": 0,
     "w": "Gjentakelsen høres ut som skritt bak dem, og leseren kjenner hvordan det er å bli jaget.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva er verdiperspektiv i en illustrasjon?",
+    "o": [
+     "At størrelsen på en figur viser hvor viktig eller mektig den er – ikke hvor langt unna eller hvor høy den egentlig er",
+     "At bildet er tegnet ovenfra, som sett av en fugl",
+     "At bildet er tegnet nedenfra, som sett av en frosk",
+     "At alle figurer er tegnet i samme størrelse"
+    ],
+    "a": 0,
+    "w": "Verdiperspektiv betyr at størrelsen i bildet viser makt eller viktighet, ikke virkelige mål. Det er forskjellig fra fugleperspektiv og froskeperspektiv, som handler om hvilken vinkel vi ser scenen fra.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "📖 I «Sinna Mann» blir Pappa tegnet enorm, mens Boj og Mamma er bitte små. Hvilket fagord bruker vi om denne bruken av størrelse?",
+    "o": [
+     "Verdiperspektiv",
+     "Fugleperspektiv",
+     "Froskeperspektiv",
+     "Sentralperspektiv"
+    ],
+    "a": 0,
+    "w": "Dette er verdiperspektiv: størrelsen viser hvem som har makten i situasjonen, ikke hvem som faktisk er størst. Det samme fenomenet er nevnt under «Kontrast» og «Bildene forteller» i dette settet – nå har det fått et fagord.",
     "imgs": [],
     "vis": "med",
     "sek": 5,
