@@ -577,6 +577,88 @@
      "off": false
     }
    ]
+  },
+  {
+   "n": "Aktstruktur og fortellerteknikk",
+   "e": "🎬",
+   "c": "#2e3a4a",
+   "q": [
+    {
+     "q": "Hva er en «akt» i et skuespill?",
+     "o": [
+      "Et større avsnitt av handlingen, ofte markert med pause eller sceneskifte",
+      "Et enkelt replikkbytte mellom to personer",
+      "Navnet på hovedpersonen i stykket",
+      "En kort tale rettet direkte til publikum"
+     ],
+     "a": 0,
+     "w": "En akt er en hovedinndeling av et skuespill. «Et dukkehjem» har tre akter, som her følger tre ulike faser i handlingen: oppbygging, press og avsløring.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvem av disse personene opptrer for FØRSTE gang i akt 1, men er aldri med senere i stykket?",
+     "o": [
+      "Bybudet som leverer juletreet",
+      "Krogstad",
+      "Fru Linde",
+      "Doktor Rank"
+     ],
+     "a": 0,
+     "w": "Bybudet dukker bare opp helt i åpningen av akt 1 for å levere varer og juletreet – en liten birolle vi aldri ser igjen.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvem besøker Nora på nytt i akt 2, og legger til slutt et avslørende brev i postkassen?",
+     "o": [
+      "Krogstad",
+      "Doktor Rank",
+      "Fru Linde",
+      "Torvald"
+     ],
+     "a": 0,
+     "w": "Krogstad presser Nora videre i akt 2 og legger brevet med sannheten i postkassen like før ballet.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvilke to personer møtes alene og finner tilbake til hverandre helt i begynnelsen av akt 3?",
+     "o": [
+      "Fru Linde og Krogstad",
+      "Nora og Doktor Rank",
+      "Torvald og Krogstad",
+      "Nora og Fru Linde"
+     ],
+     "a": 0,
+     "w": "Akt 3 åpner med at Fru Linde venter på Krogstad. De to gamle kjærestene finner tilbake til hverandre før Nora og Torvald kommer hjem fra ballet.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva kjennetegner den dramaturgiske oppbyggingen i «Et dukkehjem», der hovedkonflikten (lånet og forfalskningen) allerede har skjedd før stykket starter?",
+     "o": [
+      "Det er en analytisk/retrospektiv struktur – fortiden avdekkes gradvis gjennom replikkene",
+      "Handlingen følger kronologisk fra Noras barndom",
+      "Stykket har ingen bakgrunnshistorie i det hele tatt",
+      "Alt som skjer, skjer i sanntid uten noen fortid"
+     ],
+     "a": 0,
+     "w": "En teknikk beslektet med gresk tragedie – spenningen ligger i avsløringen, ikke i selve hendelsen.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
   }
  ],
  "lyn": {
@@ -732,6 +814,21 @@
     "vis": "med",
     "sek": 5,
     "off": false
+   },
+   {
+    "q": "Hva er den viktigste kilden til tidspress og stigende spenning i akt 2 og 3?",
+    "o": [
+     "Brevet fra Krogstad som ligger i postkassen og kan bli lest av Torvald når som helst",
+     "At det snart blir sommer",
+     "At barna skal begynne på skolen",
+     "At Fru Linde skal reise bort"
+    ],
+    "a": 0,
+    "w": "Brevet i postkassen fungerer som en tikkende klokke fram mot kostymeballet.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
    }
   ],
   "3": [
@@ -882,6 +979,21 @@
     ],
     "a": 0,
     "w": "Mange skuespill fra 1800-tallet endte med forsoning. At Nora går sin vei uten at konflikten «løses» på en trygg måte, var sjokkerende nytt.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "📖 I sceneanvisningene gnager Nora på en makron og stapper den raskt bort da hun hører noen komme. Hva er funksjonen til slike detaljerte sceneanvisninger?",
+    "o": [
+     "De viser karakterens indre liv og hemmeligheter uten at noen sier det høyt",
+     "De er bare praktiske instruksjoner til skuespillerne uten dypere mening",
+     "De forteller hva som skjer i neste akt",
+     "De erstatter dialogen helt"
+    ],
+    "a": 0,
+    "w": "Makron-scenen antyder Noras dobbeltliv lenge før hemmeligheten om lånet kommer fram.",
     "imgs": [],
     "vis": "med",
     "sek": 5,
