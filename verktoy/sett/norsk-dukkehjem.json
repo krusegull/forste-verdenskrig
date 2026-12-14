@@ -1,0 +1,969 @@
+{
+ "v": 1,
+ "tittel": "DØRSMELLET",
+ "under": "Virkemiddel- og handlingskonkurranse om «Et dukkehjem» av Henrik Ibsen – ha teksten klar: spørsmål merket 📖 viser til en bestemt scene eller replikkveksling",
+ "slutt": "Nora smalt igjen døren bak seg og gikk sin egen vei. Hva tror du skjedde med henne videre?",
+ "kat": [
+  {
+   "n": "Penger og hemmeligheten",
+   "e": "💰",
+   "c": "#8c2f39",
+   "q": [
+    {
+     "q": "Hvorfor lånte Nora penger i hemmelighet mange år før handlingen i stykket starter?",
+     "o": [
+      "For å betale for en reise til Italia som kunne redde Torvalds liv",
+      "For å kjøpe julegaver",
+      "For å hjelpe faren sin økonomisk",
+      "For å starte en egen forretning"
+     ],
+     "a": 0,
+     "w": "Torvald var livsfarlig syk, og legene sa at bare et opphold i Syden kunne redde ham. Nora skaffet pengene uten at han fikk vite hvor de kom fra.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvem lånte Nora pengene av?",
+     "o": [
+      "Krogstad",
+      "Fru Linde",
+      "Doktor Rank",
+      "Sin egen far"
+     ],
+     "a": 0,
+     "w": "Nora lånte pengene av sakføreren Krogstad, som senere jobber på banken der Torvald blir direktør.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva fortalte Nora Torvald om hvor pengene kom fra?",
+     "o": [
+      "At de kom fra hennes far",
+      "At hun hadde arbeidet for dem",
+      "At hun hadde vunnet i lotteriet",
+      "At Fru Linde ga henne dem"
+     ],
+     "a": 0,
+     "w": "Nora lot Torvald tro at pengene var en gave eller arv fra faren hennes – ikke et lån hun selv hadde tatt opp.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva var det ulovlige Nora gjorde for å få låne pengene?",
+     "o": [
+      "Hun forfalsket farens underskrift på lånedokumentet",
+      "Hun stjal pengene fra banken",
+      "Hun løy om Torvalds inntekt",
+      "Hun lånte penger i Torvalds navn uten å forfalske noe"
+     ],
+     "a": 0,
+     "w": "En gift kvinne kunne ikke låne penger uten mannens samtykke på denne tiden. Nora skrev farens navn på dokumentet – etter at han allerede var død. Det er dette Krogstad truer henne med.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "📖 Krogstad truer med å avsløre hemmeligheten. Hva er det han egentlig vil oppnå ved å true Nora?",
+     "o": [
+      "Beholde jobben sin i banken, som Torvald vil si ham opp fra",
+      "Få Nora til å forelske seg i ham",
+      "Overta Torvalds stilling som bankdirektør",
+      "Få penger fra Nora med en gang"
+     ],
+     "a": 0,
+     "w": "Krogstad frykter å miste jobben og dermed sjansen til å gjenreise sitt rykte. Trusselen er et desperat forsøk på å redde sin egen situasjon, ikke bare ondskap for ondskapens skyld.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
+  },
+  {
+   "n": "Kjælenavn og rollespill",
+   "e": "🐿️",
+   "c": "#a8622e",
+   "q": [
+    {
+     "q": "Hvilke kjælenavn bruker Torvald om Nora i stykket?",
+     "o": [
+      "Lerkefugl, ekorn og spillefugl",
+      "Prinsesse og engel",
+      "Solstråle og stjerneskudd",
+      "Kattunge og due"
+     ],
+     "a": 0,
+     "w": "Torvald kaller Nora for små, søte dyr – aldri ved egentlig navn i disse replikkene. Det sier noe om hvordan han ser på henne.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva har kjælenavnene til felles?",
+     "o": [
+      "De er alle sammen små, søte dyr som gjerne ble holdt i bur eller som kjæledyr",
+      "De er alle navn på blomster",
+      "De er alle navn fra gresk mytologi",
+      "De er alle kjente norske stedsnavn"
+     ],
+     "a": 0,
+     "w": "Lerkefugl og ekorn var dyr som faktisk kunne holdes i bur i dagligstuer på 1800-tallet. Navnene reduserer Nora til noe søtt og underholdende, ikke en likeverdig voksen.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "📖 Torvald kaller Nora en «spillefugl» fordi hun bruker penger. Hva forteller denne replikken om hvordan Torvald ser på Nora?",
+     "o": [
+      "Han ser på henne som et søtt, men uansvarlig barn han må styre",
+      "Han mener hun er en dyktig forretningskvinne",
+      "Han er stolt av at hun sparer penger",
+      "Han tror hun er like klok som ham selv"
+     ],
+     "a": 0,
+     "w": "Formuleringen er snill i tonen, men innholdet er nedlatende: Nora blir behandlet som et barn som ikke kan ta ansvar for egen økonomi.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvordan snakker Nora selv når hun er sammen med Torvald, sammenlignet med når hun er alene eller med Fru Linde?",
+     "o": [
+      "Hun spiller en rolle som den søte, bekymringsløse hustruen, og er mer direkte og alvorlig ellers",
+      "Hun snakker likt uansett hvem hun er sammen med",
+      "Hun er alvorlig med Torvald og lekende med Fru Linde",
+      "Hun snakker aldri med Fru Linde"
+     ],
+     "a": 0,
+     "w": "Nora spiller en rolle i ekteskapet – den søte, naive hustruen. Med Fru Linde ser vi en helt annen side: en kvinne som har løst alvorlige problemer på egen hånd.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvorfor er det ironisk at stykket heter «Et dukkehjem»?",
+     "o": [
+      "Fordi Nora selv innser at hun har vært en dukke – først for faren, så for Torvald",
+      "Fordi barna i stykket leker med dukker hele tiden",
+      "Fordi Nora samler på dukker",
+      "Fordi huset deres er dekorert som et dukkehus"
+     ],
+     "a": 0,
+     "w": "Mot slutten sier Nora selv at hun har gått fra å være pappas dukkebarn til å bli Torvalds dukkekone – aldri en selvstendig person med egne meninger.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
+  },
+  {
+   "n": "Fru Linde og Krogstad",
+   "e": "💌",
+   "c": "#4a3a6b",
+   "q": [
+    {
+     "q": "Hva er forholdet mellom Fru Linde og Krogstad før handlingen i stykket?",
+     "o": [
+      "De var kjærester før Fru Linde giftet seg med en annen av økonomiske grunner",
+      "De er søsken",
+      "De har aldri møtt hverandre før",
+      "De er gift med hverandre"
+     ],
+     "a": 0,
+     "w": "Fru Linde og Krogstad hadde en kjærlighetshistorie mange år tidligere, men hun giftet seg med en rikere mann for å kunne forsørge familien sin.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvorfor giftet Fru Linde seg med en annen mann enn Krogstad, ifølge det hun selv forteller Nora?",
+     "o": [
+      "Hun trengte penger til å forsørge sin syke mor og yngre brødre",
+      "Hun var ikke forelsket i Krogstad",
+      "Foreldrene hennes tvang henne",
+      "Krogstad fridde aldri til henne"
+     ],
+     "a": 0,
+     "w": "Fru Linde valgte økonomisk trygghet for familiens skyld, ikke kjærlighet. Det er en av flere steder i stykket der penger styrer kvinners valg.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva skjer mellom Fru Linde og Krogstad i løpet av stykket?",
+     "o": [
+      "De finner sammen igjen og bestemmer seg for å dele livet videre",
+      "De blir uvenner for alltid",
+      "Krogstad gifter seg med Nora i stedet",
+      "Fru Linde flytter tilbake til sin gamle by uten Krogstad"
+     ],
+     "a": 0,
+     "w": "De to gamle kjærestene finner tilbake til hverandre. Dette er en parallell historie til Nora og Torvalds ekteskap – men basert på ærlighet.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "📖 Fru Linde overtaler Krogstad til å la brevet til Torvald bli stående, i stedet for å hente det tilbake. Hvorfor gjør hun det?",
+     "o": [
+      "Hun mener Nora og Torvald trenger full åpenhet for å få et ekte ekteskap",
+      "Hun vil straffe Nora",
+      "Hun vil beholde hemmeligheten for seg selv",
+      "Hun glemmer å be om det"
+     ],
+     "a": 0,
+     "w": "Fru Linde tror at et ekteskap bygget på løgner og hemmeligheter ikke kan vare. Hun ønsker at sannheten skal komme fram, selv om det blir smertefullt.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvordan fungerer historien om Fru Linde og Krogstad som en kontrast til Nora og Torvald?",
+     "o": [
+      "Den viser et forhold bygget på ærlighet og likeverd, i motsetning til Noras rollespill overfor Torvald",
+      "Den viser at alle forhold ender lykkelig",
+      "Den har ingen sammenheng med hovedhandlingen",
+      "Den viser at penger ikke betyr noe for noen av parene"
+     ],
+     "a": 0,
+     "w": "Mens Nora og Torvalds forhold bygger på spill og hemmeligheter, velger Fru Linde og Krogstad åpenhet. Kontrasten forsterker stykkets budskap om ekte kontra falskt fellesskap.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
+  },
+  {
+   "n": "Symboler",
+   "e": "🎭",
+   "c": "#2e6a8a",
+   "q": [
+    {
+     "q": "Hva symboliserer juletreet som Nora lar pynte i hemmelighet tidlig i stykket?",
+     "o": [
+      "Hemmeligheten hennes, som også skal «pyntes» og skjules til den rette tiden",
+      "Julefeiringen, uten noen dypere betydning",
+      "Familiens fattigdom",
+      "Torvalds arbeid på kontoret"
+     ],
+     "a": 0,
+     "w": "Juletreet gjemmes bort, akkurat som Noras hemmelighet. Begge skal «avsløres» når tiden er inne – men juletreet med glede, hemmeligheten med frykt.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva er tarantellaen som Nora danser i stykket?",
+     "o": [
+      "En vill, lidenskapelig italiensk dans som hun øver på til et kostymeball",
+      "En rolig vise hun synger for barna",
+      "Et stykke musikk Torvald spiller på piano",
+      "En type julepynt"
+     ],
+     "a": 0,
+     "w": "Tarantellaen er en opprinnelig italiensk dans, kjent for sitt høye tempo. I stykket bruker Nora den som et desperat forsøk på å utsette katastrofen.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "📖 Nora danser tarantellaen stadig villere, til Torvald sier hun danser som om livet står på spill. Hva er den dypere meningen med denne scenen?",
+     "o": [
+      "Nora danser bokstavelig talt for å redde livet sitt – for å hindre Torvald i å lese brevet før ballet er over",
+      "Hun er bare glad og vil imponere gjestene",
+      "Hun øver fordi hun har glemt trinnene",
+      "Hun danser for å gjøre Torvald sjalu"
+     ],
+     "a": 0,
+     "w": "Dansen er et symbol på Noras indre kaos og desperasjon. Hun danser bokstavelig for å vinne tid, mens hele livet hennes står i fare for å rase sammen.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva symboliserer det berømte dørsmellet på slutten av stykket?",
+     "o": [
+      "Noras definitive brudd med Torvald og det gamle livet – hun går sin egen vei",
+      "At Nora har glemt noe og må gå tilbake",
+      "At det er et plutselig uvær ute",
+      "At barna har våknet"
+     ],
+     "a": 0,
+     "w": "Lyden av døren som smeller igjen er et av de mest kjente øyeblikkene i teaterhistorien. Det markerer at Nora for første gang tar en selvstendig beslutning for sitt eget liv.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Nora spiser makroner i hemmelighet, selv om Torvald har forbudt det. Hva kan dette være et tidlig tegn på?",
+     "o": [
+      "At Nora allerede før handlingens hovedkonflikt bryter regler i det skjulte, slik hun også har gjort med lånet",
+      "At Nora er veldig glad i søtsaker og ikke mer enn det",
+      "At Torvald ikke bryr seg om hva Nora spiser",
+      "At makronene er en gave fra Krogstad"
+     ],
+     "a": 0,
+     "w": "Den lille ulydigheten med makronene speiler den mye større hemmeligheten med lånet. Begge viser at Nora lever et dobbeltliv Torvald ikke aner noe om.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
+  },
+  {
+   "n": "Tema og budskap",
+   "e": "💡",
+   "c": "#3a5a3e",
+   "q": [
+    {
+     "q": "Hva er et av hovedtemaene i «Et dukkehjem»?",
+     "o": [
+      "Et menneskes rett til å finne ut hvem det selv er, uavhengig av rollen andre har gitt det",
+      "Krigens grusomhet",
+      "Vennskap mellom barn",
+      "Naturens skjønnhet"
+     ],
+     "a": 0,
+     "w": "Stykket handler om Noras vei mot å forstå at hun aldri har fått være seg selv – verken hos faren eller hos Torvald.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvorfor var «Et dukkehjem» så omstridt da det kom ut i 1879?",
+     "o": [
+      "Fordi en kvinne forlot mann og barn for å finne seg selv, noe som brøt sterkt med datidens forventninger",
+      "Fordi det inneholdt vold",
+      "Fordi det ble forbudt å sette det opp",
+      "Fordi ingen forsto handlingen"
+     ],
+     "a": 0,
+     "w": "At Nora forlater familien sin for sin egen skyld, sjokkerte datidens publikum. Mange teatre endret til og med slutten til en «lykkeligere» versjon mot Ibsens vilje.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva mener Nora med at hun aldri har vært annet enn en «dukke» i sitt eget liv?",
+     "o": [
+      "At andre alltid har bestemt over henne og formet henne, uten at hun selv fikk velge",
+      "At hun bokstavelig talt er en dukke, ikke et menneske",
+      "At hun liker å leke med dukker",
+      "At Torvald har kjøpt dukker til henne"
+     ],
+     "a": 0,
+     "w": "Nora innser at hun har gått fra å være farens «dukkebarn» til å bli Torvalds «dukkekone» – alltid formet etter andres ønsker, aldri etter sine egne.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "📖 Helt til slutt sier Torvald at ingen mann ofrer sin ære for den han elsker, mens Nora svarer at hundretusener av kvinner har gjort nettopp det. Hva viser denne replikkvekslingen?",
+     "o": [
+      "En grunnleggende forskjell i hva menn og kvinner forventes å ofre i et ekteskap, ifølge datidens samfunn",
+      "At Torvald har rett, og Nora tar feil",
+      "At de er helt enige",
+      "At replikkene ikke har noe med temaet å gjøre"
+     ],
+     "a": 0,
+     "w": "Nora peker på en dobbeltmoral: samfunnet forventer at kvinner ofrer alt for familien, mens menn ikke forventes å ofre sitt omdømme for noen.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva slags slutt valgte Ibsen for stykket, og hvorfor regnes den som nyskapende?",
+     "o": [
+      "En åpen, foruroligende slutt der hovedpersonen forlater familien – uvanlig for datidens skuespill som oftest endte forsonende",
+      "En lykkelig slutt der alle problemer løses",
+      "En slutt der Nora dør",
+      "En slutt der Torvald forlater Nora"
+     ],
+     "a": 0,
+     "w": "I stedet for en forsonende slutt, lot Ibsen Nora ta et radikalt valg som brøt med forventningene til datidens teater. Det gjorde stykket til et av de mest omdiskuterte i teaterhistorien.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
+  },
+  {
+   "n": "Handlingens vendepunkt",
+   "e": "🚪",
+   "c": "#6b2737",
+   "q": [
+    {
+     "q": "Hva skjer rett før Torvald leser Krogstads brev?",
+     "o": [
+      "Nora danser tarantellaen vilt for å utsette at han sjekker postkassen",
+      "De spiser middag i fred og ro",
+      "Torvald drar på reise",
+      "Fru Linde flytter inn hos dem"
+     ],
+     "a": 0,
+     "w": "Nora bruker dansen og ballforberedelsene som et desperat triks for å hindre Torvald i å lese brevet før festen er over.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvordan reagerer Torvald når han først leser Krogstads brev om forfalskningen?",
+     "o": [
+      "Han blir rasende, kaller Nora en løgner og hykler, og sier hun ikke er skikket til å oppdra barna",
+      "Han blir lettet og takker Nora for ofringen",
+      "Han ringer politiet med en gang",
+      "Han later som ingenting har skjedd"
+     ],
+     "a": 0,
+     "w": "Torvalds første reaksjon handler mest om hans eget rykte og stilling. Han tenker ikke på at Nora handlet for å redde livet hans.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva skjer rett etterpå, som får Torvald til å snu helt om i holdning?",
+     "o": [
+      "Et nytt brev kommer fra Krogstad, der han gir tilbake gjeldsbeviset og trekker trusselen",
+      "Nora tilstår at hun løy om alt sammen",
+      "Doktor Rank dør",
+      "Politiet kommer og henter Krogstad"
+     ],
+     "a": 0,
+     "w": "Så snart faren er over, sier Torvald at han «tilgir» Nora – men det er denne vendingen, fra raseri til lettelse, som får Nora til å se ham klart for første gang.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "📖 Torvald sier at han tilgir Nora og at alt kan bli som før. Hvorfor blir Nora likevel fast bestemt på å forlate ham etter dette?",
+     "o": [
+      "Fordi hans reaksjon viser at han bryr seg mest om sitt eget omdømme, ikke om henne som person",
+      "Fordi hun ikke lenger elsker barna sine",
+      "Fordi Fru Linde ber henne om det",
+      "Fordi Torvald ber henne dra"
+     ],
+     "a": 0,
+     "w": "Det er nettopp Torvalds reaksjon – frykten for skandale, etterfulgt av en rask «tilgivelse» – som avslører at ekteskapet aldri har vært et møte mellom likeverdige voksne.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva gjør Nora helt til slutt i stykket?",
+     "o": [
+      "Hun leverer fra seg vielsesringen og forlater Torvald og barna for å finne ut hvem hun selv er",
+      "Hun flytter sammen med Fru Linde og Krogstad",
+      "Hun blir værende, men krever skilsmisse først",
+      "Hun tar med seg barna og drar til faren sin"
+     ],
+     "a": 0,
+     "w": "Nora bestemmer seg for å forlate både Torvald og barna – noe hun selv erkjenner er vanskelig, men nødvendig for å kunne bli et selvstendig menneske.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
+  },
+  {
+   "n": "Persongalleri",
+   "e": "👥",
+   "c": "#5c5c3a",
+   "q": [
+    {
+     "q": "Hvem skrev «Et dukkehjem»?",
+     "o": [
+      "Henrik Ibsen",
+      "Bjørnstjerne Bjørnson",
+      "Knut Hamsun",
+      "Sigrid Undset"
+     ],
+     "a": 0,
+     "w": "Henrik Ibsen ga ut «Et dukkehjem» i 1879. Stykket regnes som et av hans viktigste.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva heter hovedpersonens ektemann?",
+     "o": [
+      "Torvald Helmer",
+      "Krogstad",
+      "Doktor Rank",
+      "Ivar"
+     ],
+     "a": 0,
+     "w": "Torvald Helmer er nylig blitt utnevnt til bankdirektør når handlingen starter.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvem er Fru Linde?",
+     "o": [
+      "En enke og gammel venninne av Nora som trenger arbeid",
+      "Noras søster",
+      "Torvalds mor",
+      "Krogstads datter"
+     ],
+     "a": 0,
+     "w": "Fru Kristine Linde er enke og barnløs, og hun oppsøker Nora for å få hjelp til å finne en jobb.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hvem er Doktor Rank?",
+     "o": [
+      "En nær venn av familien som er dødssyk og hemmelig forelsket i Nora",
+      "Noras far",
+      "Torvalds sjef",
+      "Krogstads advokat"
+     ],
+     "a": 0,
+     "w": "Doktor Rank er familiens nære venn. Mot slutten av stykket avslører han både at han er dødssyk, og at han har vært hemmelig forelsket i Nora.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    },
+    {
+     "q": "Hva heter Nora og Torvalds barn?",
+     "o": [
+      "Ivar, Bob og Emmy",
+      "Boj, Mamma og Pappa",
+      "Peer og Solveig",
+      "Hedda og Gabler"
+     ],
+     "a": 0,
+     "w": "Nora og Torvald har tre barn: Ivar, Bob og Emmy. Vi møter dem bare kort i stykket – store deler av oppdragelsen er overlatt til barnepiken.",
+     "imgs": [],
+     "vis": "med",
+     "sek": 5,
+     "off": false
+    }
+   ]
+  }
+ ],
+ "lyn": {
+  "1": [
+   {
+    "q": "I hvilket år ble «Et dukkehjem» utgitt?",
+    "o": [
+     "1879",
+     "1850",
+     "1900",
+     "1920"
+    ],
+    "a": 0,
+    "w": "Stykket kom ut i 1879 og vakte stor debatt.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvor i huset utspiller handlingen seg stort sett?",
+    "o": [
+     "I stuen hos familien Helmer",
+     "På et skip",
+     "På en bondegård",
+     "På et sykehus"
+    ],
+    "a": 0,
+    "w": "Nesten hele stykket foregår i Helmers dagligstue.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva slags yrke har Krogstad?",
+    "o": [
+     "Sakfører (advokat)",
+     "Lege",
+     "Lærer",
+     "Prest"
+    ],
+    "a": 0,
+    "w": "Krogstad er utdannet sakfører og jobber som fullmektig i banken.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva slags fest forbereder familien seg til i stykket?",
+    "o": [
+     "Et kostymeball",
+     "En bryllupsfest",
+     "Et dåpsselskap",
+     "En begravelse"
+    ],
+    "a": 0,
+    "w": "Familien skal i et kostymeball hos naboene, der Nora skal danse tarantella.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvem er den første som banker på hos Nora og Torvald i stykket?",
+    "o": [
+     "Fru Linde",
+     "Krogstad",
+     "Doktor Rank",
+     "Barnepiken"
+    ],
+    "a": 0,
+    "w": "Fru Linde kommer på besøk tidlig i første akt, før Krogstad dukker opp.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   }
+  ],
+  "2": [
+   {
+    "q": "Hvorfor vil Torvald si opp Krogstad?",
+    "o": [
+     "Han mistror og misliker ham, blant annet på grunn av et gammelt forfalskningsrykte",
+     "Krogstad har bedt om å få slutte",
+     "Banken går konkurs",
+     "Krogstad flytter til utlandet"
+    ],
+    "a": 0,
+    "w": "Torvald har lite til overs for Krogstad, som tidligere har vært innblandet i en forfalskningssak.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva slags sykdom lider Doktor Rank av?",
+    "o": [
+     "En arvelig, dødelig ryggmargssykdom",
+     "Forkjølelse",
+     "Han er ikke syk i det hele tatt",
+     "Han har brukket beinet"
+    ],
+    "a": 0,
+    "w": "Doktor Rank lider av en arvelig sykdom han vet vil ta livet av ham, og det preger flere av replikkene hans.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva gjør Nora like før hun skal forlate huset for godt?",
+    "o": [
+     "Hun legger igjen vielsesringen sin",
+     "Hun pakker alle eiendelene sine",
+     "Hun skriver et langt brev til barna",
+     "Hun ringer etter politiet"
+    ],
+    "a": 0,
+    "w": "Nora legger igjen ringen som et tegn på at ekteskapet er over, før hun går.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva slags arbeid klarer Fru Linde å skaffe seg i løpet av stykket?",
+    "o": [
+     "En stilling i banken, der Krogstad jobbet før henne",
+     "Jobb som lærer",
+     "Jobb som sykepleier",
+     "Hun finner aldri arbeid"
+    ],
+    "a": 0,
+    "w": "Fru Linde får til slutt stillingen Krogstad mister i banken – en detalj som kobler de to handlingstrådene sammen.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvem er det som til slutt bestemmer seg for å ikke kreve pengene tilbake fra Nora?",
+    "o": [
+     "Krogstad",
+     "Torvald",
+     "Fru Linde",
+     "Doktor Rank"
+    ],
+    "a": 0,
+    "w": "Etter at Krogstad og Fru Linde finner sammen igjen, sender han et nytt brev der han gir Nora tilbake gjeldsbeviset.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   }
+  ],
+  "3": [
+   {
+    "q": "📖 Hva betyr det at Nora kaller seg selv «lerkefugl» og «ekorn» når hun snakker med Torvald?",
+    "o": [
+     "Hun spiller med i rollen Torvald har gitt henne",
+     "Hun mener bokstavelig talt at hun er et dyr",
+     "Hun er ironisk og mener det motsatte",
+     "Hun har glemt sitt eget navn"
+    ],
+    "a": 0,
+    "w": "Nora går inn i rollespillet Torvald har satt opp. Det er først mot slutten hun bryter ut av det.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvorfor sier Fru Linde at hun ikke har «en sorg eller et savn å tære på»?",
+    "o": [
+     "Hun mener livet hennes føles tomt, uten noen å leve for, etter at mor og brødre klarer seg selv",
+     "Hun mener hun er veldig lykkelig",
+     "Hun mener hun har mistet alle minner",
+     "Hun snakker om Nora, ikke om seg selv"
+    ],
+    "a": 0,
+    "w": "Fru Linde beskriver en dyp ensomhet – uten noen som trenger henne, føles livet meningsløst for henne.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva er ironisk ved at Nora skaffet pengene som reddet Torvalds liv, samtidig som dette er det som til slutt truer ekteskapet deres?",
+    "o": [
+     "Den samme handlingen som reddet ham, er den han til slutt fordømmer henne for",
+     "Det er ikke ironisk i det hele tatt",
+     "Torvald visste om lånet hele tiden",
+     "Pengene var egentlig ikke nok til reisen"
+    ],
+    "a": 0,
+    "w": "Dette er en sentral ironi i stykket: Noras kjærlighetshandling blir, i Torvalds øyne, en forbrytelse som skammer ham.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva kan navnet «Nora» ha blitt valgt for å antyde, ifølge enkelte tolkninger?",
+    "o": [
+     "Et navn som i seg selv ikke peker mot noen bestemt samfunnsrolle – hun kunne vært hvem som helst",
+     "At hun stammer fra Nord-Norge",
+     "At hun er oppkalt etter en gresk gudinne",
+     "Navnet har ingen betydning, og det finnes ingen slike tolkninger"
+    ],
+    "a": 0,
+    "w": "Dette er én mulig tolkning blant flere – Ibsen var kjent for å velge navn med omhu, men ikke alle tolkninger er like sikre.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvorfor nekter Torvald først å ta opp lån, tidlig i stykket, før han vet om Noras hemmelighet?",
+    "o": [
+     "Han mener gjeld gjør et hjem «ufritt» og «uskjønt»",
+     "Han har ikke behov for mer penger",
+     "Han har allerede for mye gjeld",
+     "Han vil ikke låne av Krogstad spesielt"
+    ],
+    "a": 0,
+    "w": "Torvalds prinsipp om å aldri låne penger gjør det enda mer ironisk at hele familiens skjebne hviler på nettopp et lån Nora tok opp i hemmelighet.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   }
+  ],
+  "4": [
+   {
+    "q": "📖 Hvorfor er Torvalds første reaksjon på brevet fra Krogstad preget av frykt for eget rykte, ikke bekymring for Nora?",
+    "o": [
+     "Fordi han verdsetter sosial status og ytre anseelse høyere enn Noras følelser og motiver",
+     "Fordi han ikke forstår hva som har skjedd",
+     "Fordi brevet er uklart skrevet",
+     "Fordi han tror Nora lyver om alt sammen"
+    ],
+    "a": 0,
+    "w": "Torvalds reaksjon avslører hvor overfladisk forholdet deres egentlig er – han tenker på skam og rykte før han tenker på Nora som menneske.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva slags syn på kvinnens rolle i ekteskapet utfordrer stykket, ifølge mange tolkninger?",
+    "o": [
+     "At kvinner forventes å underordne seg og ofre egen identitet for familiens skyld",
+     "At kvinner ikke bør gifte seg i det hele tatt",
+     "At menn bør gjøre alt husarbeidet",
+     "At barn ikke bør oppdras av foreldrene sine"
+    ],
+    "a": 0,
+    "w": "Stykket blir ofte lest som en kritikk av hvordan datidens ekteskap ga kvinner lite rom til å være selvstendige individer.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva kan tarantelldansen symbolisere i tillegg til å utsette avsløringen?",
+    "o": [
+     "Noras indre kaos og et slags farvel til det gamle livet hennes",
+     "Bare at hun er en dyktig danser",
+     "At hun er lykkelig og bekymringsløs",
+     "At hun ønsker å imponere Doktor Rank"
+    ],
+    "a": 0,
+    "w": "Dansen kan leses på flere nivåer: som et praktisk triks, men også som et bilde på Noras indre opprør før hun til slutt bryter ut.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvorfor er det tematisk viktig at det er Fru Linde, og ikke Nora, som til slutt finner et ekte og likeverdig forhold?",
+    "o": [
+     "Det viser en mulig vei til et sunt forhold, som kontrast til Nora og Torvalds illusjon",
+     "Det har ingen tematisk betydning",
+     "Det viser at Fru Linde er en bedre person enn Nora",
+     "Det viser at penger alltid ødelegger kjærlighet"
+    ],
+    "a": 0,
+    "w": "Fru Linde og Krogstads forhold, bygget på ærlighet om fortiden, står som en kontrast og et mulig alternativ til Nora og Torvalds skjøre, illusjonsbaserte ekteskap.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva kan den berømte sluttscenen sies å bryte med, sammenlignet med andre skuespill fra samme tid?",
+    "o": [
+     "Forventningen om en forsonende eller moralsk ryddig slutt der familien holdes sammen",
+     "Forventningen om at hovedpersonen skal dø",
+     "Forventningen om at stykket skal ha mer enn én akt",
+     "Forventningen om at mannen alltid skal ha rett"
+    ],
+    "a": 0,
+    "w": "Mange skuespill fra 1800-tallet endte med forsoning. At Nora går sin vei uten at konflikten «løses» på en trygg måte, var sjokkerende nytt.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   }
+  ],
+  "5": [
+   {
+    "q": "📖 Torvald sier at «ingen mann ofrer sin ære, selv for den han elsker», mens Nora svarer at hundretusener av kvinner har gjort det. Hvordan kan denne replikkvekslingen leses som stykkets kjerne?",
+    "o": [
+     "Den avdekker en grunnleggende ulikhet i hvilke ofre som forventes av kvinner og menn i ekteskapet",
+     "Den viser bare at de krangler om en bagatell",
+     "Den beviser at Torvald har mer rett enn Nora",
+     "Den har ingen sammenheng med stykkets øvrige tema"
+    ],
+    "a": 0,
+    "w": "Denne replikkvekslingen samler stykkets kritikk av kjønnsrollene i én konkret setning, og regnes ofte som en nøkkelreplikk i hele stykket.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvorfor kan man si at Noras oppvåkning skjer gradvis gjennom stykket, og ikke bare i siste scene?",
+    "o": [
+     "Hun viser tidlige tegn på selvstendighet og ulydighet (som makronene og det hemmelige lånet) lenge før den endelige konfrontasjonen",
+     "Hun er akkurat den samme personen fra start til slutt",
+     "Oppvåkningen skjer helt plutselig uten noen forvarsel",
+     "Hun planlegger å forlate Torvald helt fra starten av stykket"
+    ],
+    "a": 0,
+    "w": "Små tegn tidlig i stykket – som de hemmelige makronene og det ulovlige lånet – viser at Nora alltid har hatt en side Torvald ikke kjenner til. Den store konfrontasjonen er et høydepunkt, ikke et plutselig omslag.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva kan det bety at stykket heter «Et dukkehjem», i bestemt form entall, og ikke for eksempel «Noras hjem»?",
+    "o": [
+     "Tittelen peker på et mønster eller en samfunnstilstand, ikke bare på én bestemt families historie",
+     "Tittelen er bare et tilfeldig valg uten betydning",
+     "Det betyr at huset bokstavelig talt er fylt med dukker",
+     "Det viser at historien handler mest om barna"
+    ],
+    "a": 0,
+    "w": "Ved å kalle det «et» dukkehjem, ikke «Noras» hjem, antyder Ibsen at dette kan være ett eksempel blant mange – et mønster i datidens ekteskap, ikke et unntak.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hvorfor insisterer Nora på at hun må forlate barna også, og ikke bare Torvald?",
+    "o": [
+     "Hun mener hun ikke kan oppdra dem til selvstendige mennesker før hun selv har blitt det",
+     "Hun bryr seg ikke om barna lenger",
+     "Barna har bedt henne om å dra",
+     "Hun planlegger å komme tilbake etter noen dager"
+    ],
+    "a": 0,
+    "w": "Nora sier selv at hun må oppdra seg selv før hun kan oppdra barna. Det er et av stykkets mest smertefulle og omdiskuterte valg.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   },
+   {
+    "q": "Hva slags frihet er det Nora egentlig søker når hun går ut døren?",
+    "o": [
+     "Friheten til å forstå seg selv og ta egne valg, uavhengig av de rollene andre har gitt henne",
+     "Friheten til å reise til utlandet",
+     "Friheten fra å måtte arbeide",
+     "Friheten til å gifte seg på nytt med en gang"
+    ],
+    "a": 0,
+    "w": "Det er ikke en konkret, praktisk frihet Nora søker, men retten til selv å finne ut hvem hun er – en frihet hun aldri har fått prøve.",
+    "imgs": [],
+    "vis": "med",
+    "sek": 5,
+    "off": false
+   }
+  ]
+ }
+}
