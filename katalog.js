@@ -70,6 +70,12 @@ const KATALOG = [
         lenke: "norsk/sinna-mann/index.html"
       },
       {
+        navn: "Dørsmellet – «Et dukkehjem»",
+        ikon: "🚪",
+        beskrivelse: "Konkurranse om virkemidler, aktstruktur og handling i Henrik Ibsens «Et dukkehjem»",
+        lenke: "norsk/dukkehjem/index.html"
+      },
+      {
         navn: "Dikttolkning – «Aust-Vågøy»",
         ikon: "✍️",
         beskrivelse: "Øving til tentamen: motiv og tema, oppbygging og virkemidler i diktet av Inger Hagerup",
