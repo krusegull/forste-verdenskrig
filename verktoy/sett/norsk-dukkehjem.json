@@ -801,21 +801,6 @@
     "off": false
    },
    {
-    "q": "Hvem er det som til slutt bestemmer seg for å ikke kreve pengene tilbake fra Nora?",
-    "o": [
-     "Krogstad",
-     "Torvald",
-     "Fru Linde",
-     "Doktor Rank"
-    ],
-    "a": 0,
-    "w": "Etter at Krogstad og Fru Linde finner sammen igjen, sender han et nytt brev der han gir Nora tilbake gjeldsbeviset.",
-    "imgs": [],
-    "vis": "med",
-    "sek": 5,
-    "off": false
-   },
-   {
     "q": "Hva er den viktigste kilden til tidspress og stigende spenning i akt 2 og 3?",
     "o": [
      "Brevet fra Krogstad som ligger i postkassen og kan bli lest av Torvald når som helst",
@@ -848,21 +833,6 @@
     "off": false
    },
    {
-    "q": "Hvorfor sier Fru Linde at hun ikke har «en sorg eller et savn å tære på»?",
-    "o": [
-     "Hun mener livet hennes føles tomt, uten noen å leve for, etter at mor og brødre klarer seg selv",
-     "Hun mener hun er veldig lykkelig",
-     "Hun mener hun har mistet alle minner",
-     "Hun snakker om Nora, ikke om seg selv"
-    ],
-    "a": 0,
-    "w": "Fru Linde beskriver en dyp ensomhet – uten noen som trenger henne, føles livet meningsløst for henne.",
-    "imgs": [],
-    "vis": "med",
-    "sek": 5,
-    "off": false
-   },
-   {
     "q": "Hva er ironisk ved at Nora skaffet pengene som reddet Torvalds liv, samtidig som dette er det som til slutt truer ekteskapet deres?",
     "o": [
      "Den samme handlingen som reddet ham, er den han til slutt fordømmer henne for",
@@ -872,21 +842,6 @@
     ],
     "a": 0,
     "w": "Dette er en sentral ironi i stykket: Noras kjærlighetshandling blir, i Torvalds øyne, en forbrytelse som skammer ham.",
-    "imgs": [],
-    "vis": "med",
-    "sek": 5,
-    "off": false
-   },
-   {
-    "q": "Hva kan navnet «Nora» ha blitt valgt for å antyde, ifølge enkelte tolkninger?",
-    "o": [
-     "Et navn som i seg selv ikke peker mot noen bestemt samfunnsrolle – hun kunne vært hvem som helst",
-     "At hun stammer fra Nord-Norge",
-     "At hun er oppkalt etter en gresk gudinne",
-     "Navnet har ingen betydning, og det finnes ingen slike tolkninger"
-    ],
-    "a": 0,
-    "w": "Dette er én mulig tolkning blant flere – Ibsen var kjent for å velge navn med omhu, men ikke alle tolkninger er like sikre.",
     "imgs": [],
     "vis": "med",
     "sek": 5,
@@ -925,51 +880,6 @@
     "off": false
    },
    {
-    "q": "Hva slags syn på kvinnens rolle i ekteskapet utfordrer stykket, ifølge mange tolkninger?",
-    "o": [
-     "At kvinner forventes å underordne seg og ofre egen identitet for familiens skyld",
-     "At kvinner ikke bør gifte seg i det hele tatt",
-     "At menn bør gjøre alt husarbeidet",
-     "At barn ikke bør oppdras av foreldrene sine"
-    ],
-    "a": 0,
-    "w": "Stykket blir ofte lest som en kritikk av hvordan datidens ekteskap ga kvinner lite rom til å være selvstendige individer.",
-    "imgs": [],
-    "vis": "med",
-    "sek": 5,
-    "off": false
-   },
-   {
-    "q": "Hva kan tarantelldansen symbolisere i tillegg til å utsette avsløringen?",
-    "o": [
-     "Noras indre kaos og et slags farvel til det gamle livet hennes",
-     "Bare at hun er en dyktig danser",
-     "At hun er lykkelig og bekymringsløs",
-     "At hun ønsker å imponere Doktor Rank"
-    ],
-    "a": 0,
-    "w": "Dansen kan leses på flere nivåer: som et praktisk triks, men også som et bilde på Noras indre opprør før hun til slutt bryter ut.",
-    "imgs": [],
-    "vis": "med",
-    "sek": 5,
-    "off": false
-   },
-   {
-    "q": "Hvorfor er det tematisk viktig at det er Fru Linde, og ikke Nora, som til slutt finner et ekte og likeverdig forhold?",
-    "o": [
-     "Det viser en mulig vei til et sunt forhold, som kontrast til Nora og Torvalds illusjon",
-     "Det har ingen tematisk betydning",
-     "Det viser at Fru Linde er en bedre person enn Nora",
-     "Det viser at penger alltid ødelegger kjærlighet"
-    ],
-    "a": 0,
-    "w": "Fru Linde og Krogstads forhold, bygget på ærlighet om fortiden, står som en kontrast og et mulig alternativ til Nora og Torvalds skjøre, illusjonsbaserte ekteskap.",
-    "imgs": [],
-    "vis": "med",
-    "sek": 5,
-    "off": false
-   },
-   {
     "q": "Hva kan den berømte sluttscenen sies å bryte med, sammenlignet med andre skuespill fra samme tid?",
     "o": [
      "Forventningen om en forsonende eller moralsk ryddig slutt der familien holdes sammen",
@@ -1001,21 +911,6 @@
    }
   ],
   "5": [
-   {
-    "q": "📖 Torvald sier at «ingen mann ofrer sin ære, selv for den han elsker», mens Nora svarer at hundretusener av kvinner har gjort det. Hvordan kan denne replikkvekslingen leses som stykkets kjerne?",
-    "o": [
-     "Den avdekker en grunnleggende ulikhet i hvilke ofre som forventes av kvinner og menn i ekteskapet",
-     "Den viser bare at de krangler om en bagatell",
-     "Den beviser at Torvald har mer rett enn Nora",
-     "Den har ingen sammenheng med stykkets øvrige tema"
-    ],
-    "a": 0,
-    "w": "Denne replikkvekslingen samler stykkets kritikk av kjønnsrollene i én konkret setning, og regnes ofte som en nøkkelreplikk i hele stykket.",
-    "imgs": [],
-    "vis": "med",
-    "sek": 5,
-    "off": false
-   },
    {
     "q": "Hvorfor kan man si at Noras oppvåkning skjer gradvis gjennom stykket, og ikke bare i siste scene?",
     "o": [
