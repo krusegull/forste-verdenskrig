@@ -365,11 +365,10 @@ const FASE=[null,
  {n:"Finalen",e:"🔥",d:"Den siste og vanskeligste fasen. Riktig svar på et 500-spørsmål lar laget deres ANGRIPE og STJELE poeng!"}];
 const GSYM=["⭐","🚀","🌳","🎈","🏠","🌙","🔔","🌈"];
 const GCOL=["#d97a2b","#2e6a8a","#3a7a6a","#8c2f39","#a8862e","#4a3a6b","#5b6b7a","#6b4423"];
-const CARDS={speider:{e:"🤝",n:"Læringspartner",d:"Fjerner to gale svar"},felt:{e:"📝",n:"Førsteutkast",d:"Nytt forsøk ved feil svar"},skjold:{e:"🛡️",n:"Skjoldet",d:"Beskytter mot angrep"}};
-/* JOKEREN: hvert lag får dette ÉN gang i hele spillet (uavhengig av de
-   tilfeldig trekte maktkortene over), og kan bruke den på et hvilket som
-   helst spørsmål der laget selv svarer. Endrer du hva den gjør, er det kun
-   denne linja + bruken i ask() som må endres - rules() henter teksten herfra. */
+/* JOKEREN: hvert lag får dette ÉN gang i hele spillet, og kan bruke den på
+   et hvilket som helst spørsmål der laget selv svarer. Endrer du hva den
+   gjør, er det kun denne linja + bruken i ask() som må endres - rules()
+   henter teksten herfra. */
 const JOKER={e:"🃏",n:"Joker",d:"Fjerner to gale svar på spørsmålet"};
 /* Hjulets utfall. «t»/«e» styrer selve hjulgrafikken (kort tekst),
    WHEEL_DESC gir den fulle forklaringen - brukt BÅDE her og i rules(), så de
@@ -378,18 +377,14 @@ const JOKER={e:"🃏",n:"Joker",d:"Fjerner to gale svar på spørsmålet"};
 const WHEEL_DESC={
  choose:{t:"Velg selv",d:"Laget velger selv kategori og vanskelighetsgrad på tavla. Høyere vanskelighet gir flere poeng, men feil svar koster halvparten av poengsummen."},
  double:{t:"Dobbel",d:"Som «Velg selv» - men poengene (både ved riktig og feil svar) telles dobbelt."},
- random:{t:"Tilfeldig lag",d:"Skjebnen velger et tilfeldig lag som må svare på et spørsmål. Feil svar koster ingenting."},
  lyn:{t:"Lynrunde",d:"Alle lagene kan svare på det samme spørsmålet. Laget som først rekker opp hånda (læreren avgjør hvem), får prøve seg."},
- help:{t:"Samarbeid",d:"Laget velger et annet lag å be om hjelp, og deretter et spørsmål på tavla. Riktig svar gir 250 poeng til laget. Hvis læreren vurderer at hjelperlaget bidro, får de også 250 poeng. Feil svar koster ingenting."},
- gift:{t:"Bonus",d:"Laget får +100 poeng med en gang, og et tilfeldig maktkort."}};
+ gift:{t:"Bonus",d:"Laget får +100 poeng med en gang."}};
 const WHEEL=[
  {k:"choose",t:"Velg selv",e:"🎯",c:"#d4a73d",cc:"#241a00"},
- {k:"random",t:"Tilfeldig lag",e:"🎲",c:"#2e4a5c",cc:"#fff"},
  {k:"choose",t:"Velg selv",e:"🎯",c:"#c48a2e",cc:"#241a00"},
  {k:"lyn",t:"Lynrunde",e:"⚡",c:"#3a5a3e",cc:"#fff"},
  {k:"choose",t:"Velg selv",e:"🎯",c:"#b47a26",cc:"#241a00"},
  {k:"double",t:"Dobbel",e:"✖️2",c:"#8c2f39",cc:"#fff"},
- {k:"help",t:"Samarbeid",e:"🙋",c:"#4a3a6b",cc:"#fff"},
  {k:"gift",t:"Bonus",e:"🎁",c:"#55452a",cc:"#fff"}];
 const STEAL=300;
 
@@ -481,7 +476,7 @@ if(LRIN&&LRIN.alle.length) $("mixNote").textContent="Blander hele klassen fra L�
 $("startBtn").onclick=()=>{
   if(!playable()){ toast("Legg inn noen spørsmål først!"); return openEditor(); }
   ac();
-  const groups=Array.from({length:SET.n},(_,i)=>({name:(draft.names[i]||"").trim()||"Lag "+(i+1),sym:GSYM[i],col:GCOL[i],score:0,cards:[],joker:true,
+  const groups=Array.from({length:SET.n},(_,i)=>({name:(draft.names[i]||"").trim()||"Lag "+(i+1),sym:GSYM[i],col:GCOL[i],score:0,joker:true,
     members:(draft.members[i]||"").split(/[,\n;]+/).map(s=>s.trim()).filter(Boolean)}));
   const studs={}; groups.forEach((g,gi)=>g.members.forEach((m,mi)=>studs[gi+"-"+mi]={ans:0,ok:0,pts:0,star:0,atf:0}));
   let lr=null; if(LRIN){ const ids={}, byName={}; LRIN.alle.concat(...LRIN.lag.map(l=>l.elever)).forEach(e=>{ if(e.id) byName[e.navn.toLowerCase()]=e.id; });
@@ -511,7 +506,7 @@ function renderGroups(){
   const cur=G.turn%N();
   $("groups").innerHTML=G.groups.map((g,i)=>`<div class="gc ${i===cur&&G.phase==="play"?'cur':''} r${rank[i]<=3?rank[i]:''}" id="g${i}" style="--gc:${g.col}" title="Klikk for å justere poeng">
     <span class="rk">${rank[i]}.</span><span class="s">${g.sym}</span>
-    <div><div class="n">${esc(g.name)}</div><div class="cards">${g.cards.map(c=>CARDS[c].e).join(" ")}${hasJoker(g)?JOKER.e:""}</div></div><span class="p">${g.score}</span></div>`).join("");
+    <div><div class="n">${esc(g.name)}</div><div class="cards">${hasJoker(g)?JOKER.e:""}</div></div><span class="p">${g.score}</span></div>`).join("");
   G.groups.forEach((g,i)=>$("g"+i).onclick=()=>adjustModal(i));
   const y=faseOf(roundIdx()); document.body.className="f"+(G.phase==="play"?y:0);
   if(G.phase!=="play"){ $("faseLbl").innerHTML="🏁 Spillet er ferdig"; $("turnCount").textContent=""; }
@@ -520,7 +515,6 @@ function renderGroups(){
 }
 function addPts(i,d,why){ const g=G.groups[i]; g.score=Math.max(0,g.score+d); G.log.push({t:G.turn,g:i,d,why}); renderGroups(); save();
   const el=$("g"+i); if(el&&d){ const f=document.createElement("div"); f.className="fl"; f.style.color=d>0?"#4ade80":"#f87171"; f.textContent=(d>0?"+":"")+d; el.appendChild(f); setTimeout(()=>f.remove(),1700);} }
-function giveCard(i){ const g=G.groups[i]; if(g.cards.length>=3) return null; const k=["speider","felt","skjold"][Math.random()*3|0]; g.cards.push(k); save(); renderGroups(); return k; }
 
 /* =====================================================================
    TURFLYT
@@ -585,23 +579,21 @@ function outcome(k){
   const gi=G.turn%N();
   if(k==="choose") return showBoard(gi,1);
   if(k==="double") return showBoard(gi,2);
-  if((k==="lyn"||k==="random")&&!anyLyn()){ toast("Det finnes ingen lynspørsmål – dere får velge selv!"); return showBoard(gi,1); }
-  if(k==="random") return randomGroup();
+  if(k==="lyn"&&!anyLyn()){ toast("Det finnes ingen lynspørsmål – dere får velge selv!"); return showBoard(gi,1); }
   if(k==="lyn") return lynrunde();
-  if(k==="help") return chooseHelper(gi);
-  if(k==="gift"){ addPts(gi,100,"Bonus"); const c=giveCard(gi); SND.win();
-    openOv("#55452a","🎁","Bonus","Et lite hopp framover",`<div class="qt">${esc(G.groups[gi].name)} får +100 poeng${c?` og maktkortet ${CARDS[c].e} <b>${CARDS[c].n}</b>`:""}!</div>
-     ${c?`<div class="ex on">${CARDS[c].e} <b>${CARDS[c].n}:</b> ${CARDS[c].d}. Kortet kan brukes på et senere spørsmål.</div>`:""}<div class="act"><button class="big" id="nx">Neste tur →</button></div>`);
+  if(k==="gift"){ addPts(gi,100,"Bonus"); SND.win();
+    openOv("#55452a","🎁","Bonus","Et lite hopp framover",`<div class="qt">${esc(G.groups[gi].name)} får +100 poeng!</div>
+     <div class="act"><button class="big" id="nx">Neste tur →</button></div>`);
     $("nx").onclick=nextTurn; }
 }
 function nextTurn(){ G.turn++; save(); startTurn(); }
 
 /* ---------------- TAVLE ---------------- */
-function showBoard(gi,mult,helper){
+function showBoard(gi,mult){
   const al=allowedTiers(), g=G.groups[gi];
-  let html=`<div id="board"><h2><span style="color:${g.col}">${g.sym} ${esc(g.name)}</span>: velg kategori og vanskelighet${mult===2?' <span style="color:#4ade80">– DOBBEL ✖️2</span>':""}${helper!=null?` <span style="color:#c4b5fd">– samarbeid med ${G.groups[helper].sym} ${esc(G.groups[helper].name)}</span>`:""}</h2>
-   ${teamHTML(gi)}${helper!=null?teamHTML(helper,"🙋 Hjelper"):""}
-   <div class="sub">I fasen «${FASE[faseOf(roundIdx())].n}» kan dere velge ${al.map(t=>t*100).join("- eller ")}-spørsmål. ${helper!=null?"Riktig svar gir 250 poeng, og feil svar koster ingenting. ":"Feil svar koster halvparten. "}${al.includes(5)&&helper==null?"⚔️ 500 = riktig svar lar dere angripe og stjele "+STEAL+" poeng!":""}</div><div class="bgrid" style="--nc:${CATS.length}">`;
+  let html=`<div id="board"><h2><span style="color:${g.col}">${g.sym} ${esc(g.name)}</span>: velg kategori og vanskelighet${mult===2?' <span style="color:#4ade80">– DOBBEL ✖️2</span>':""}</h2>
+   ${teamHTML(gi)}
+   <div class="sub">I fasen «${FASE[faseOf(roundIdx())].n}» kan dere velge ${al.map(t=>t*100).join("- eller ")}-spørsmål. Feil svar koster halvparten. ${al.includes(5)?"⚔️ 500 = riktig svar lar dere angripe og stjele "+STEAL+" poeng!":""}</div><div class="bgrid" style="--nc:${CATS.length}">`;
   CATS.forEach(c=>html+=`<div class="bh" style="--cc:${c.c}" ${c.besk?`title="${esc(c.besk)}"`:""}><span>${c.e}</span>${c.n}</div>`);
   let any=false;
   for(let t=1;t<=5;t++) CATS.forEach((c,ci)=>{ const used=G.used[ci+"-"+t], rm=c.q[t-1].off, ok=al.includes(t)&&!used&&!rm; if(ok) any=true;
@@ -609,9 +601,9 @@ function showBoard(gi,mult,helper){
     html+=`<button class="cell ${used?'used':ok?'av':'lock'}" data-c="${ci}" data-t="${t}" ${ok?"":"disabled"}>${ok||used?t*100:"🔒"}${t===5&&!used?'<span class="t5">⚔️</span>':""}</button>`; });
   html+=`</div></div>`;
   $("main").innerHTML=html;
-  if(!any){ toast("Tavla er tom for dette nivået – dere får et lynspørsmål!"); setTimeout(()=>askLyn(gi,al[al.length-1],mult,helper!=null?"help":"own",helper),800); return; }
+  if(!any){ toast("Tavla er tom for dette nivået – dere får et lynspørsmål!"); setTimeout(()=>askLyn(gi,al[al.length-1],mult,"own"),800); return; }
   $("main").querySelectorAll(".cell.av").forEach(b=>b.onclick=()=>{ SND.click(); const ci=+b.dataset.c,t=+b.dataset.t; G.used[ci+"-"+t]=1; save();
-    ask({gi,q:CATS[ci].q[t-1],tier:t,mult,cat:CATS[ci],mode:helper!=null?"help":"own",helper}); });
+    ask({gi,q:CATS[ci].q[t-1],tier:t,mult,cat:CATS[ci],mode:"own"}); });
 }
 
 /* ---------------- ELEV SOM SVARER ---------------- */
@@ -640,43 +632,29 @@ function ask(S){
   if(S.q.mem && !S.memDone) return showMem(S);
   if(S.q.lese && !S.leseDone) return showLese(S);
   S.q=shufQ(S.q);
-  const g=G.groups[S.gi], val=S.mode==="help"?250:S.tier*100*S.mult;
-  const label = S.mode==="help" ? `🙋 Samarbeid med ${esc(G.groups[S.helper].name)}`+(S.cat?` · ${S.cat.e} ${S.cat.n}`:"") : S.mode==="own" ? (S.cat?`${S.cat.e} ${S.cat.n}`:"🎯 Ekstraspørsmål") : S.mode==="random" ? "🎲 Tilfeldig lag" : "⚡ Lynrunde";
-  const st={stud:-1,usedG:false,felt:false,tries:0,done:false};
+  const g=G.groups[S.gi], val=S.tier*100*S.mult;
+  const label = S.mode==="own" ? (S.cat?`${S.cat.e} ${S.cat.n}`:"🎯 Ekstraspørsmål") : "⚡ Lynrunde";
+  const st={stud:-1,tries:0,done:false};
   openOv(S.cat?S.cat.c:"#55452a", g.sym, esc(g.name), label+(S.tier===5&&S.mode==="own"?" · ⚔️ ANGREPSSPØRSMÅL":""),
-   `${teamHTML(S.gi)}${S.mode==="help"?teamHTML(S.helper,"🙋 Hjelper"):""}${whoHTML(S.gi)}${imgsHTML(S.q.img)}
+   `${teamHTML(S.gi)}${whoHTML(S.gi)}${imgsHTML(S.q.img)}
     ${S.q.lese?`<details class="lesetxt" open><summary>📖 Teksten (klikk for å skjule/vise)</summary><p>${esc(S.q.lese.tekst).replace(/\n+/g,"</p><p>")}</p></details>`:""}
     <div class="qt">${esc(S.q.q)}</div>${optsHTML(S.q)}
-    ${S.mode==="own"&&g.cards.length?`<div class="pw" id="pw">${[...new Set(g.cards)].filter(c=>c!=="skjold").map(c=>`<button data-c="${c}">${CARDS[c].e} Bruk ${CARDS[c].n} – ${CARDS[c].d.toLowerCase()}</button>`).join("")}</div>`:""}
     ${hasJoker(g)?`<div class="pw" id="jokerRow"><button id="jokerBtn">${JOKER.e} Bruk ${esc(g.name)} sin Joker – ${JOKER.d.toLowerCase()} (kan brukes én gang i hele spillet)</button></div>`:""}
     <div class="res" id="res"></div><div class="ex" id="ex"></div><div class="act" id="act"></div>`, val+" p");
   bindWho(S.gi,st);
   const btns=[...$("qb").querySelectorAll(".opt")];
-  // maktkort
-  if($("pw")) $("pw").querySelectorAll("button").forEach(b=>b.onclick=()=>{ const c=b.dataset.c, k=g.cards.indexOf(c); if(k<0) return; g.cards.splice(k,1); save(); renderGroups(); b.disabled=true; SND.bell();
-     if(c==="speider"){ const k=Math.max(0,Math.min(2,S.q.o.length-2)); shuffle(S.q.o.map((_,i)=>i).filter(i=>i!==S.q.a)).slice(0,k).forEach(i=>{btns[i].classList.add("out");btns[i].disabled=true;}); toast(k===2?"🤝 Læringspartneren fjernet to gale svar!":k===1?"🤝 Læringspartneren fjernet ett galt svar!":"🤝 Her var det ingen gale svar å fjerne."); }
-     if(c==="felt"){ st.felt=true; toast("📝 Førsteutkast – dere får et nytt forsøk hvis dere svarer feil!"); } });
   // jokeren - ett bruk per lag i hele spillet, virker uansett hvilket hjul-utfall spørsmålet kom fra
   if($("jokerBtn")) $("jokerBtn").onclick=()=>{ g.joker=false; save(); renderGroups(); $("jokerBtn").disabled=true; SND.bell();
     const k=Math.max(0,Math.min(2,S.q.o.length-2)); shuffle(S.q.o.map((_,i)=>i).filter(i=>i!==S.q.a)).slice(0,k).forEach(i=>{btns[i].classList.add("out");btns[i].disabled=true;});
     toast(k===2?`${JOKER.e} Jokeren fjernet to gale svar!`:k===1?`${JOKER.e} Jokeren fjernet ett galt svar!`:`${JOKER.e} Her var det ingen gale svar å fjerne.`); };
   const resolve=(i)=>{
     if(st.done) return; st.tries++;
-    if(i===S.q.a && S.mode==="help"){ st.done=true; clearInterval(TIV); btns.forEach(b=>b.disabled=true); btns[i].classList.add("ok"); SND.bell(); creditStudent(S.gi,st.stud,true,val);
-      const h=G.groups[S.helper]; $("res").innerHTML=`🎉 Riktig! Bidro ${esc(h.name)} til det riktige svaret?`; $("res").classList.add("on"); showEx();
-      $("act").innerHTML=`<button class="ghost" style="color:#241f17;border-color:#cdbf98" id="hNo">Nei – bare ${esc(g.name)} får 250</button><button class="big" id="hYes">Ja – 250 poeng til begge lagene</button>`;
-      $("hYes").onclick=()=>{ addPts(S.gi,250,"Samarbeid"); addPts(S.helper,250,"Hjalp "+g.name); SND.win(); $("res").innerHTML=`🎉 Riktig! <span style="color:#16a34a">+250 poeng</span> til både ${esc(g.name)} og ${esc(h.name)}.`; doneBtn(); };
-      $("hNo").onclick=()=>{ addPts(S.gi,250,"Samarbeid"); $("res").innerHTML=`🎉 Riktig! <span style="color:#16a34a">+250 poeng</span> til ${esc(g.name)}.`; doneBtn(); };
-      return; }
     if(i===S.q.a){ st.done=true; clearInterval(TIV); btns.forEach(b=>b.disabled=true); btns[i].classList.add("ok"); SND.bell();
       addPts(S.gi,val,"Riktig "+S.tier*100); creditStudent(S.gi,st.stud,true,val);
-      let extra="";
-      if(S.mode==="own" && S.tier>=3){ const c=giveCard(S.gi); if(c) extra+=`<br>🃏 Nytt maktkort: ${CARDS[c].e} <b>${CARDS[c].n}</b> – ${CARDS[c].d.toLowerCase()}.`; }
-      $("res").innerHTML=`🎉 Riktig! <span style="color:#16a34a">+${val} poeng</span>${extra}`; $("res").classList.add("on");
+      $("res").innerHTML=`🎉 Riktig! <span style="color:#16a34a">+${val} poeng</span>`; $("res").classList.add("on");
       showEx(); if(S.mode==="own" && S.tier===5) return stealStep(S.gi); return doneBtn(); }
     // feil
     if(i>=0){ btns[i].classList.add("bad"); btns[i].disabled=true; } SND.bad();
-    if(st.felt && st.tries===1){ st.felt=false; toast("📝 Det var bare et førsteutkast! Prøv én gang til."); $("res").innerHTML="Feil, men Førsteutkast gir dere et nytt forsøk!"; $("res").classList.add("on"); return; }
     st.done=true; clearInterval(TIV); btns.forEach(b=>b.disabled=true); btns[S.q.a].classList.add("ok");
     const loss = S.mode==="own" ? Math.round(val/2/50)*50 : 0;
     if(loss) addPts(S.gi,-loss,"Feil "+S.tier*100); creditStudent(S.gi,st.stud,false,0);
@@ -684,33 +662,24 @@ function ask(S){
     doneBtn();
   };
   btns.forEach(b=>b.onclick=()=>resolve(+b.dataset.i));
-  timer(()=>{ if(st.done) return; st.felt=false; st.tries=1; $("res").innerHTML="⏰ Tiden er ute!"; resolve(-1); });
+  timer(()=>{ if(st.done) return; st.tries=1; $("res").innerHTML="⏰ Tiden er ute!"; resolve(-1); });
   function showEx(){ $("ex").innerHTML="💡 "+S.q.w+imgsHTML(S.q.after); $("ex").classList.add("on"); }
   function doneBtn(){ $("act").innerHTML=`<button class="big" id="nx">Neste tur →</button>`; $("nx").onclick=()=>{ SND.click(); nextTurn(); }; $("nx").focus(); }
   function stealStep(gi){
     const others=G.groups.map((x,k)=>k).filter(k=>k!==gi);
-    $("act").innerHTML=`<div style="flex-basis:100%;font-family:Fraunces,serif;font-weight:900;font-size:24px;color:#6b4423">⚔️ Dere kan angripe og stjele ${STEAL} poeng! Hvilket lag angriper dere?</div><div class="gbtns">${others.map(k=>`<button style="background:${G.groups[k].col}" data-k="${k}">${G.groups[k].sym} ${esc(G.groups[k].name)} (${G.groups[k].score})${G.groups[k].cards.includes("skjold")?" 🛡️":""}</button>`).join("")}</div>`;
+    $("act").innerHTML=`<div style="flex-basis:100%;font-family:Fraunces,serif;font-weight:900;font-size:24px;color:#6b4423">⚔️ Dere kan angripe og stjele ${STEAL} poeng! Hvilket lag angriper dere?</div><div class="gbtns">${others.map(k=>`<button style="background:${G.groups[k].col}" data-k="${k}">${G.groups[k].sym} ${esc(G.groups[k].name)} (${G.groups[k].score})</button>`).join("")}</div>`;
     $("act").querySelectorAll(".gbtns button").forEach(b=>b.onclick=()=>{ const k=+b.dataset.k, vic=G.groups[k];
       $("act").querySelectorAll(".gbtns button").forEach(x=>x.disabled=true);
-      if(vic.cards.includes("skjold")){ vic.cards.splice(vic.cards.indexOf("skjold"),1); save(); renderGroups(); SND.gong();
-        $("res").innerHTML+=`<br>🛡️ ${esc(vic.name)} hadde kortet <b>Skjoldet</b>! Angrepet ble stanset.`; }
-      else { const amt=Math.min(STEAL,vic.score); addPts(k,-amt,"Angrepet av "+G.groups[gi].name); addPts(gi,amt,"Erobret fra "+vic.name); SND.steal();
-        $("res").innerHTML+=`<br>⚔️ Dere erobret <b>${amt}</b> poeng fra ${esc(vic.name)}!`; }
+      const amt=Math.min(STEAL,vic.score); addPts(k,-amt,"Angrepet av "+G.groups[gi].name); addPts(gi,amt,"Erobret fra "+vic.name); SND.steal();
+      $("res").innerHTML+=`<br>⚔️ Dere erobret <b>${amt}</b> poeng fra ${esc(vic.name)}!`;
       doneBtn(); });
   }
 }
 
-/* ---------------- TILFELDIG LAG ---------------- */
 function drawLyn(tier,again){ for(const t of [tier,tier+1,tier-1,tier+2,tier-2,5,4,3,2,1]){ if(!LYN[t]) continue; const free=LYN[t].map((_,i)=>i).filter(i=>!LYN[t][i].off&&!G.lynUsed[t].includes(i)); if(free.length){ const i=free[Math.random()*free.length|0]; G.lynUsed[t].push(i); save(); return {q:LYN[t][i],t}; } }
   if(again) return null; G.lynUsed={1:[],2:[],3:[],4:[],5:[]}; return drawLyn(tier,true); }
 function noLyn(){ toast("Det er ingen lynspørsmål igjen – vi går videre til neste tur."); setTimeout(nextTurn,1400); }
-function randomGroup(){
-  const n=N(); let k=0, steps=18+(Math.random()*n|0), cur=G.turn%n;
-  $("main").innerHTML=`<div id="turnBig" style="font-size:44px">🎲 Skjebnen velger et tilfeldig lag …</div>`;
-  const iv=setInterval(()=>{ document.querySelectorAll(".gc").forEach(e=>e.classList.remove("pick")); cur=(cur+1)%n; $("g"+cur).classList.add("pick"); SND.tick();
-    if(++k>=steps){ clearInterval(iv); SND.gong(); const gi=cur; setTimeout(()=>{ $("g"+gi).classList.remove("pick"); toast(G.groups[gi].sym+" "+G.groups[gi].name+" må svare!"); askLyn(gi,lynTier(),1,"random"); },900); } }, 90+k*4);
-}
-function askLyn(gi,tier,mult,mode,helper){ const d=drawLyn(tier); if(!d) return noLyn(); ask({gi,q:d.q,tier:d.t,mult,cat:null,mode,helper}); }
+function askLyn(gi,tier,mult,mode){ const d=drawLyn(tier); if(!d) return noLyn(); ask({gi,q:d.q,tier:d.t,mult,cat:null,mode}); }
 
 /* ---------------- LYNRUNDE ---------------- */
 function lynrunde(){
@@ -765,7 +734,6 @@ function confirmBox(msg,yes){ openOv("#55452a","❔","Er du sikker?","",`<p styl
 function adjustModal(i){ if(!G||G.phase==="setup") return; const g=G.groups[i];
   openOv(g.col,g.sym,esc(g.name),"Juster poeng manuelt",`<div class="qt" style="text-align:center">${g.score} poeng</div>
    <div class="act" style="justify-content:center">${[-100,-50,50,100].map(d=>`<button class="big" data-d="${d}" style="font-size:18px;padding:10px 20px">${d>0?"+":""}${d}</button>`).join("")}</div>
-   <p style="text-align:center;color:#6d5a3e">Maktkort: ${g.cards.length?g.cards.map(c=>CARDS[c].e+" "+CARDS[c].n).join(", "):"ingen"}</p>
    ${g.members.length?`<div style="border-top:1px solid #ddd0ac;padding-top:10px"><b>⭐ Ekstrapoeng</b> <span style="color:#6d5a3e;font-size:15px">– til elever som utmerker seg positivt på laget</span>
    <div id="starList" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px"></div></div>`:""}
    <div class="act"><button class="ghost" style="color:#241f17;border-color:#cdbf98" id="cl">Lukk</button></div>`);
@@ -854,8 +822,8 @@ $("sndBtn").onclick=()=>{ soundOn=!soundOn; $("sndBtn").textContent=soundOn?"�
 $("fsBtn").onclick=()=>{ try{ document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>toast("Bruk F11 for fullskjerm")); }catch(e){ toast("Bruk F11 for fullskjerm"); } };
 /* ---------------- REGLER ----------------
    HOLD DENNE OPPDATERT: teksten her hentes mest mulig direkte fra de samme
-   konstantene som selve spillmotoren bruker (WHEEL_DESC, FASE, CARDS,
-   JOKER, STEAL, CATS). Endrer du hvordan noe virker, endre konstanten der
+   konstantene som selve spillmotoren bruker (WHEEL_DESC, FASE, JOKER,
+   STEAL, CATS). Endrer du hvordan noe virker, endre konstanten der
    mekanikken faktisk ligger (lenger oppe i fila) - da følger forklaringen
    her automatisk med. Trenger du å forklare noe HELT nytt (ikke bare en
    endring av tall/tekst i en konstant), legg til et nytt <li> nedenfor. */
@@ -863,14 +831,12 @@ function rules(){
   const seen=new Set(), kinds=WHEEL.filter(w=>seen.has(w.k)?false:(seen.add(w.k),true));
   const hjul=kinds.map(w=>`${w.e} ${WHEEL_DESC[w.k].t}`).join(" · ");
   const faser=FASE.slice(1).map((f,i)=>`${f.e} ${(i===3?[4,5]:[i+1,i+2]).map(t=>t*100).join("–")}`).join(" → ");
-  const kort=Object.values(CARDS).map(c=>`${c.e} ${c.n}`).join(" · ");
   const kort_=s=>s.length>46?s.slice(0,45).trim()+"…":s;
   const katListe=`<li><b>Kategoriene:</b> ${CATS.map(c=>`${c.e} ${esc(c.n)}${c.besk?` (${esc(kort_(c.besk))})`:""}`).join(" · ")}</li>`;
   openOv("#55452a","📜","Slik fungerer spillet","Kort oppsummert",`<div class="rules"><ul>
  <li><b>Hjulet:</b> ${hjul}</li>
  <li><b>Faser (vanskelighet):</b> ${faser}</li>
- <li><b>Maktkort</b> (tilfeldig ved 300+ riktig): ${kort}</li>
- <li>${JOKER.e} <b>Nytt - ${JOKER.n}:</b> hvert lag har i tillegg ÉN garantert joker for hele spillet - ${JOKER.d.toLowerCase()}. Knappen vises på spørsmålet til laget har brukt den.</li>
+ <li>${JOKER.e} <b>${JOKER.n}:</b> hvert lag har i tillegg ÉN garantert joker for hele spillet - ${JOKER.d.toLowerCase()}. Knappen vises på spørsmålet til laget har brukt den.</li>
  <li>📖 <b>Nytt - Leseoppgaver:</b> noen spørsmål starter med en tekst laget må lese i 30 sekunder før svaralternativene vises. Teksten blir liggende synlig (kan slås av/på) mens de svarer.</li>
  <li>🏆 <b>Nytt - Toppliste:</b> trykk når som helst for å se hvem som leder, med 1., 2., 3. plass.</li>
  ${katListe}</ul></div>
@@ -884,7 +850,7 @@ function teamHTML(gi,pre){ const g=G.groups[gi]; return `<div class="team">${pre
 function imgsHTML(a){ return a&&a.length?`<div class="qimg">${a.map(s=>`<img src="${esc(s)}" alt="Bilde fra boka" onclick="zoomImg(this.src)">`).join("")}</div>`:""; }
 function zoomImg(src){ $("lb").innerHTML=`<img src="${src}" alt="">`; $("lb").classList.add("on"); }
 $("lb").onclick=()=>$("lb").classList.remove("on");
-function showMem(S){ const g=G.groups[S.gi], m=S.q.mem, sec=m.sec||5, val=S.mode==="help"?250:S.tier*100*S.mult, col=S.cat?S.cat.c:"#2e6a8a";
+function showMem(S){ const g=G.groups[S.gi], m=S.q.mem, sec=m.sec||5, val=S.tier*100*S.mult, col=S.cat?S.cat.c:"#2e6a8a";
   openOv(col,g.sym,esc(g.name),"👁️ Se nøye!",`${teamHTML(S.gi)}<div class="qt">Følg godt med! Dere får se ${m.imgs.length} bilder i ${sec} sekunder. Etterpå kommer spørsmålet.</div><div class="act"><button class="big" id="memGo">Vis bildene 👁️</button></div>`,val+" p");
   $("memGo").onclick=()=>{ SND.gong(); $("qb").innerHTML=`<div class="memwrap">${m.imgs.map(s=>`<img src="${esc(s)}" alt="">`).join("")}</div><div class="membar"><i id="memI"></i></div>`;
     const t0=Date.now(), iv=setInterval(()=>{ const f=Math.max(0,1-(Date.now()-t0)/(sec*1000)); const e=$("memI"); if(e) e.style.transform=`scaleX(${f})`; if(f<=0){ clearInterval(iv); S.memDone=true; ask(S); } },50); };
@@ -894,14 +860,11 @@ function showMem(S){ const g=G.groups[S.gi], m=S.q.mem, sec=m.sec||5, val=S.mode
    værende synlig (i en slå-sammen-boks) når spørsmålet dukker opp, siden
    dette tester LESEFORSTÅELSE, ikke hukommelse (i motsetning til "Se
    nøye!" over, som bevisst skjuler bildene igjen). */
-function showLese(S){ const g=G.groups[S.gi], L=S.q.lese, val=S.mode==="help"?250:S.tier*100*S.mult, col=S.cat?S.cat.c:"#2e6a8a";
+function showLese(S){ const g=G.groups[S.gi], L=S.q.lese, val=S.tier*100*S.mult, col=S.cat?S.cat.c:"#2e6a8a";
   openOv(col,g.sym,esc(g.name),"📖 Lesetid",`${teamHTML(S.gi)}<div class="qt">Les teksten nøye! Dere har ${L.sek} sekunder. Spørsmålet kommer etterpå.</div>
    <div class="lesewrap"><p>${esc(L.tekst).replace(/\n+/g,"</p><p>")}</p></div><div class="membar"><i id="leseI"></i></div>`,val+" p");
   const t0=Date.now(), iv=setInterval(()=>{ const f=Math.max(0,1-(Date.now()-t0)/(L.sek*1000)); const e=$("leseI"); if(e) e.style.transform=`scaleX(${f})`;
     if(f<=0){ clearInterval(iv); SND.gong(); S.leseDone=true; ask(S); } },50); }
-function chooseHelper(gi){ const g=G.groups[gi], others=G.groups.map((x,k)=>k).filter(k=>k!==gi);
-  openOv("#4a3a6b","🙋",esc(g.name),"Samarbeid",`${teamHTML(gi)}<div class="qt">Hvilket lag vil dere spørre om hjelp?</div><p style="font-size:18px">Etterpå velger dere et spørsmål på tavla. Svarer dere riktig, får dere 250 poeng. Hvis hjelperlaget bidro til det riktige svaret, får de også 250 poeng. Feil svar koster ingenting.</p><div class="gbtns">${others.map(k=>`<button style="background:${G.groups[k].col};color:#fff" data-k="${k}">${G.groups[k].sym} ${esc(G.groups[k].name)}</button>`).join("")}</div>`);
-  $("qb").querySelectorAll(".gbtns button").forEach(b=>b.onclick=()=>{ SND.click(); closeOv(); showBoard(gi,1,+b.dataset.k); }); }
 
 /* =====================================================================
    REDIGERING – læreren lager kategorier, spørsmål, alternativer og bilder.
@@ -950,7 +913,7 @@ function renderEditor(){
       ${QSET.kat.length<MAXCAT?`<button class="mini" id="cAdd">＋ Legg til kategori</button>`:""}</div>
      <div class="eq note" style="font-size:15px">💾 Alt du skriver, lagres automatisk i denne nettleseren – ikke på nettet. Elevene ser aldri fasiten. Skal du bruke en annen PC, trykker du <b>📤 Lagre som fil</b> og henter fila inn med <b>📥 Hent inn sett</b> på den andre PC-en.<br>Settet heter <b>${esc(SETT)}</b> og hører til denne lenken.</div>`;
   } else if(edTab==="lyn"){
-    body=`<div class="eq note" style="font-size:15px">⚡ Lynspørsmål brukes i lynrunder og når skjebnen velger et tilfeldig lag. Nivå 1 er lettest og brukes tidlig i spillet, nivå 5 er vanskeligst.</div>`+
+    body=`<div class="eq note" style="font-size:15px">⚡ Lynspørsmål brukes i lynrunder. Nivå 1 er lettest og brukes tidlig i spillet, nivå 5 er vanskeligst.</div>`+
       [1,2,3,4,5].map(t=>`<h3 class="lvl">Nivå ${t} · ${t*100} poeng</h3>${QSET.lyn[t].map((r,i)=>qCard(`l-${t}-${i}`,r,`Lynspørsmål ${i+1}`,true)).join("")}<button class="mini" data-ladd="${t}">＋ Legg til lynspørsmål på nivå ${t}</button>`).join("");
   } else { const c=QSET.kat[edTab]; body=`<div class="eq note" style="font-size:15px">${esc(c.e)} <b>${esc(c.n)}</b> – fem spørsmål fra lettest (100) til vanskeligst (500). I første runde kan lagene bare velge 100 og 200, deretter øker vanskelighetsgraden.</div>`+c.q.map((r,t)=>qCard(`c-${edTab}-${t}`,r,`${(t+1)*100} poeng`,false)).join(""); }
   $("edBody").innerHTML=`<div class="seg edtabs">${tabs}</div>${body}`;
